@@ -11,7 +11,7 @@ Tanda centang berarti hasil sudah tersedia. Persetujuan visual, pengujian dan pu
 - [x] Gambar TKP dan pemeriksaan untuk 19 kasus awal. Empat sudah ada di aplikasi.
 - [x] Perbaiki posisi kepala Agus dan ganti potret Bayu mengikuti seragam pada foto pengguna.
 - [x] Siapkan enam pose Rita, reaksi tambahan Sari, Damar dan Niko serta empat studi kenaikan pangkat Arga dan Nadira.
-- [ ] Lengkapi enam pasangan gambar terakhir dan periksa berkas.
+- [x] [Galeri 25 pasangan gambar](Bahan/Galeri.html) lengkap. Semua 50 PNG berbeda, dapat dibuka dan berukuran 1672 x 941. Bayu memiliki latar transparan.
 - [ ] Lengkapi reaksi tokoh sesuai daftar dan periksa atribut tiap kesatuan.
 - [ ] Tunggu persetujuan sebelum pengembangan. Sesuaikan penghubung cerita dan kenaikan pangkat, migrasi simpanan, peta, dialog, suara serta bukti. Uji klik, alur dan akhir permainan sebelum rilis.
 
@@ -36,8 +36,8 @@ Tanda centang berarti hasil sudah tersedia. Persetujuan visual, pengujian dan pu
 - [x] Tambahkan XP, kenaikan level, lima jenis penyebab kematian dan lima kemungkinan akhir.
 - [x] Ganti seluruh giliran Arga, Nadira dan Fajar dengan rekaman baru. Singkirkan semua klip Edge TTS dari distribusi.
 - [ ] Perkaya setiap perkara ringkas dengan adegan dan penampilan tokoh tersendiri. Periksa pengulangan potret saksi.
-- [ ] Sediakan ilustrasi TKP korban dan autopsi khusus untuk kasus 5 hingga 100.
-- [ ] Rekam suara untuk kasus 2 hingga 100 dan uji konsistensi tiap pemeran.
+- [x] Siapkan ilustrasi khusus untuk kasus 5 sampai 25 sesuai urutan baru. Sisa rute lama di luar cakupan.
+- [ ] Rekam suara untuk kasus 2 hingga 25 dan uji konsistensi tiap pemeran.
 
 ## Konsistensi visual
 
@@ -49,7 +49,7 @@ Tanda centang berarti hasil sudah tersedia. Persetujuan visual, pengujian dan pu
 - [x] Tambahkan empat titik [pemeriksaan dokter](Dokumentasi/MejaDokter.png) di kasus 5 hingga 100.
 - [x] Ganti gambar uang pada bukti dan potongan foto dengan ilustrasi pecahan Rp100.000.
 - [x] Tambahkan pilihan **Perlu gambar khusus** di monitor agar antrean kasus dengan ruang bersama dapat dicari per wilayah.
-- [ ] Kasus 5, Lantai yang Kosong. Cocokkan potret Anisa Ratri dengan TKP, memar pelipis dan kunci servis yang patah. Gunakan TKP tersebut sebagai acuan autopsi.
+- [x] Kasus 5, Lantai yang Kosong. Cocokkan potret Anisa Ratri dengan TKP, memar pelipis dan kunci servis yang patah. Gunakan TKP tersebut sebagai acuan autopsi.
 - [ ] Periksa ulang setiap ekspresi dan atribut seragam dengan acuan satuan. Siapkan rujukan TNI jika peran militer ditambahkan.
 - [ ] Buat potret dialog khusus mulai dari Gilang, Aji dan Ratri. Ganti aset bersama satu kasus setiap kali dan periksa kecocokan alibi, lokasi, foto dan suara.
 

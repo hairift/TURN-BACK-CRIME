@@ -26,6 +26,6 @@ Nomor asal tetap dipakai untuk folder dan potret. Urutan baru menunggu persetuju
 | 20 | 35 | Gudang Pontianak | Kalimantan Barat | Maya Sari · 0 (3,5) | Tembak | Anton (5,1) | [TKP](035/TKP.png) dan [Autopsi](035/Autopsi.png) | Belum |
 | 21 | 45 | Pesan dari Sorong | Papua Barat Daya | Marta · 1 (1,3) | Benturan | Idris (5,5) | [TKP](045/TKP.png) dan [Autopsi](045/Autopsi.png) | Belum |
 | 22 | 59 | Malam di Makassar | Sulawesi Selatan | Safira · 1 (2,4) | Racun | Aditya (6,5) | [TKP](059/TKP.png) dan [Autopsi](059/Autopsi.png) | Belum |
-| 23 | 77 | Gema Ambon | Maluku | Selina · 1 (3,6) | Benturan | Berto (5,2) | TKP belum dan Autopsi belum | Belum |
-| 24 | 81 | Nama di Medan | Sumatera Utara | Daniel · 2 (4,5) | Racun | Vina (2,4) | TKP belum dan Autopsi belum | Belum |
-| 25 | 100 | Harga Kebenaran | Metro Jaya | Raditya · 2 (6,4) | Tusuk | Pramudya (4,3) | TKP belum dan Autopsi belum | Belum |
+| 23 | 77 | Gema Ambon | Maluku | Selina · 1 (3,6) | Benturan | Berto (5,2) | [TKP](077/TKP.png) dan [Autopsi](077/Autopsi.png) | Belum |
+| 24 | 81 | Nama di Medan | Sumatera Utara | Daniel · 2 (4,5) | Racun | Vina (2,4) | [TKP](081/TKP.png) dan [Autopsi](081/Autopsi.png) | Belum |
+| 25 | 100 | Harga Kebenaran | Metro Jaya | Raditya · 2 (6,4) | Tusuk | Pramudya (4,3) | [TKP](100/TKP.png) dan [Autopsi](100/Autopsi.png) | Belum |

@@ -1,6 +1,6 @@
 # Bahan ilustrasi Turn Back Crime
 
-[Daftar 25 kasus](Daftar.md) · [Catatan pembuatan dengan ImageGen](Prompt.md) · [Daftar pekerjaan](../PEKERJAAN.md)
+[Galeri luring](Galeri.html) dan [daftar 25 kasus](Daftar.md) · [Catatan pembuatan dengan ImageGen](Prompt.md) · [Daftar pekerjaan](../PEKERJAAN.md)
 
 Bahan di sini belum masuk ke Unity. Folder bernomor menyimpan gambar terpisah agar adegan dan potret bisa diperiksa satu per satu. Foto korban saat hidup tetap bersumber dari lembar Identitas. Di bawah ini pusat petunjuk memakai persentase lebar dan tinggi gambar dari sudut kiri atas, sebagai acuan penempatan saat implementasi. Berkas belum menjalani uji klik.
 
@@ -25,6 +25,8 @@ Gambar autopsi Ajeng sudah direvisi. Anting hanya ada di kantong bukti. Cocokkan
 Satu pose tambahan per saksi. Variasi lain hingga enam ekspresi per tokoh masih terbuka.
 
 ## Pangkat dan penugasan
+
+Nomor dalam tabel pangkat mengikuti versi 100 kasus. Pada urutan pendek, usulan pergantian pertama sebelum Pontianak (20), kedua sebelum Medan (24). Waktu promosi dalam cerita perlu disepakati sebelum dipasang.
 
 | Rentang cerita | Arga | Nadira |
 |---|---|---|
@@ -82,3 +84,20 @@ Pada kanvas 1254 × 1254, rentang posisi tepi bahu di baris 970 adalah empat pik
 | Surat dari Cirebon | [Darma](018/TKP.png) · penahan buku (9,57), amplop (28,86), foto bangunan (49,85), akta (74,79) | [Pemeriksaan kepala](018/Autopsi.png) · rontgen (84,17), memar (86,39), serpihan (26,83), batik (52,80) |
 
 Kartu memori dan diska Tiara masih perlu bukti pembesaran pantulan. Di vila, kunci lemari dan kunci pada gantungan vila merupakan dua benda berbeda. Pada kasus Rani, angka nominal harus diambil dari naskah bila kelak ditampilkan. Foto luar rumah Darma di atas meja berbeda dengan bukti serangan di dalam amplop. Ilustrasi pemeriksaan di atas adalah adegan fiktif, bukan potret rumah sakit tertentu.
+
+## Titik pemeriksaan tambahan
+
+Nomor memakai rute pendek. Koordinat menunjukkan persentase dari kiri dan atas. Pemeriksaan medis dan barang pembanding dipisahkan dalam naskah saat integrasi. Gambar ruang dan hasil laboratorium adalah ilustrasi fiktif.
+
+| Kasus | TKP | Pemeriksaan |
+|---|---|---|
+| 5 Anisa | kartu (9,82), kunci (32,87), undangan (81,87), tas alat (90,34) | rontgen (91,15), kepala kunci (24,87), ujung bergigi (52,88), kartu (77,87) |
+| 19 Mirah | kain (12,33), lemari (81,25), tapak (38,82), serpihan (57,92) | lubang batik (27,80), anting (48,80), proyektil (63,84), diagram (85,78) |
+| 20 Maya | gembok (18,85), segel (47,91), selongsong (61,91), peti (89,62) | kacamata (15,82), robekan (49,76), proyektil (68,81), selongsong (86,83) |
+| 21 Marta | ponsel (14,81), jejak (48,87), kartu (60,83), tangga (85,46) | serpihan (53,42), serat (66,37), sepatu (77,42), pemindaian (91,43) |
+| 22 Safira | minuman (11,70), buku (35,75), bungkus (52,93), uang (85,78) | gelas (19,72), bungkus (39,81), sampel (59,76), grafik (80,80) |
+| 23 Selina | penyuara (40,11), kartu (40,91), kontrak (85,62), mikrofon (73,86) | rontgen (18,78), jangka sorong (48,71), sidik jari (53,86), mikrofon (81,80) |
+| 24 Daniel | buku (34,92), struk (54,54), kue (44,50), kopi (52,45) | kue (15,60), kopi (32,58), garpu (16,79), tabung (34,74) |
+| 25 Raditya | diska (33,87), pembuka surat (48,86), ponsel (66,87), manset (77,90) | kacamata (12,78), robekan (29,76), pembuka surat (65,79), manset (88,78) |
+
+Uang bertanda biru dalam kasus Safira mengacu pada [pecahan seratus ribu rupiah](https://www.bi.go.id/id/rupiah/gambar-uang/Detail-Uang.aspx?Bahan=Kertas&ID=1). Motif dan tulisan kecil disederhanakan.
