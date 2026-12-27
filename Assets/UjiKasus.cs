@@ -36,6 +36,26 @@ public sealed partial class Rekaman
             yield return Tekan(422,650);
             if(ucapan.isPlaying) Debug.LogError("Suara galeri belum berhenti");
         }
+        // Buka tiga nama pada setiap halaman. Seluruh enam pose digambar serentak.
+        yield return Tekan(115,60);
+        for(int h=1;h<=24;h++)
+        {
+            for(int j=0;j<3;j++)
+            {
+                yield return Tekan(132+392*j,131);
+                yield return Tekan(1100,534);
+                if(halaman!=h || profil!=j || pose!=5) Debug.LogError("Galeri gagal "+h);
+            }
+            if(h<24)yield return Tekan(1010,50);
+        }
+        Debug.Log("GALERI 24 HALAMAN DIPERIKSA");
+        for(int i=3;i<=100;i++)
+        {
+            var lama=new Catatan{nomor=i,layar=Vonis,petak=7,wawancara=7,medis=3,poin=9000};
+            Migrasi(lama);
+            if(lama.nomor>25 || asal[lama.nomor-1]<i || (i>=5 && (lama.layar!=Peta || lama.petak!=0)))
+                Debug.LogError("Migrasi gagal "+i);
+        }
         yield return Tekan(1120,60);
         yield return Tekan(163,550);
         yield return new WaitForSecondsRealtime(.7f);

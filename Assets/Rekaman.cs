@@ -88,11 +88,19 @@ public sealed partial class Rekaman : MonoBehaviour
     {
         yield return new WaitForSecondsRealtime(3);
         int[] urutan={0,1,2,3,4,4,2,4,0,5,2,6,6,6,2,2,7,7,0,8,9,10,11,12,13,14,15,16,17,18,19,19,20,21,18,6,6,6,6,23,24,25,26,27,28,29,30,31,32,33,34,35,35,36,37,38,39,40,41,36,42,43,43,43,43,32,32,32,45,46,46,44,44,47,47,43,44,45,46,44};
-        for(int i=0;i<urutan.Length;i++)
+        for(int i=0;i<urutan.Length+6;i++)
         {
             if(i>=65){data.nomor=i<68?2:i>=77?4:i==70?5:i==71?20:i==72 || i==74?24:i==75?25:3;data.poin=0;if(i>=68)SiapkanNusantara();}
             if(i>=53 && i<=64) {data.nomor=i==59?21:i==60?25:3;SiapkanNusantara();}
-            Pindah(urutan[i]);
+            if(i<urutan.Length)Pindah(urutan[i]);
+            else
+            {
+                int j=i-urutan.Length;
+                data.nomor=j==0?20:j==1?21:j==2?23:j==3?24:25;
+                Pindah(new[]{6,FotoLanjutan,MejaDokter,ArahanTim,PemeriksaanSaksi,Tamat}[j]);
+                if(j==0){halaman=19;profil=(Jawaban+1)%3;pose=1;}
+                if(j==4){data.orang=Jawaban;baris=1;}
+            }
             if(i==54){data.petak=1<<BarangBenar;baris=BarangBenar+1;}
             if(i==55)data.medis=3;
             if(i==56){data.orang=Jawaban;data.wawancara=7;}
@@ -294,7 +302,9 @@ public sealed partial class Rekaman : MonoBehaviour
     {
         GUI.DrawTexture(new Rect(0,0,1280,720),meja);
         Kotak(new Rect(0,0,1280,720),new Color(.02f,.06f,.12f,.83f));
-        Tulis(new Rect(55,25,430,70),"GALERI TOKOH",46,putih);
+        if(halaman>0){GaleriSaksi();return;}
+        if(Tombol(new Rect(43,36,249,53),"SAKSI LAIN  >",false))
+        {ucapan.Stop();terakhir=-1;halaman=1;profil=pose=0;return;}
         for(int i=0;i<pemeran.Length;i++)
             if(Tombol(new Rect(313+i*105,36,98,53),pemeran[i].ToUpperInvariant(),profil==i))
             { ucapan.Stop(); terakhir=-1; profil=i; pose=0; }

@@ -381,3 +381,171 @@ Draw ONE full bleed wide 16:9 illustration for an Indonesian detective story. Th
 Acuan Bahan/100/TKP.png, Bahan/006/Autopsi.png
 
 Draw one full bleed wide 16:9 polished hand-inked Indonesian anime forensic investigation scene. Image 1 is the absolute identity reference of the deceased, preserve exact face, skin tone, hair, age, closed eyes and prop details. Use image 2 for quality of graphic novel linework and rich shadowing ONLY. New Indonesian forensic examination room. One person only, dignified and non graphic, body covered with opaque sheet up to base of neck, anatomically connected neck shoulders and head in natural alignment on table, no nudity, no gore. Clearly separated interactable evidence. No UI, words, text, captions, numbers or labels. Raditya same gray hair, moustache, goatee, head on left resting on low pad, remove glasses from face. Gunmetal blue high security forensic unit in central Jakarta, rain and cold dawn over distant towers through narrow window, recessed overhead surgical lamp. Charcoal-blue sheet. In foreground on illuminated bench left to right: his spectacles, folded charcoal pinstripe jacket with one small diagonal slit on wearer's RIGHT chest (viewer left when laid flat), identical gold engraved pointed letter opener dark wooden handle sealed in clear evidence sleeve, gold eagle cufflink under a round inspection lens. No graphs, no money. Cinematic last scene.
+
+## Assets/Resources/Reaksi/Sari
+
+Acuan Assets/Resources/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. Exact woman from reference, preserve her glasses, bangs, dark red blouse and pose. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Damar
+
+Acuan Assets/Resources/Damar.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. Exact guard from first reference preserve scar, face, beard, radio and dark work shirt. Use second only for grid layout and drawing style. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Niko
+
+Acuan Assets/Resources/Niko.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. Exact young adult man from first reference, preserve his freckles, face, tousled fluffy hair, black hoodie. Use second only for grid layout and drawing style. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Gilang
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 5 COLUMN 1. Man in white construction helmet and orange reflective vest. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Aji
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 4 COLUMN 1. Rugged mustached truck driver khaki coat and dark tie. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Ratri
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 3 COLUMN 3. female crane operator with glasses and neat tied back hair in brown batik. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Lini
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 2 COLUMN 4. woman dark bun red train staff uniform with floral scarf. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Harto
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 6 COLUMN 6. older mechanic with gray cap and mustache in gray overalls. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Bismo
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 4 COLUMN 3. elderly bespectacled man silver hair beard brown batik. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Riko
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 6 COLUMN 5. young hotel attendant white shirt black bow tie. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Dewi
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 1 COLUMN 5. messy wavy short hair female journalist red neck scarf khaki jacket. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Bagus
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 6 COLUMN 2. male clerk glasses goatee tousled dark hair brown blazer. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Bayu
+
+Acuan Bahan/Tim/Bayu.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. FIRST IMAGE EXACT Bayu identity and uniform. Preserve distinctive black beret with tiny gold pin and red white shield, camouflage, BAYU and TNI AD, chest badges, single thin red rank bar on both upper arms ABOVE rolled tan cuffs. Show down to elbows in each tile to include rank. Do not crop beret. Second image for grid only. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Melati
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 2 COLUMN 1. woman wavy bob round glasses warm brown batik. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Juna
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 6 COLUMN 2. man goatee and strong black hair, replace jacket with blue ferry staff shirt, short hair and NO glasses. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Roni
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 6 COLUMN 6. stocky middle aged clean shaven supervisor short graying hair, no cap, blue coveralls. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Saras
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 1 COLUMN 1. woman with jasmine flowers in bun gold batik. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Johan
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 4 COLUMN 4. stern real estate agent in black suit with brown tie. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Elsa
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 3 COLUMN 4. Radio presenter with dark brown skin and curly black natural hair gold hoops and black over-ear headphones resting around neck. Emerald batik blouse. No glasses.. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Ganda
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 5 COLUMN 4. man with brown batik headcloth brown shirt. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Tari
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 1 COLUMN 6. Woman wearing beige hijab black glasses gold brooch and dark plum blazer. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Guntur
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 4 COLUMN 5. museum curator groomed mustache with patterned black gold headcloth and dark burgundy museum staff jacket gold trim. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Anton
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 5 COLUMN 1. older man in yellow safety helmet with a black goatee, dark olive work shirt. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Idris
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 5 COLUMN 5. man in wide straw hat with goatee and gray work clothes. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Aditya
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 6 COLUMN 3. young Indonesian man light curls thick eyebrows pencil moustache white shirt necktie dark red waistcoat. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Berto
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 5 COLUMN 2. Promoter of a rock concert; broad man with curly hair thick black mustache dark red collared shirt and black event pass lanyard. NO apron or food attire.. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Vina
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 2 COLUMN 6. Vina female hotel event organizer dark hair tied with distinctive yellow flower pins, dark red blazer with elegant gold batik collar. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.
+
+## Assets/Resources/Reaksi/Pramudya
+
+Acuan Assets/Resources/Warga.png, Assets/Resources/Reaksi/Sari.png
+
+Create ONE 3:2 landscape transparent PNG visual novel sprite sheet for ONE fictional adult Indonesian character, exactly 6 upper body portraits, strict grid of 3 equal columns and 2 equal rows. Center each within its square, complete head with air above, shoulders aligned, chest cut exactly at bottom of each cell. Same person identical face hairstyle skin tone costume and angle throughout. NO frames text labels borders shadows or backgrounds. Rich sharp mature anime inking, confident shadows. First reference is casting. Use only ROW 4 COLUMN 6. Original fictional elderly Indonesian dignitary, gray neatly combed hair, clean-shaven, glasses, replace white coat with dark navy suit white shirt red tie small red white ribbon lapel pin, no stethoscope, no real person. Face turned very slightly toward viewer right. Second reference only for exact grid and scale. Expressions reading order: neutral intent with mouth closed, speaking naturally parted lips, startled wide eyes open mouth, firm angry denial clenched teeth, worried glancing down, relieved soft smile. Keep all six heads completely inside their cells.

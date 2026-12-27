@@ -21,7 +21,6 @@ public sealed partial class Rekaman
             (new Rect(770,545,144,138),"Proyektil","Dokter menyerahkan proyektil dari dada Bagas kepada tim balistik untuk diuji bersama selongsong.")
         }
     };
-    Texture2D saksiStudio;
     readonly string[] namaStudio={"SARI    •    PRODUSER","DAMAR    •    KEAMANAN","NIKO    •    ASISTEN"};
     readonly string[] jawabStudio={
         "Kartu saya hilang kemarin. Cek kamera lobi. Saya sedang siaran dari sana saat terdengar letusan.",
@@ -35,8 +34,7 @@ public sealed partial class Rekaman
     };
     void PotretStudio(int orang,int sikap,Rect r)
     {
-        if(!saksiStudio) saksiStudio=Resources.Load<Texture2D>("SaksiStudio");
-        GUI.DrawTextureWithTexCoords(r,saksiStudio,new Rect((sikap+.01f)/3,(2-orang+.01f)/3,.98f/3,.98f/3));
+        Reaksi(namaPotret[orang],sikap,r);
     }
     Texture2D buktiStudio;
     readonly string[] judulStudio={"SIARAN LOBI","FOTO BAGAS","KAMERA GUDANG","UJI BALISTIK"};

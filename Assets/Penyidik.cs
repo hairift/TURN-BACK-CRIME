@@ -87,7 +87,7 @@ public sealed partial class Rekaman
             else Pindah(studio?Studio:FotoLanjutan);
         });
     }
-    readonly Texture2D[] potretSaksi=new Texture2D[3];
+
     readonly string[] namaPotret={"Sari","Damar","Niko"};
     readonly string[] tanyaStudio={
         "Sari, kartu aksesmu ditemukan di dekat kamera Bagas. Kapan terakhir kamu memakainya?",
@@ -103,10 +103,11 @@ public sealed partial class Rekaman
     {
         Latar(kantor,.24f);
         bool polisi=baris==3 || baris==4;
-        if(!potretSaksi[i]) potretSaksi[i]=Resources.Load<Texture2D>(namaPotret[i]);
+
         GUI.color=polisi?new Color(.76f,.8f,.86f):Color.white;
         float sisi=polisi?463:493;
-        GUI.DrawTexture(new Rect(269-sisi/2,562-sisi,sisi,sisi),potretSaksi[i]);
+        int sikap=baris==3?0:baris==4?4:baris==2?(i==1?3:i==2?5:2):1;
+        Reaksi(namaPotret[i],sikap,new Rect(269-sisi/2,562-sisi,sisi,sisi));
         GUI.color=Color.white;
         Tokoh(1,baris==3?1:baris==4?3:baris==2?4:2,false,polisi);
         Lokasi("RUANG PEMERIKSAAN");
@@ -131,15 +132,15 @@ public sealed partial class Rekaman
         bool saksiBicara=baris==0;
         Latar(kantor,.23f);
         Tokoh(1,saksiBicara?2:baris==2?4:1,false,!saksiBicara);
-        Bingkai(new Rect(88,86,426,434),putih,putih,6);
-        Sel(warga,WajahBaru(i),new Rect(96,94,410,410),6);
-        Kotak(new Rect(280,76,42,23),emas,3);
+        int sikap=saksiBicara?1:pesan!=""?3:baris==1?2:bertentangan?4:5;
+        float sisi=saksiBicara?505:469;
+        Reaksi(NamaBaru(i),sikap,new Rect(272-sisi/2,560-sisi,sisi,sisi));
         Lokasi("RUANG PEMERIKSAAN");
         string isi=bertentangan?Bantahan():alibi[(i+Urut(22,3))%3];
         string hasil=bertentangan?Konfirmasi():saksi[(i+Urut(22,3))%3];
         if(data.nomor==3)
         {
-            bool sopir=WajahBaru(i)==18;
+            bool sopir=NamaBaru(i)=="Aji";
             isi=bertentangan?"Saya pulang sebelum jam lima. Coba tanya sopir truk itu.":sopir?"Saya masih di gerbang waktu itu. Kendaraan saya sedang diperiksa.":"Saya di kabin derek. Laras menelepon soal berat peti yang berubah.";
             hasil=bertentangan?"Pukul 05.07 Gilang terlihat keluar membawa salinan manifes. Jadi dia masih di sini saat Laras diserang.":sopir?"Aji terekam di gerbang sampai pukul 05.08.":"Kamera kabin membenarkan keterangan Ratri.";
         }
@@ -148,11 +149,16 @@ public sealed partial class Rekaman
             isi="Begitu peluit berbunyi, saya langsung turun. Saya tidak menyentuh pintu gerbong Yusuf.";
             hasil="Kamera peron menunjukkan Lini menutup gerendel setelah peluit. Sidik jarinya juga ada pada tiket ganda.";
         }
+        if(NamaBaru(i)=="Bayu")
+        {
+            isi="Saya mengawal pengiriman bantuan. Saat segel itu dipotong, saya sudah di pos penerimaan seberang sungai.";
+            hasil="Buku jaga dan rekaman pos memperlihatkan Bayu ikut menghitung peti di seberang saat tembakan terdengar.";
+        }
         if(!saksiBicara)
         {
-            Bingkai(new Rect(80,372,650,150),tinta,putih,9);
-            Tulis(new Rect(100,378,602,45),NamaBaru(i).ToUpperInvariant(),22,emas);
-            Tulis(new Rect(100,417,606,92),isi,22,putih,false,true);
+            Bingkai(new Rect(52,402,698,137),tinta,putih,9);
+            Tulis(new Rect(72,404,640,40),NamaBaru(i).ToUpperInvariant(),22,emas);
+            Tulis(new Rect(72,442,653,90),isi,22,putih,false,true);
         }
         if(baris==1)
         {

@@ -1,0 +1,17 @@
+TURN BACK CRIME 1.0.0
+Pencipta Muhammad Arif Triyana
+
+Ekstrak seluruh ZIP ke satu folder dan buka TurnBackCrime.exe di Windows 64-bit.
+Biarkan folder TurnBackCrime_Data, pustaka dan dokumen lisensi bersama aplikasi.
+
+Klik penanda untuk memeriksa bukti. Tekan Esc untuk menutup panel atau membuka jeda.
+Pilih Galeri Tokoh lalu Saksi Lain untuk melihat ekspresi setiap pemeran dialog.
+Selesaikan Terakhir Terlihat dan Negatif Terakhir, lalu pilih Ke Sunda Kelapa.
+Ada 25 perkara dan lima akhir cerita. Dialog bersuara tersedia pada kasus pertama.
+Perkara lain memakai dialog tertulis, musik dan efek. Memuat ilustrasi kematian.
+Semua tokoh dan peristiwa fiktif.
+
+Lanjutkan memuat progres otomatis. Versi baru menyimpan progres secara terpisah.
+Mulai kasus baru mengganti progres versi ini setelah konfirmasi.
+Lisensi permainan ada di LICENSE. Kredit musik dan efek di Audio.md.
+https://github.com/hairift/TURN-BACK-CRIME

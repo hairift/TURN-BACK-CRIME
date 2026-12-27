@@ -20,8 +20,13 @@ public static class Bangun
                 atur.SaveAndReimport();
             }
         }
+        foreach(string berkas in new[]{"LICENSE","Dokumentasi/Audio.md","Dokumentasi/Lisensi-lato.txt","Dokumentasi/Lisensi-barlowcondensed.txt","Dokumentasi/BACA-DULU.txt"})
+        {
+            System.IO.Directory.CreateDirectory("Hasil/Windows");
+            System.IO.File.Copy(berkas,"Hasil/Windows/"+System.IO.Path.GetFileName(berkas),true);
+        }
         PlayerSettings.bundleVersion="1.0.0";
-        foreach(var nama in new[]{"Sari","Damar","Niko","Rupiah","Yusuf","AutopsiYusuf","Laras","AutopsiLaras","RuangDokter","Rizky","AutopsiRizky","Bagas","AutopsiBagas","SaksiStudio","BuktiStudio","Warga","Lokasi","Jejak","Identitas0","Identitas1","Identitas2"})
+        foreach(var nama in new[]{"Rupiah","Yusuf","AutopsiYusuf","Laras","AutopsiLaras","Rizky","AutopsiRizky","Bagas","AutopsiBagas","BuktiStudio","Lokasi","Jejak","Identitas0","Identitas1","Identitas2"})
         {
             var impor=(TextureImporter)AssetImporter.GetAtPath("Assets/Resources/"+nama+".png");
             if(impor.npotScale!=TextureImporterNPOTScale.None || impor.mipmapEnabled)
@@ -31,7 +36,7 @@ public static class Bangun
                 impor.SaveAndReimport();
             }
             var foto=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/"+nama+".png");
-            if(!foto || Mathf.Abs((float)foto.width/foto.height-(nama=="Sari" || nama=="Niko" || nama=="Damar" || nama=="Rupiah" || nama=="SaksiStudio" || nama=="Warga" || nama=="Lokasi" || nama=="Jejak" || nama.StartsWith("Identitas")?1:16f/9f))>.025f)
+            if(!foto || Mathf.Abs((float)foto.width/foto.height-(nama=="Rupiah" || nama=="Lokasi" || nama=="Jejak" || nama.StartsWith("Identitas")?1:16f/9f))>.025f)
                 throw new System.Exception("Periksa ilustrasi "+nama);
         }
         Rekaman.ValidasiKampanye(System.IO.File.ReadAllLines("Assets/Resources/Nusantara.txt"));

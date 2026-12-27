@@ -27,43 +27,32 @@ public sealed partial class Rekaman
     }
     Peristiwa[] daftar;
     Peristiwa Kini=>daftar[data.nomor-3];
-    Texture2D warga,lokasiBaru,jejakBaru,pulau;
+    Texture2D lokasiBaru,jejakBaru,pulau;
     readonly string[] objek={"Amplop","Tiket","Kunci","Ponsel","Segel","Buku","Kamera","Diska","Kartu","Sepatu","Pin","Jam","Koper","Mikrofon","Uang","Peta"};
     readonly string[] sebab={"Benturan","Luka tusuk","Luka tembak","Jeratan","Keracunan"};
     readonly string[] luar={"Ditemukan memar di bagian kepala. Tidak ada luka tembus.","Luka sempit dengan tepi rata di dada.","Lubang kecil pada pakaian dan luka bulat di dada.","Ada bekas tekanan yang melingkari leher.","Tidak ditemukan cedera fisik yang mematikan."};
     readonly string[] dalamTubuh={"Dokter menemukan retak tulang tengkorak dan perdarahan di kepala.","Dokter menemukan saluran luka dari benda tajam dan perdarahan dalam.","Tim dokter menyerahkan proyektil kepada petugas balistik.","Dokter menyimpulkan korban kekurangan oksigen akibat tekanan tali pada leher.","Uji toksikologi mengonfirmasi zat beracun sebagai penyebab kematian."};
     readonly string[] alibi={"Saya di luar kota saat kejadian. Ada siaran langsungnya.","Saat itu saya naik kereta di kota lain.","Saat kejadian saya sedang diperiksa di bandara."};
     readonly string[] saksi={"Siaran langsung menunjukkan orang ini di kota lain.","Kamera stasiun merekamnya sedang naik kereta di tempat lain.","Waktu pada rekaman bandara cocok dengan jam kejadian. Dua petugas mengenalinya."};
-    readonly string[] pria={"Andi","Hamdan","Paul","Bima","Hendra","Joni","Tommy","Imam","Firman","Omar","Yanto","Tono","Pandu","Arman","Sandy","Rian","Geri","Erik"};
-    readonly string[] wanita={"Mega","Ade","Niken","Sinta","Salsa","Aini","Tia","Dinda","Yati","Sarah","Tari","Sari","Dewi","Nuri","Rina","Lusi","Alin","Naomi"};
-    readonly string[] marga={"Pradana","Anggara","Mahesa","Santoso","Raharja","Wibawa","Utama","Sanjaya","Kurnia","Wijaya","Cahya","Saputra","Asmara","Baskara","Ananta"};
     readonly int[] batas={10,13,18,19,20,21,22,23,24,25};
     readonly Vector2[] titikWilayah={new Vector2(106.8f,-6.2f),new Vector2(106.1f,-6.1f),new Vector2(107.6f,-6.9f),new Vector2(110.4f,-7),new Vector2(109.34f,-.02f),new Vector2(131.25f,-.88f),new Vector2(119.41f,-5.14f),new Vector2(128.18f,-3.69f),new Vector2(98.67f,3.59f),new Vector2(106.8f,-6.2f)};
     int Wilayah=>Array.FindIndex(batas,x=>data.nomor<=x);
     // Acak urutan secara tetap agar posisi tidak berubah setelah memuat simpanan.
     int Urut(int garam,int batasAtas)=>new System.Random(data.nomor*779+garam*23+data.nomor*data.nomor*garam).Next(batasAtas);
-    int Jawaban=>Urut(7,3);
+    static int PosisiPelaku(int nomor)=>new System.Random(nomor*779+7*23+nomor*nomor*7).Next(3);
+    int Jawaban=>PosisiPelaku(data.nomor);
     int BarangBenar=>Urut(31,3);
     int BendaBaru(int i)=>(Kini.kunci+((i-BarangBenar+3)%3)*(1+Urut(5,7)))%16;
-    // Hindari potret berseragam untuk pemeran acak yang tidak berperan sebagai aparat.
-    int Sipil(int n) => n==3?6:n==19?18:n==30?31:n==33?21:n;
-    int WajahBaru(int i)
-    {
-        if(i==Jawaban) return Sipil(Kini.wajahPelaku);
-        if(data.nomor==3) return (i+3-Jawaban)%3==1?18:14;
-        int n=(Urut(4,36)+i*10)%36;
-        while(n==Sipil(Kini.wajahPelaku) || n==Kini.wajahKorban || n!=Sipil(n)) n=(n+1)%36;
-        return n;
-    }
-    string NamaBaru(int i)
-    {
-        if(i==Jawaban) return Kini.pelaku;
-        int n=WajahBaru(i);
-        if(data.nomor==3) return n==18?"Aji":"Ratri";
-        string nama=(n<18?wanita:pria)[n%18];
-        if(nama==Kini.pelaku || nama==Kini.korban || i==2) nama+=" "+marga[(data.nomor+i*4)%marga.Length];
-        return nama;
-    }
+    // Dua nama berikut adalah saksi yang bisa dikonfirmasi, berurutan dari kasus 3.
+    readonly string[,] pendamping={
+        {"Aji","Ratri"},{"Melati","Harto"},{"Riko","Vina"},{"Bismo","Bagus"},
+        {"Riko","Johan"},{"Vina","Aji"},{"Elsa","Niko"},{"Tari","Ganda"},
+        {"Aji","Juna"},{"Anton","Ratri"},{"Aditya","Aji"},{"Niko","Johan"},
+        {"Vina","Guntur"},{"Berto","Sari"},{"Tari","Ratri"},{"Guntur","Sari"},
+        {"Anton","Niko"},{"Bayu","Idris"},{"Ratri","Aditya"},{"Berto","Vina"},
+        {"Sari","Niko"},{"Aji","Ratri"},{"Sari","Niko"}
+    };
+    string NamaBaru(int i)=>i==Jawaban?Kini.pelaku:pendamping[data.nomor-3,(i+3-Jawaban)%3-1];
     void MulaiWilayah(int nomor)
     {
         data.catatanDokter=data.fotoLokasi=0;data.nomor=nomor;data.keping=Urut(12,2)==0?27:78; data.petak=data.medis=data.wawancara=data.gagal=0;
@@ -74,7 +63,7 @@ public sealed partial class Rekaman
         if(daftar!=null)return;
         var teks=Resources.Load<TextAsset>("Nusantara").text.Trim().Split('\n');
         ValidasiKampanye(teks);daftar=Array.ConvertAll(teks,t=>new Peristiwa(t));
-        warga=Resources.Load<Texture2D>("Warga");lokasiBaru=Resources.Load<Texture2D>("Lokasi");
+        lokasiBaru=Resources.Load<Texture2D>("Lokasi");
         jejakBaru=Resources.Load<Texture2D>("Jejak");
         // Isi poligon pulau dari koordinat Natural Earth menggunakan garis pindai.
         pulau=new Texture2D(1080,420,TextureFormat.RGBA32,false);
@@ -267,7 +256,8 @@ public sealed partial class Rekaman
         {
             var r=new Rect(53+396*i,97,374,299);
             Bingkai(r,tinta,data.orang==i?emas:Sorot(r)?putih:baja);
-            Sel(warga,WajahBaru(i),new Rect(r.x+65,104,244,244),6);
+            int sikap=akhir && data.orang==i?3:(data.wawancara&(1<<i))!=0?(i==Jawaban?4:5):Sorot(r)?1:0;
+            Reaksi(NamaBaru(i),sikap,new Rect(r.x+65,104,244,244));
             Tulis(new Rect(r.x,350,374,40),NamaBaru(i),24,putih,true);
             if(!akhir && (data.wawancara&(1<<i))!=0) Centang(r.xMax-20,123);
             if(Klik(r)) {data.orang=i;pesan="";if(!akhir){Pindah(PemeriksaanSaksi);return;}Simpan();}
@@ -321,7 +311,7 @@ public sealed partial class Rekaman
         Latar(meja,.64f);
         Kepala(tamat?judulAkhir[data.putusan]:Kini.nama);
         if(tamat) Tokoh(0,5,true,true);
-        else Sel(warga,WajahBaru(Jawaban),new Rect(65,129,370,370),6);
+        else Reaksi(Kini.pelaku,4,new Rect(65,129,370,370));
         Bingkai(new Rect(469,117,742,399),tinta,baja);
         Tulis(new Rect(496,141,689,68),tamat?"LINGKAR HITAM     •     25 KASUS":Kini.pelaku.ToUpperInvariant()+" DITANGKAP",32,emas);
         string hasil=tamat?"Presiden fiktif Pramudya beserta pengurus Lingkar Hitam menghadapi proses hukum. "+akhirCerita[data.putusan]:
