@@ -2,7 +2,7 @@
 
 [Galeri luring](Galeri.html) dan [daftar 25 kasus](Daftar.md) · [Catatan pembuatan dengan ImageGen](Prompt.md) · [Daftar pekerjaan](../PEKERJAAN.md)
 
-Bahan di sini belum masuk ke Unity. Folder bernomor menyimpan gambar terpisah agar adegan dan potret bisa diperiksa satu per satu. Foto korban saat hidup tetap bersumber dari lembar Identitas. Di bawah ini pusat petunjuk memakai persentase lebar dan tinggi gambar dari sudut kiri atas, sebagai acuan penempatan saat implementasi. Berkas belum menjalani uji klik.
+Semua 25 pasangan ilustrasi telah dipasang dan diuji di Unity. Catatan produksi di bawah memakai nomor asal dan koordinat perkiraan. Lihat Assets/Resources/Temuan.txt untuk titik aktif kasus 5 sampai 25.
 
 ## Jakarta
 

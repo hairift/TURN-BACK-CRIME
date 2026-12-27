@@ -1,8 +1,10 @@
 # TURN BACK CRIME
 
-Game detektif 2D berbahasa Indonesia untuk Windows 64-bit. Ikuti jejak Lingkar Hitam dari kamar kos di Jakarta sampai ke pusat kekuasaan dalam 100 kasus di 12 tahap wilayah.
+Game detektif 2D berbahasa Indonesia untuk Windows 64-bit. Ikuti jejak Lingkar Hitam dari kamar kos di Jakarta sampai ke pusat kekuasaan dalam 25 kasus di 10 tahap wilayah.
 
-**[Unduh prarilis Windows](https://github.com/hairift/TURN-BACK-CRIME/releases/tag/v0.4.0)** · [Daftar pekerjaan](PEKERJAAN.md) · [Status 100 kasus](Dokumentasi/Kampanye.md)
+**[Unduh game untuk Windows](https://github.com/hairift/TURN-BACK-CRIME/releases/tag/v1.0.0)** · [Daftar pekerjaan](PEKERJAAN.md) · [Status 25 kasus](Dokumentasi/Kampanye.md)
+
+Pencipta dan pemegang hak atas karya asli **Muhammad Arif Triyana**. [Lisensi proprietari](LICENSE) mengizinkan permainan pribadi nonkomersial. Untuk bermain, ekstrak seluruh ZIP lalu buka TurnBackCrime.exe.
 
 **Terakhir Terlihat** membuka penyelidikan. Seorang jurnalis ditemukan tewas di kamar kosnya di Jakarta Selatan. Bersama Iptu Arga Pratama dan Ipda Nadira Wicaksana, periksa siapa yang terakhir berada di sana dan mengapa sebuah kontrak proyek pesisir hilang.
 
@@ -20,7 +22,7 @@ Tamatkan dua kasus pembuka lalu pilih **Ke Sunda Kelapa**. Setiap perkara lanjut
 
 Empat tantangan bergantian menguji ketelitian. Cocokkan nomor segel, betulkan jam, tukar potongan foto atau urutkan waktu pencatatan. Setiap kasus lanjutan memberi hingga 100 XP. Setiap 300 XP menaikkan level. Kesalahan mengurangi nilai kasus sampai batas bawah 20 XP.
 
-Di akhir setiap wilayah, pilih perlindungan saksi, keterbukaan arsip atau penelusuran dana. Dua belas keputusan dan XP menentukan satu dari lima akhir. Progres tersimpan di satu slot. Memulai kasus baru dari menu mengganti progres setelah konfirmasi.
+Di akhir setiap wilayah, pilih perlindungan saksi, keterbukaan arsip atau penelusuran dana. Sepuluh keputusan dan XP menentukan satu dari lima akhir. Progres tersimpan di satu slot. Memulai kasus baru dari menu mengganti progres setelah konfirmasi.
 
 ## Dari studio ke pelabuhan
 
@@ -105,9 +107,18 @@ Bandingkan pola sol di laboratorium. Susun tiga peristiwa dari yang paling awal.
 
 Klik **Galeri Tokoh** dari menu untuk melihat enam ekspresi masing-masing pemeran. Pilih [Arga](Dokumentasi/GaleriArga.png), [Nadira](Dokumentasi/GaleriNadira.png), [Fajar](Dokumentasi/GaleriFajar.png), [Sinta](Dokumentasi/GaleriSinta.png), [Hendro](Dokumentasi/GaleriHendro.png), [Maya](Dokumentasi/GaleriMaya.png) atau [Reza](Dokumentasi/GaleriReza.png).
 
+Pilih **Saksi Lain** untuk membuka halaman pemeran berdasarkan kasus. Ada 36 tokoh dengan enam ekspresi per tokoh. Di Pontianak, Bayu berseragam TNI AD. Bagus adalah warga sipil di kasus Arsip Pesisir.
+
+| Galeri Bayu | Pesan dari Sorong |
+|---|---|
+| ![Enam ekspresi Bayu](Dokumentasi/GaleriBayu.png) | ![Sorong](Dokumentasi/Sorong.png) |
+| ![Autopsi di Ambon](Dokumentasi/Ambon.png) | ![Pengarahan di Medan](Dokumentasi/PromosiSumatra.png) |
+
 ## Status dan pengembangan
 
-Prarilis ini mencakup dua kasus pembuka dengan adegan khusus dan 98 perkara ringkas dengan alur interaksi bersama. Tiap perkara memiliki korban, pelaku, motif, temuan dan penghubung cerita sendiri. Potret saksi, latar dan ilustrasi barang dapat berulang. Empat kasus pertama memiliki ilustrasi korban dan autopsi khusus. Kasus 5 hingga 100 memakai potret identitas, satu latar ruang dokter bersama dan laporan interaktif. Dialog bersuara tersedia di kasus pertama. Seluruh tokoh dan kejadian bersifat fiktif. Suara sintetis masih dalam pengujian.
+Dua kasus pembuka memiliki alur khusus. Kasus 3 sampai 25 memakai mekanik penyelidikan bersama dengan bukti, tersangka dan motif masing-masing. Semua kasus memiliki ilustrasi lokasi penemuan korban dan autopsi tersendiri. Beberapa pemeran pendamping muncul kembali. Kasus pertama memuat 36 klip dialog sintetis. Kasus berikutnya memakai dialog tertulis, musik dan efek. Tokoh dan peristiwa dalam game ini fiktif.
+
+Progres lama sejak kasus kelima dilanjutkan dari peta kasus terdekat berikutnya yang dipertahankan, termasuk kasus yang sama jika masih tersedia. Simpanan versi baru terpisah.
 
 - [Daftar pekerjaan](PEKERJAAN.md)
 - [Pengujian](Dokumentasi/Pengujian.md)
@@ -120,8 +131,6 @@ Untuk membangun ulang aplikasi, tutup editor dan jalankan dari direktori proyek 
 
 ~~~powershell
 & 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Unity.exe' -batchmode -nographics -quit -projectPath $pwd -executeMethod Bangun.Windows -logFile unity.log
-Copy-Item Dokumentasi/Lisensi*.txt Hasil/Windows
-Copy-Item Dokumentasi/Audio.md Hasil/Windows
 ~~~
 
 Periksa hasil di Hasil/Windows dan status akhir di unity.log.

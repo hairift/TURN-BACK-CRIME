@@ -11,7 +11,7 @@ Berkas disalin dari koleksi lokal proyek [The Last Knock](https://github.com/hai
 - Besi.ogg memuat default_metal_footstep.1 oleh [mypantsfelldown](https://freesound.org/people/mypantsfelldown/sounds/398937/). [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - Kedua efek bersumber dari [Minetest Game](https://github.com/luanti-org/minetest_game/tree/master/mods/default/sounds).
 
-## Dialog dalam prarilis
+## Dialog dalam rilis
 
 Semua 36 klip dialog kasus pertama merupakan suara sintetis dari Sound. Seluruh giliran Arga, Nadira, dan Fajar berasal dari pengambilan baru. Tidak ada klip Edge TTS di dalam paket atau cabang distribusi. Waktu alibi Fajar ditampilkan pada layar agar pemain bisa membacanya secara tepat. Pengucapan dan kesinambungan intonasi masih perlu ditinjau.
 
@@ -28,4 +28,4 @@ Semua 36 klip dialog kasus pertama merupakan suara sintetis dari Sound. Seluruh 
 
 Nomor berkas Ucapan dimulai dari nol dan mengikuti urutan Naskah.txt. Tiap berkas berupa MP3 mono 24 kHz. Jeda, tingkat suara dan efek telepon disunting sebelum impor. Pilih Dengar di galeri atau Dengar Lagi saat berdialog. Musik mereda otomatis. Profil privat dan berkas sesi pembuatan suara tidak termasuk dalam distribusi.
 
-Kasus 2 sampai 100 menggunakan teks, gambar, musik dan efek tanpa sulih suara dialog. Lisensi musik dan efek di atas berlaku untuk berkas yang disebutkan.
+Kasus 2 sampai 25 menggunakan teks, gambar, musik dan efek tanpa sulih suara dialog. Lisensi musik dan efek di atas berlaku untuk berkas yang disebutkan.
