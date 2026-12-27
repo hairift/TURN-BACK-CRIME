@@ -1,98 +1,23 @@
-Jakarta pembuka|Segel Sunda Kelapa|0|10|24|1|6|Laras Arini|Gilang|mengalihkan alat ukur pesisir|Kamera dasbor merekam pergantian segel 618 dengan 681 dan serangan di ruang timbang|tiket kereta di balik manifes
-Jakarta pembuka|Penumpang Terakhir|1|34|9|2|1|Yusuf Ranu|Lini|menjual identitas penumpang|Tiket ganda membawa cetakan jari petugas yang mengunci korban di gerbong|kartu tamu lantai sebelas
-Jakarta pembuka|Lantai yang Kosong|2|6|35|0|2|Anisa Ratri|Harto|menutup persewaan lantai ilegal|Kunci servis di tangan korban patahannya masih ada di tas teknisi|undangan sidang sewa
-Jakarta pembuka|Sidang Tertutup|14|26|16|4|7|Yunan|Rita|menukar salinan putusan|Cadangan rekaman sidang memperlihatkan penyerahan minuman yang diuji lab|nomor anggota di balik pin
-Jakarta pembuka|Nomor di Balik Pin|3|31|20|3|10|Agus Nara|Bismo|menghapus daftar pemegang pin|Pin patah bernomor 71 cocok dengan pengait di jas penyerang|reservasi kamar di Senen
-Jakarta pembuka|Tamu Hotel Senen|2|9|34|1|8|Ajeng|Riko|mencuri daftar tamu rahasia|Kartu pegawai tertinggal dalam genggaman korban bersama sobekan rompi|pesan suara dari muara
-Jakarta pembuka|Sinyal dari Muara|7|18|4|2|13|Kamal|Dewi|memonopoli kanal radio nelayan|Mikrofon terbuka menangkap ancaman dan suara khas penyiar saat tembakan|lokasi brankas arsip
-Jakarta pembuka|Arsip Pesisir|3|14|31|0|5|Yanti|Bayu|menutup pembayaran reklamasi|Buku induk berlumur darah ditemukan bersama senjata di meja pencatat|kode perjalanan ke Rangkas
-Jawa Barat dan Banten|Gerbong ke Rangkas|1|20|6|1|12|Darto|Melati|membungkam saksi penggusuran|Koper di gerbong menyimpan pisau bernoda darah dan kartu milik pembeli tiket|karcis Merak
-Jawa Barat dan Banten|Tiket Merak|5|8|30|3|6|Mimi|Juna|menjual kuota penyeberangan|Kamera dek merekam penyerang mengejar korban sampai pagar|jadwal jaga Cilegon
-Jawa Barat dan Banten|Jaga Malam Cilegon|12|24|35|0|11|Dedi|Roni|menggelapkan upah lembur|Jam rusak di lokasi menyimpan darah korban dan kulit penyerang pada rantainya|resi toko kamera Bogor
-Jawa Barat dan Banten|Lensa di Bogor|6|4|0|2|7|Tiara|Saras|merebut foto kebun sengketa|Salinan video lensa panjang memperlihatkan wajah penembak di pantulan kaca|nomor vila di Puncak
-Jawa Barat dan Banten|Kunci Vila|11|12|21|4|2|Eka|Johan|merebut hak waris vila|Kunci lemari bahan beracun tersangkut di saku jas pelaku bersama catatan dosis|jadwal siaran Bandung
-Jawa Barat dan Banten|Frekuensi Bandung|7|25|14|3|13|Wawan|Elsa|mencegah siaran audit dana|Mikrofon portabel menyimpan percakapan terakhir dan pengakuan penyunting|nomor rekening koperasi
-Jawa Barat dan Banten|Rekening Koperasi|3|16|27|1|5|Rani|Ganda|menagih utang fiktif|Buku pinjaman membungkus pisau dengan jejak tangan bendahara|surat untuk notaris Cirebon
-Jawa Barat dan Banten|Surat dari Cirebon|11|27|6|0|0|Darma|Tari|menyembunyikan akta palsu|Amplop tersegel memuat foto serangan dari tetangga seberang|alamat galeri Kota Lama
-Jawa Tengah dan Yogyakarta|Jejak di Kota Lama|9|11|18|2|9|Mirah|Guntur|menjual koleksi museum|Sol sepatu yang terekam saat penembakan cocok dengan sobekan karet di ruang koleksi|label batik lawas
-Jawa Tengah dan Yogyakarta|Batik yang Hilang|8|13|25|1|3|Kinasih|Beni|menguasai pola batik keluarga|Ponsel pedagang merekam serangan di balik tirai kios|jadwal pertemuan Pasar Legi
-Jawa Tengah dan Yogyakarta|Jam Pasar Legi|8|28|8|0|11|Marwan|Lastri|menutup pungutan kios|Jam saku milik penyerang terlepas dan pecah di bawah tubuh korban|tiket pertunjukan
-Jawa Tengah dan Yogyakarta|Kursi Penonton|13|0|34|4|1|Ayunda|Aldo|mengambil alih kontrak pertunjukan|Tiket bernomor cocok dengan nota pembelian minuman tercemar yang dibawa petugas|sketsa Kaliurang
-Jawa Tengah dan Yogyakarta|Peta Kaliurang|6|10|28|3|15|Anggi|Wiryo|menggeser batas tanah|Peta sobek melekat pada tali yang ditemukan di tas pengukur|foto dari Bantul
-Jawa Tengah dan Yogyakarta|Kamar Gelap Bantul|3|4|31|0|6|Ratih|Edo|menghalangi cetak foto saksi|Kamera otomatis memotret penyerang saat lampu kilat menyala|kunci loker
-Jawa Tengah dan Yogyakarta|Loker Malioboro|8|34|13|1|2|Ilham|Ningsih|merebut hasil lelang|Kunci bernoda darah membuka loker berisi pakaian penyerang dan pisau|salinan prasasti
-Jawa Tengah dan Yogyakarta|Nama di Prasasti|9|20|11|2|10|Suryo|Sekar|memalsukan asal artefak|Lencana hitam yang terjatuh saat tembakan memiliki nomor kurator|tanda bagasi Madiun
-Jawa Timur|Peron Madiun|1|9|18|3|12|Farida|Raga|menutup penyelundupan suku cadang|Koper petugas menyimpan tali dengan serat kerah korban dan sidik jarinya|laporan Kediri
-Jawa Timur|Laporan dari Kediri|3|31|10|1|7|Bambang|Nurul|menghapus catatan biaya pabrik|Rekaman cadangan dari pintu kantor menunjukkan penyerang membawa pisau|rekaman konser
-Jawa Timur|Nada Sumbang|13|32|0|0|13|Yuda|Larasati|mencuri royalti lagu|Pangkal mikrofon berhias inisial pemain mengandung darah dan sidik jari|kontrak penginapan Batu
-Jawa Timur|Kabut Batu|6|13|35|4|3|Laila|Rudi|menutup penjualan pupuk palsu|Pesan terhapus berisi pengakuan tentang minuman korban|jadwal studio Surabaya
-Jawa Timur|Rekaman Surabaya|7|14|21|2|6|Intan|Haris|merebut rekaman wawancara|Kamera studio menangkap penembak melepas masker di pintu keluar|surat muat Tanjung Perak
-Jawa Timur|Muatan Tanjung Perak|0|24|8|1|4|Tono|Rukmi|mengganti isi kontainer|Segel rusak tertempel pada gagang pisau yang disimpan pengelola|manifes kapal Madura
-Jawa Timur|Manifest Madura|5|27|30|0|5|Fauzan|Irwan|menghapus satu nama awak|Buku nakhoda menyimpan rekaman mini yang menangkap ancaman sebelum pukulan|posisi kapal kosong
-Jawa Timur|Kapal Tanpa Awak|5|30|25|3|8|Arman|Yogi|menjual kapal sitaan|Kartu awak tersangkut dalam simpul tali yang digunakan menyerang korban|nomor gudang Pontianak
-Kalimantan|Gudang Pontianak|0|8|24|2|12|Maya Sari|Anton|menukar peti bantuan|Koper terkunci menyimpan senjata yang cocok dengan proyektil|nama saksi Kapuas
-Kalimantan|Saksi Kapuas|4|28|4|0|6|Teguh|Lina|menutup pembuangan limbah|Kamera tepian sungai menangkap serangan dan nomor perahu yang dipakai|catatan pos Singkawang
-Kalimantan|Pos Singkawang|3|6|30|1|8|Linda|Danu|menjual data pelintas|Kartu masuk dengan noda darah dipakai keluar setelah serangan|koordinat dermaga
-Kalimantan|Di Bawah Dermaga|4|18|35|3|9|Kevin|Jefri|menutupi pencurian solar|Sepatu penyerang terekam di bawah dermaga dan menyimpan serat tali|salinan buku ukur
-Kalimantan|Buku Ukur|6|10|31|0|15|Mira|Tegar|menambah luas konsesi palsu|Peta lipat pembungkus alat pemukul memuat sidik jari petugas|alamat rumah tepian
-Kalimantan|Rumah di Tepian|11|20|16|4|0|Rasyid|Wina|merebut hak sewa rumah|Amplop obat tertukar memuat cap apotek dan tulisan tangan pemesan|tanda kirim Mahakam
-Kalimantan|Muatan Mahakam|5|35|24|1|3|Rizal|Nanda|menjual kembali muatan hilang|Ponsel di anjungan merekam pergumulan dan nama panggilan penyerang|janji temu Balikpapan
-Kalimantan|Janji Balikpapan|2|9|21|2|11|Elina|Rendra|menggagalkan pertemuan saksi|Jam pintar menyalin suara pengakuan penembak ke akun keluarga|batas konsesi
-Kalimantan|Papan Konsesi|6|28|10|0|4|Rahman|Vera|menukar izin lahan|Cap logam bernoda darah ditemukan di mobil pembuat papan|rute Samarinda
-Kalimantan|Rute Samarinda|3|31|6|1|7|Indra|Suci|mengalihkan biaya transportasi|Cadangan kamera loket memperlihatkan penyerang memotong tas dan melukai korban|pesan dari Sorong
-Papua|Pesan dari Sorong|4|15|28|0|3|Marta|Idris|mencegah laporan kapal siluman|Ponsel tahan air merekam wajah penyerang saat korban terjatuh|sandi akses pelabuhan
-Papua|Sandi Pelabuhan|0|24|9|2|8|Jonas|Clara|melepas kontainer tanpa izin|Kartu petugas menempel pada kotak pistol dengan nomor seri yang terlacak|kaset rekaman teluk
-Papua|Suara Teluk|7|4|18|3|13|Nora|Felix|menghentikan protes nelayan|Suara penyerang memanggil korban sebelum kabel mikrofon putus di tangannya|tanda terima Manokwari
-Papua|Tanda Terima Manokwari|8|8|31|1|0|Dina|Martin|menggandakan tagihan es batu|Amplop pembayaran berisi rekaman serangan dari kios sebelah|tiket pesawat Biak
-Papua|Penerbangan Biak|10|30|16|4|1|Titus|Rosa|merebut dokumen penerbangan|Potongan tiket di termos tercemar cocok dengan milik pengantar minuman|kartu akses Timika
-Papua|Kartu Akses Timika|12|35|10|0|8|Samuel|Monika|menutupi kerusakan alat berat|Kartu akses terselip di sarung tangan bernoda darah bersama serpihan alat pemukul|surat dari Sentani
-Papua|Surat dari Sentani|11|14|25|1|5|Anita|Leo|merebut buku kas sekolah|Buku kas berbekas tusukan menyimpan jejak tangan penyerang di sampul dalam|alamat saksi Jayapura
-Papua|Bayangan Jayapura|2|31|6|2|6|Elias|Agnes|menutup transaksi dana beasiswa|Kamera parkir menangkap pantulan wajah penembak di kaca bus|nomor kargo Bitung
-Sulawesi|Kargo Bitung|0|18|24|3|9|Mario|Reinhard|membajak kiriman ikan|Sepatu tahan air menyimpan serat tali dan darah korban di bagian lidah|kunci penginapan Manado
-Sulawesi|Kunci Manado|2|9|21|1|2|Mey|Andre|merebut kontrak akomodasi|Kunci kamar ditemukan dalam kantong sarung pisau milik pengelola|nama tamu asal Palu
-Sulawesi|Tamu di Palu|11|16|12|4|3|Ayu|Nina|menghalangi pembagian warisan|Ponsel memuat video pelaku mengakui pertukaran minuman|pesan tentang lonceng
-Sulawesi|Lonceng Pelabuhan|4|28|30|0|13|Anwar|Rahmat|menutup pungutan tambat|Mikrofon pos merekam ancaman dan pengakuan tepat setelah lonceng berbunyi|izin proyek Kendari
-Sulawesi|Proyek Kendari|12|10|20|2|15|Marlina|Halim|menyamarkan proyek jembatan kosong|Peta yang tertinggal di titik tembak membungkus peluru dengan jejak jari pemilik|resi kiriman Parepare
-Sulawesi|Bukti dari Parepare|1|31|4|1|7|Hamzah|Alya|menjual salinan kesaksian|Salinan rekaman ruang tunggu memperlihatkan pertukaran berkas dan serangan|jadwal makan malam Makassar
-Sulawesi|Malam di Makassar|8|12|34|4|14|Safira|Aditya|menghapus tunggakan pemasok|Uang pembayaran bertanda khusus ditemukan bersama sisa racun di dompet penagih|lokasi saksi di Losari
-Sulawesi|Saksi Losari|4|14|18|3|6|Amirah|Fikri|menghentikan kesaksian kurir|Kamera wisatawan merekam penyerang melilitkan tali dan melarikan diri|bagasi tujuan Gilimanuk
-Bali|Koper Gilimanuk|5|25|8|1|12|Made Jaya|Ni Luh|merebut uang titipan|Koper yang dipindahkan setelah serangan menyimpan pisau bernomor milik pengirim|tanda masuk panggung
-Bali|Lampu Panggung|13|11|35|0|2|Kadek Sari|Wayan|menipu penari soal honor|Kunci panel lampu ada di tas pelaku bersama palu bernoda darah|dua kontrak serupa
-Bali|Tanda Tangan Ganda|3|20|6|3|5|Gede|Putu Ratna|memalsukan tanda tangan seniman|Buku perjanjian menyimpan serat dasi yang dipakai menjerat korban dan DNA pelaku|nomor berkas Denpasar
-Bali|Berkas Denpasar|14|26|16|2|7|Agung|Diah|menghilangkan salinan gugatan|Diska lepas berisi rekaman kamera keamanan saat pelaku menarik senjata|salinan daftar tamu
-Bali|Daftar Tamu|2|34|9|4|0|Komang|Ariani|menutup transaksi vila gelap|Amplop bekas sampel makanan memuat nota pembelian bahan yang ditemukan dokter|nomor perahu Sanur
-Bali|Perahu Sanur|4|28|25|0|11|Ketut|Sena|merebut jalur sewa perahu|Jam penyelam merekam pengakuan pemilik setelah memukul korban|tiket ke Lombok
-Nusa Tenggara|Tiket Lombok|5|13|30|1|1|Rina|Zaini|menjual tiket palsu|Tiket robek di genggaman korban menyambung dengan sobekan pada gagang pisau|cap biro Mataram
-Nusa Tenggara|Cap Mataram|3|31|14|0|4|Zaki|Lestari|meloloskan surat izin palsu|Cap kuningan bernoda darah memiliki sidik jari petugas pada gagangnya|alamat gudang Sumbawa
-Nusa Tenggara|Kotak Sumbawa|0|24|35|3|12|Arif|Bahar|menukar kiriman peralatan klinik|Koper mekanik menyimpan tali dengan rambut korban dan jejak tangan pemilik|daftar pesanan Bima
-Nusa Tenggara|Pesanan Bima|8|8|21|2|3|Salma|Fahmi|menghapus utang pembelian|Rekaman panggilan video memperlihatkan wajah penembak di kaca etalase|kunci kamar Labuan Bajo
-Nusa Tenggara|Kunci Labuan Bajo|2|9|34|1|2|Karina|Tomi|mengambil koleksi koin kapal|Kunci bernoda darah membuka kotak tempat penyerang menyimpan pisau|panggilan dari Kupang
-Nusa Tenggara|Panggilan Kupang|7|18|4|4|13|Yohanes|Regina|menghentikan wawancara buruh|Mikrofon menyala saat pelaku mengakui pencampuran racun kepada rekannya|perintah timbang ulang
-Maluku|Timbang Ulang|0|10|24|0|5|Anisa Putri|Hasan|mengubah berat muatan pala|Buku timbangan menyimpan kartu memori yang merekam pukulan di gudang|sandi pengiriman Ternate
-Maluku|Sandi Ternate|3|31|6|1|7|Salim|Ira|menjual sandi gudang|Salinan video memperlihatkan pemegang sandi membawa pisau keluar dari ruang korban|foto dermaga Tidore
-Maluku|Kamera Tidore|4|4|28|2|6|Nabila|Usman|menghapus foto kapal tanpa izin|Foto beruntun menangkap wajah pria yang mengarahkan pistol ke korban|surat jalan antar pulau
-Maluku|Surat Jalan|5|30|16|3|0|Malik|Lydia|mengganti tujuan pengiriman bantuan|Amplop dokumen berisi pengakuan bertanda tangan terkait penjeratan korban|nomor studio Ambon
-Maluku|Gema Ambon|7|15|25|0|13|Selina|Berto|menguasai hak siar konser|Mikrofon rusak menyimpan jejak pukulan dan sidik jari orang yang menyangkal hadir|jadwal kapal pulang
-Maluku|Kapal Kembali|5|28|18|1|8|Yosef|Taufik|menukar daftar awak yang hilang|Kartu pekerja dengan darah korban disembunyikan bersama pisau di kabin|pesan suara Sabang
-Sumatra|Pesan dari Sabang|4|5|30|2|3|Maryam|Zulfikar|menjual posisi kapal patroli|Video ponsel menunjukkan pantulan orang bersenjata saat korban ditembak|peta menuju Banda Aceh
-Sumatra|Jalur Banda Aceh|3|10|31|0|15|Zahra|Imran|mengalihkan anggaran jalan|Peta terlipat berisi foto pelaku menghantam korban di ruang rapat|nama penjamin Medan
-Sumatra|Nama di Medan|2|21|9|4|5|Daniel|Vina|memakai identitas tamu lama|Buku tamu mencatat pemesan makanan tercemar dan hasil uji tulisan memastikan identitasnya|nomor petugas Belawan
-Sumatra|Petugas Belawan|0|24|35|1|9|Rizwan|Joko|mencuri perangkat pelacak|Di dalam sepatu pelaku ada pecahan gagang pisau yang patah di lokasi|surat dari Padang
-Sumatra|Surat Padang|11|14|27|3|0|Risma|Fadli|menguasai rumah pusaka|Amplop notaris berisi foto penyerang dan jerat yang tertinggal di tangannya|kode transaksi Pekanbaru
-Sumatra|Kode Pekanbaru|3|6|20|2|7|Yulia|Ruslan|memindahkan dana ke rekening bayangan|Diska menyimpan rekaman rapat ketika pemilik rekening menembak auditor|nomor penumpang Batam
-Sumatra|Penumpang Batam|5|34|8|0|1|Dimas|Santi|mengambil tas penumpang|Tiket elektronik merekam identitas pengguna palang yang terekam menyerang korban|jadwal pertemuan Jambi
-Sumatra|Jadwal Jambi|10|30|16|1|11|Ridho|Tasya|menyembunyikan penerbangan sewaan|Jam yang direbut korban menyimpan jejak darah dan nama pemilik di balik tali|alamat redaksi Bengkulu
-Sumatra|Berita Bengkulu|7|4|31|4|13|Lia|Tama|membungkam laporan suap media|Mikrofon menangkap pengakuan penukar gelas setelah ruang siaran kosong|berkas pengadaan Palembang
-Sumatra|Berkas Palembang|3|26|6|0|5|Reza Putra|Yuni|menutup penggandaan biaya sidang|Buku agenda menyimpan kartu memori berisi rekaman pukulan di lorong|tanda tangan pejabat Pangkalpinang
-Sumatra|Tanda Pangkalpinang|12|35|24|2|10|Feri|Yoga|menjual izin tambang palsu|Pin berukir ditemukan bersama pistol yang cocok dengan proyektil dan sidik jari pemegang izin|kunci gudang Bakauheni
-Sumatra|Kunci Bakauheni|0|8|21|3|2|Erni|Satria|menutup rute uang kembali|Kunci bernomor membuka ruang tempat tali disimpan bersama pakaian bernoda darah|alamat di Muara Baru
-Jakarta penutup|Pulang ke Muara|4|28|18|1|6|Rohman|Adi|memusnahkan catatan pengantar uang|Kamera kapal merekam penyerang menyembunyikan pisau di balik peti|nama dua saksi
-Jakarta penutup|Dua Saksi|14|6|30|2|8|Siska|Rangga|menggagalkan sidang saksi kedua|Kartu dinas ditemukan dalam sarung pistol yang ditinggalkan penembak di lorong|rekening perantara
-Jakarta penutup|Rekening Perantara|3|31|16|4|14|Ardiansyah|Novia|menutup asal dana kampanye|Uang bernomor seri dibayarkan kepada pengantar racun yang mengenali pemesannya|catatan meja jaksa
-Jakarta penutup|Meja Jaksa|14|2|26|0|4|Sekar Ayu|Wisnu|menghentikan dakwaan terhadap sponsor|Cap pengesahan di meja jaksa memuat darah korban dan sidik jari pemilik ruangan|rekaman perintah lisan
-Jakarta penutup|Perintah Lisan|7|18|33|1|13|Pandu|Surya|memutus hubungan dengan jaksa|Mikrofon rapat menangkap pengakuan pejabat tentang pisau yang disembunyikan|panggilan rapat darurat
-Jakarta penutup|Rapat Darurat|15|16|21|2|7|Arini|Darwin|merebut hak suara komite|Cadangan konferensi video merekam penembak saat peserta lain telah keluar|nomor kursi kedua
-Jakarta penutup|Kursi Kedua|15|20|9|3|11|Nugraha|Dian|melindungi penyandang dana wakil presiden|Jam korban merekam pergulatan dan suara ajudan yang mengaku menjeratnya|log telepon istana
-Jakarta penutup|Telepon Istana|15|14|33|0|3|Raisa|Baskara|menyembunyikan perintah dari kantor wakil presiden|Ponsel protokol merekam wakil presiden memukul korban dengan patung meja|daftar pendiri Lingkar Hitam
-Jakarta penutup|Lingkar Hitam|14|26|21|2|10|Galih|Samudra|melindungi pendiri Lingkar Hitam|Pin ketua bernomor satu menyimpan kamera kecil yang merekam serangan kepala pengamanan|surat asli pembentukan jaringan
-Jakarta penutup|Harga Kebenaran|15|31|20|1|0|Raditya|Pramudya|mengubur bukti bahwa presiden mendirikan jaringan|Amplop terakhir berisi salinan video terverifikasi yang memperlihatkan presiden menyerang saksi kunci|arsip lengkap perkara nasional
+Jakarta|Segel Sunda Kelapa|0|10|24|1|6|Laras Arini|Gilang|mengalihkan alat ukur pesisir|Kamera dasbor merekam pergantian segel 618 dengan 681 dan serangan di ruang timbang|tiket kereta di balik manifes
+Jakarta|Penumpang Terakhir|1|34|9|2|1|Yusuf Ranu|Lini|menjual identitas penumpang|Tiket ganda membawa cetakan jari petugas yang mengunci korban di gerbong|kartu tamu lantai sebelas
+Jakarta|Lantai yang Kosong|2|6|35|0|2|Anisa Ratri|Harto|menutup persewaan lantai ilegal|Ujung kunci di tas Harto pas dengan patahan dalam genggaman Anisa. Rekaman lift menempatkannya di lokasi|undangan sidang sewa
+Jakarta|Sidang Tertutup|14|26|16|4|7|Yunan|Rita|menukar salinan putusan|Cadangan rekaman sidang memperlihatkan penyerahan minuman yang diuji lab|nomor anggota di balik pin
+Jakarta|Nomor di Balik Pin|3|31|20|3|10|Agus Nara|Bismo|menghapus daftar pemegang pin|Pin patah bernomor 71 cocok dengan pengait di jas penyerang|reservasi kamar di Senen
+Jakarta|Tamu Hotel Senen|2|9|34|1|8|Ajeng|Riko|mencuri daftar tamu rahasia|Kartu pegawai tertinggal dalam genggaman korban bersama sobekan rompi|pesan suara dari muara
+Jakarta|Sinyal dari Muara|7|18|4|2|13|Kamal|Dewi|memonopoli kanal radio nelayan|Mikrofon terbuka menangkap ancaman dan suara khas penyiar saat tembakan|lokasi brankas arsip
+Jakarta|Arsip Pesisir|3|14|31|0|5|Yanti|Bagus|menutup pembayaran reklamasi|Buku induk berlumur darah ditemukan bersama senjata di meja pencatat|kode perjalanan ke Rangkas
+Banten|Gerbong ke Rangkas|1|20|6|1|12|Darto|Melati|membungkam saksi penggusuran|Koper di gerbong menyimpan pisau bernoda darah dan kartu milik pembeli tiket|karcis Merak
+Banten|Tiket Merak|5|8|30|3|6|Mimi|Juna|menjual kuota penyeberangan|Kamera dek merekam penyerang mengejar korban sampai pagar|jadwal jaga Cilegon
+Banten|Jaga Malam Cilegon|12|24|35|0|11|Dedi|Roni|menggelapkan upah lembur|Jam rusak di lokasi menyimpan darah korban dan kulit penyerang pada rantainya|resi toko kamera Bogor
+Jawa Barat|Lensa di Bogor|6|4|0|2|7|Tiara|Saras|merebut foto kebun sengketa|Salinan video lensa panjang memperlihatkan wajah penembak di pantulan kaca|nomor vila di Puncak
+Jawa Barat|Kunci Vila|11|12|21|4|2|Eka|Johan|merebut hak waris vila|Kunci lemari bahan beracun tersangkut di saku jas pelaku bersama catatan dosis|jadwal siaran Bandung
+Jawa Barat|Frekuensi Bandung|7|25|14|3|13|Wawan|Elsa|mencegah siaran audit dana|Mikrofon portabel menyimpan percakapan terakhir dan pengakuan penyunting|nomor rekening koperasi
+Jawa Barat|Rekening Koperasi|3|16|27|1|5|Rani|Ganda|menagih utang fiktif|Buku pinjaman membungkus pisau dengan jejak tangan bendahara|surat untuk notaris Cirebon
+Jawa Barat|Surat dari Cirebon|11|27|6|0|0|Darma|Tari|menyembunyikan akta palsu|Amplop tersegel memuat foto serangan dari tetangga seberang|alamat galeri Kota Lama
+Semarang|Jejak di Kota Lama|9|11|18|2|9|Mirah|Guntur|menjual koleksi museum|Sol sepatu yang terekam saat penembakan cocok dengan sobekan karet di ruang koleksi|surat jalan peti museum ke Pontianak
+Pontianak|Gudang Pontianak|0|8|24|2|12|Maya Sari|Anton|menukar peti bantuan|Koper terkunci menyimpan senjata yang cocok dengan proyektil|foto kapal tanpa manifes menuju Sorong
+Sorong|Pesan dari Sorong|4|15|28|0|3|Marta|Idris|mencegah laporan kapal siluman|Ponsel tahan air merekam wajah penyerang saat korban terjatuh|bukti transfer ke pemasok di Makassar
+Makassar|Malam di Makassar|8|12|34|4|14|Safira|Aditya|menghapus tunggakan pemasok|Uang pembayaran bertanda khusus ditemukan bersama sisa racun di dompet penagih|kontrak siaran konser di Ambon
+Ambon|Gema Ambon|13|15|25|0|13|Selina|Berto|menguasai hak siar konser|Mikrofon rusak menyimpan jejak pukulan dan sidik jari orang yang menyangkal hadir|reservasi hotel atas nama lama di Medan
+Medan|Nama di Medan|2|21|9|4|5|Daniel|Vina|memakai identitas tamu lama|Buku tamu mencatat pemesan makanan tercemar dan hasil uji tulisan memastikan identitasnya|amplop untuk Raditya di gedung arsip Jakarta
+Jakarta|Harga Kebenaran|15|31|20|1|0|Raditya|Pramudya|mengubur bukti bahwa presiden mendirikan jaringan|Video dari diska di amplop memperlihatkan Pramudya menyerang Raditya dengan pembuka surat. Tim digital memverifikasi rekaman|arsip lengkap perkara nasional

@@ -37,24 +37,37 @@ public sealed partial class Rekaman
             (new Rect(412,515,216,135),"Laporan dokter","Cedera pada paru menyebabkan perdarahan. Arah luka cocok dengan posisi Yusuf di kursi.")
         }
     };
-    Pemeriksaan FotoAktif()=>data.nomor==3?tkpLaras:tkpYusuf;
-    readonly Pemeriksaan ruangNasional=new Pemeriksaan { sumber="RuangDokter" };
+    Pemeriksaan lokasiAktif,labAktif;
     int nomorRuang;
-    Pemeriksaan PemeriksaanAktif()
+    string[] temuanFoto;
+    Pemeriksaan FotoAktif()=>data.nomor==3?tkpLaras:data.nomor==4?tkpYusuf:BerkasKhusus(false);
+    Pemeriksaan PemeriksaanAktif()=>data.nomor==3?bedahLaras:data.nomor==4?bedahYusuf:BerkasKhusus(true);
+
+    Pemeriksaan BerkasKhusus(bool lab)
     {
-        if(data.nomor==3) return bedahLaras;
-        if(data.nomor==4) return bedahYusuf;
         if(nomorRuang!=data.nomor)
         {
+            // Hanya simpan pasangan gambar kasus berjalan.
+            if(lokasiAktif?.gambar) Resources.UnloadAsset(lokasiAktif.gambar);
+            if(labAktif?.gambar) Resources.UnloadAsset(labAktif.gambar);
+            lokasiAktif=labAktif=null;
             nomorRuang=data.nomor;
-            ruangNasional.judul="AUTOPSI     •     "+Kini.korban.ToUpperInvariant();
-            ruangNasional.tanda=new[]{
-                (new Rect(380,422,193,161),"Identitas","Identitas korban dikonfirmasi sebagai "+Kini.korban+". Cocokkan label meja dengan lembar pemeriksaan."),
-                (new Rect(909,43,315,144),"Pemeriksaan luar",luar[Kini.sebab]),
-                (new Rect(936,220,215,112),"Sampel",Kini.sebab==4?"Dokter meminta uji toksikologi. Baca hasilnya di map.":"Sampel sudah dicatat. Periksa laporan dokter untuk membedakan sebab kematian dari dugaan awal."),
-                (new Rect(910,460,262,172),"Laporan dokter",dalamTubuh[Kini.sebab])
-            };
         }
-        return ruangNasional;
+        if((lab?labAktif:lokasiAktif)!=null)return lab?labAktif:lokasiAktif;
+        temuanFoto??=Resources.Load<TextAsset>("Temuan").text.Trim().Split('\n');
+        int id=asal[data.nomor-1];
+        var berkas=new Pemeriksaan {
+            sumber="Perkara/"+id.ToString("000")+(lab?"Autopsi":"TKP"),
+            judul=(lab?"AUTOPSI":"TKP")+"     \u2022     "+Kini.korban.ToUpperInvariant(),
+            tanda=new (Rect,string,string)[4]
+        };
+        for(int i=0;i<4;i++)
+        {
+            var a=temuanFoto[8*(data.nomor-5)+(lab?4:0)+i].Trim().Split('|');
+            if(int.Parse(a[0])!=id)throw new System.Exception("Nomor foto tidak cocok "+id);
+            berkas.tanda[i]=(new Rect(12.8f*int.Parse(a[1])-44,7.2f*int.Parse(a[2])-40,88,80),a[3],a[4]);
+        }
+        if(lab) labAktif=berkas;else lokasiAktif=berkas;
+        return berkas;
     }
 }

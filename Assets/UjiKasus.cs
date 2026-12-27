@@ -160,12 +160,12 @@ public sealed partial class Rekaman
         yield return Tekan(1010,415);
         QualitySettings.vSyncCount=0;
         Application.targetFrameRate=240;
-        for(int n=3;n<=100;n++)
+        for(int n=3;n<=25;n++)
         {
             if(tahap!=Peta || data.nomor!=n) {Debug.LogError("Peta gagal "+n);Application.Quit(2);yield break;}
             yield return Tekan(959,613);
             for(int j=0;j<2;j++) yield return Tekan(1025,628);
-            if(n<=4) yield return UjiFoto(FotoAktif());
+            yield return UjiFoto(FotoAktif());
             for(int i=0;i<3;i++)
             {
                 var r=Letak(i);
@@ -223,9 +223,9 @@ public sealed partial class Rekaman
             if(n==batas[Wilayah]) yield return Tekan(177+394*(Wilayah%3),625);
             else yield return Tekan(976,630);
         }
-        int[] jalur={12,1200,120000,606,40404};
-        for(int i=0;i<5;i++) if(PilihAkhir(jalur[i],9700)!=i) Debug.LogError("Akhir gagal "+i);
-        if(tahap==Tamat && data.putusan==4) Debug.Log("KAMPANYE LULUS 100");
+        int[] jalur={10,1000,100000,505,30304};
+        for(int i=0;i<5;i++) if(PilihAkhir(jalur[i],2250)!=i) Debug.LogError("Akhir gagal "+i);
+        if(tahap==Tamat && data.putusan==4) Debug.Log("KAMPANYE LULUS 25");
         else Debug.LogError("Penutup nasional gagal");
         Application.Quit();
     }

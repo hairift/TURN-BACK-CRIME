@@ -22,7 +22,7 @@ public sealed partial class Rekaman
     public static void ValidasiKampanye(string[] baris)
     {
         var judulUnik=new HashSet<string>();
-        if(baris.Length!=98) throw new Exception("Periksa jumlah kasus");
+        if(baris.Length!=23) throw new Exception("Periksa jumlah kasus");
         foreach(var s in baris) if(!judulUnik.Add(new Peristiwa(s).nama)) throw new Exception("Judul berulang");
     }
     Peristiwa[] daftar;
@@ -30,15 +30,15 @@ public sealed partial class Rekaman
     Texture2D warga,lokasiBaru,jejakBaru,pulau;
     readonly string[] objek={"Amplop","Tiket","Kunci","Ponsel","Segel","Buku","Kamera","Diska","Kartu","Sepatu","Pin","Jam","Koper","Mikrofon","Uang","Peta"};
     readonly string[] sebab={"Benturan","Luka tusuk","Luka tembak","Jeratan","Keracunan"};
-    readonly string[] luar={"Memar luas di pelipis. Tidak ada luka tembus.","Luka sempit dengan tepi rata di dada.","Lubang kecil pada pakaian dan luka bulat di dada.","Ada bekas tekanan yang melingkari leher.","Tidak ditemukan cedera fisik yang mematikan."};
+    readonly string[] luar={"Ditemukan memar di bagian kepala. Tidak ada luka tembus.","Luka sempit dengan tepi rata di dada.","Lubang kecil pada pakaian dan luka bulat di dada.","Ada bekas tekanan yang melingkari leher.","Tidak ditemukan cedera fisik yang mematikan."};
     readonly string[] dalamTubuh={"Dokter menemukan retak tulang tengkorak dan perdarahan di kepala.","Dokter menemukan saluran luka dari benda tajam dan perdarahan dalam.","Tim dokter menyerahkan proyektil kepada petugas balistik.","Dokter menyimpulkan korban kekurangan oksigen akibat tekanan tali pada leher.","Uji toksikologi mengonfirmasi zat beracun sebagai penyebab kematian."};
     readonly string[] alibi={"Saya di luar kota saat kejadian. Ada siaran langsungnya.","Saat itu saya naik kereta di kota lain.","Saat kejadian saya sedang diperiksa di bandara."};
     readonly string[] saksi={"Siaran langsung menunjukkan orang ini di kota lain.","Kamera stasiun merekamnya sedang naik kereta di tempat lain.","Waktu pada rekaman bandara cocok dengan jam kejadian. Dua petugas mengenalinya."};
     readonly string[] pria={"Andi","Hamdan","Paul","Bima","Hendra","Joni","Tommy","Imam","Firman","Omar","Yanto","Tono","Pandu","Arman","Sandy","Rian","Geri","Erik"};
     readonly string[] wanita={"Mega","Ade","Niken","Sinta","Salsa","Aini","Tia","Dinda","Yati","Sarah","Tari","Sari","Dewi","Nuri","Rina","Lusi","Alin","Naomi"};
     readonly string[] marga={"Pradana","Anggara","Mahesa","Santoso","Raharja","Wibawa","Utama","Sanjaya","Kurnia","Wijaya","Cahya","Saputra","Asmara","Baskara","Ananta"};
-    readonly int[] batas={10,18,26,34,44,52,60,66,72,78,90,100};
-    readonly Vector2[] titikWilayah={new Vector2(106.8f,-6.2f),new Vector2(107.6f,-6.9f),new Vector2(110.4f,-7.7f),new Vector2(112.7f,-7.4f),new Vector2(114,0),new Vector2(137,-4),new Vector2(121,-2),new Vector2(115.2f,-8.4f),new Vector2(120,-8.6f),new Vector2(128.2f,-3.5f),new Vector2(101,0),new Vector2(106.8f,-6.2f)};
+    readonly int[] batas={10,13,18,19,20,21,22,23,24,25};
+    readonly Vector2[] titikWilayah={new Vector2(106.8f,-6.2f),new Vector2(106.1f,-6.1f),new Vector2(107.6f,-6.9f),new Vector2(110.4f,-7),new Vector2(109.34f,-.02f),new Vector2(131.25f,-.88f),new Vector2(119.41f,-5.14f),new Vector2(128.18f,-3.69f),new Vector2(98.67f,3.59f),new Vector2(106.8f,-6.2f)};
     int Wilayah=>Array.FindIndex(batas,x=>data.nomor<=x);
     // Acak urutan secara tetap agar posisi tidak berubah setelah memuat simpanan.
     int Urut(int garam,int batasAtas)=>new System.Random(data.nomor*779+garam*23+data.nomor*data.nomor*garam).Next(batasAtas);
@@ -309,7 +309,7 @@ public sealed partial class Rekaman
     public static int PilihAkhir(int mandat,int poin)
     {
         int a=mandat%100,b=mandat/100%100,c=mandat/10000;
-        if(a>=3 && b>=3 && c>=3 && poin>=8000) return 4;
+        if(a>=3 && b>=3 && c>=3 && poin>=1850) return 4;
         if(a>Math.Max(b,c)) return 0;
         if(b>Math.Max(a,c)) return 1;
         if(c>Math.Max(a,b)) return 2;
@@ -323,7 +323,7 @@ public sealed partial class Rekaman
         if(tamat) Tokoh(0,5,true,true);
         else Sel(warga,WajahBaru(Jawaban),new Rect(65,129,370,370),6);
         Bingkai(new Rect(469,117,742,399),tinta,baja);
-        Tulis(new Rect(496,141,689,68),tamat?"LINGKAR HITAM     •     100 KASUS":Kini.pelaku.ToUpperInvariant()+" DITANGKAP",32,emas);
+        Tulis(new Rect(496,141,689,68),tamat?"LINGKAR HITAM     •     25 KASUS":Kini.pelaku.ToUpperInvariant()+" DITANGKAP",32,emas);
         string hasil=tamat?"Presiden fiktif Pramudya beserta pengurus Lingkar Hitam menghadapi proses hukum. "+akhirCerita[data.putusan]:
             "Motifnya, "+Kini.motif+". "+Kini.korban+" meninggal akibat "+sebab[Kini.sebab].ToLowerInvariant()+".\n\nPetunjuk baru ditemukan, "+Kini.petunjuk+".";
         Tulis(new Rect(496,215,675,266),hasil,26,putih,false,true);
@@ -338,12 +338,12 @@ public sealed partial class Rekaman
             if(Tombol(new Rect(850,589,355,73),"KASUS BERIKUTNYA")) MulaiWilayah(data.nomor+1);
             return;
         }
-        Tulis(new Rect(60,514,1148,65),"Pilih prioritas wilayah. Dua belas keputusan menentukan akhir cerita.",23,putih,true,true);
+        Tulis(new Rect(60,514,1148,65),"Pilih prioritas wilayah. Sepuluh keputusan menentukan akhir cerita.",23,putih,true,true);
         for(int i=0;i<3;i++)
             if(Tombol(new Rect(58+i*394,594,371,70),keputusan[i]))
             {
                 data.mandat+=i==0?1:i==1?100:10000;
-                if(data.nomor==100) {data.putusan=PilihAkhir(data.mandat,data.poin);Pindah(Tamat);}
+                if(data.nomor==25) {data.putusan=PilihAkhir(data.mandat,data.poin);Pindah(Tamat);}
                 else MulaiWilayah(data.nomor+1);
                 return;
             }

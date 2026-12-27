@@ -7,6 +7,20 @@ public static class Bangun
 {
     public static void Windows()
     {
+        foreach(var folder in new[]{"Perkara","Reaksi"})
+        foreach(var id in AssetDatabase.FindAssets("t:Texture2D",new[]{"Assets/Resources/"+folder}))
+        {
+            var jalurFoto=AssetDatabase.GUIDToAssetPath(id);
+            var atur=(TextureImporter)AssetImporter.GetAtPath(jalurFoto);
+            if(atur.npotScale!=TextureImporterNPOTScale.None || atur.mipmapEnabled)
+            {
+                atur.npotScale=TextureImporterNPOTScale.None;
+                atur.mipmapEnabled=false;
+                atur.alphaIsTransparency=folder=="Reaksi";
+                atur.SaveAndReimport();
+            }
+        }
+        PlayerSettings.bundleVersion="1.0.0";
         foreach(var nama in new[]{"Sari","Damar","Niko","Rupiah","Yusuf","AutopsiYusuf","Laras","AutopsiLaras","RuangDokter","Rizky","AutopsiRizky","Bagas","AutopsiBagas","SaksiStudio","BuktiStudio","Warga","Lokasi","Jejak","Identitas0","Identitas1","Identitas2"})
         {
             var impor=(TextureImporter)AssetImporter.GetAtPath("Assets/Resources/"+nama+".png");

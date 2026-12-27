@@ -98,20 +98,38 @@ public sealed partial class Rekaman
         Array.Clear(ditemukan,0,6);
         Pindah(21);
     }
+    const string kunciBaru="Rute25", kunciLama="BerkasRizky";
+    bool AdaSimpanan=>PlayerPrefs.HasKey(kunciBaru)||PlayerPrefs.HasKey(kunciLama);
+    // Pertahankan berkas asli. Perkara lama yang terpotong berlanjut di tujuan terdekat berikutnya.
+    static void Migrasi(Catatan lama)
+    {
+        if(lama.layar<Peta || lama.nomor<3 || lama.nomor>100) return;
+        int nomor=Array.FindIndex(asal,x=>x>=lama.nomor)+1;
+        lama.nomor=nomor;
+        lama.poin=Mathf.Min(lama.poin,(nomor-3)*100);
+        if(lama.layar==Tamat && nomor==25){lama.poin=Mathf.Min(2300,lama.poin);return;}
+        if(nomor<5)return;
+        lama.layar=Peta;
+        lama.baris=lama.petak=lama.medis=lama.catatanDokter=lama.fotoLokasi=lama.wawancara=lama.gagal=0;
+        lama.orang=lama.barang=-1;
+        lama.keping=27;
+    }
     void Simpan()
     {
         if((pengujian && !ujiKlik) || tahap==5 || tahap==6 || tahap==22) return;
         data.layar=tahap; data.baris=baris; data.jam=koreksi; data.kamar=0;
         for(int i=0;i<6;i++) if(ditemukan[i]) data.kamar|=1<<i;
         if(ujiKlik) {salinanUji=JsonUtility.ToJson(data);return;}
-        PlayerPrefs.SetString("BerkasRizky",JsonUtility.ToJson(data));
+        PlayerPrefs.SetString(kunciBaru,JsonUtility.ToJson(data));
         PlayerPrefs.Save();
     }
     void OnApplicationQuit() => Simpan();
     void Muat()
     {
-        var simpan=JsonUtility.FromJson<Catatan>(ujiKlik?salinanUji:PlayerPrefs.GetString("BerkasRizky"));
-        if(simpan==null || simpan.layar<0 || simpan.layar==22 || simpan.layar>PemeriksaanSaksi || (simpan.layar>=Peta && (simpan.nomor<3 || simpan.nomor>100))) return;
+        bool lama=!ujiKlik && !PlayerPrefs.HasKey(kunciBaru);
+        var simpan=JsonUtility.FromJson<Catatan>(ujiKlik?salinanUji:PlayerPrefs.GetString(lama?kunciLama:kunciBaru));
+        if(lama && simpan!=null) Migrasi(simpan);
+        if(simpan==null || simpan.layar<0 || simpan.layar==22 || simpan.layar>PemeriksaanSaksi || (simpan.layar>=Peta && (simpan.nomor<3 || simpan.nomor>25))) return;
         // Simpanan lama yang sudah melewati lab tetap bisa melengkapi laporan.
         if(simpan.layar>=17 && simpan.layar<=18 && !simpan.laporan)
         { simpan.layar=RuangAutopsi; simpan.baris=0; }

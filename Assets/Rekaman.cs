@@ -90,15 +90,15 @@ public sealed partial class Rekaman : MonoBehaviour
         int[] urutan={0,1,2,3,4,4,2,4,0,5,2,6,6,6,2,2,7,7,0,8,9,10,11,12,13,14,15,16,17,18,19,19,20,21,18,6,6,6,6,23,24,25,26,27,28,29,30,31,32,33,34,35,35,36,37,38,39,40,41,36,42,43,43,43,43,32,32,32,45,46,46,44,44,47,47,43,44,45,46,44};
         for(int i=0;i<urutan.Length;i++)
         {
-            if(i>=65){data.nomor=i<68?2:i>=77?4:i==70?5:i==71?35:i==72 || i==74?79:i==75?93:3;data.poin=0;if(i>=68)SiapkanNusantara();}
-            if(i>=53 && i<=64) {data.nomor=i==59?45:i==60?100:3;SiapkanNusantara();}
+            if(i>=65){data.nomor=i<68?2:i>=77?4:i==70?5:i==71?20:i==72 || i==74?24:i==75?25:3;data.poin=0;if(i>=68)SiapkanNusantara();}
+            if(i>=53 && i<=64) {data.nomor=i==59?21:i==60?25:3;SiapkanNusantara();}
             Pindah(urutan[i]);
             if(i==54){data.petak=1<<BarangBenar;baris=BarangBenar+1;}
             if(i==55)data.medis=3;
             if(i==56){data.orang=Jawaban;data.wawancara=7;}
             if(i==57)data.barang=BarangBenar;
             if(i>=61 && i<=64){data.nomor=3+i-61;data.keping=27;}
-            if(i==60){data.putusan=4;data.poin=9500;}
+            if(i==60){data.putusan=4;data.poin=2250;}
             if(i==30) baris=2;
             if(i==31) baris=4;
             if(i==34) tinjau=7;
@@ -454,10 +454,10 @@ public sealed partial class Rekaman : MonoBehaviour
         Tulis(new Rect(75,333,520,104),"TERLIHAT",103,putih);
         Kotak(new Rect(83,443,356,6),merah);
         GUI.matrix=awal;
-        if(PlayerPrefs.HasKey("BerkasRizky") && Tombol(new Rect(95,474,307,46),"LANJUTKAN")) Muat();
+        if(AdaSimpanan && Tombol(new Rect(95,474,307,46),"LANJUTKAN")) Muat();
         if(Tombol(new Rect(95,526,307,50),"KASUS BARU"))
         {
-            if(PlayerPrefs.HasKey("BerkasRizky") && !pengujian) Pindah(22);
+            if(AdaSimpanan && !pengujian) Pindah(22);
             else Baru();
         }
         if(Tombol(new Rect(95,584,307,52),"GALERI TOKOH",false)) Pindah(6);

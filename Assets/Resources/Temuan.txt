@@ -1,0 +1,168 @@
+5|9|82|kartu|Akses lantai sebelas.
+5|32|87|kunci|Ujung kunci hilang.
+5|81|87|undangan|Undangan sidang sewa.
+5|90|34|tas alat|Tas teknisi Harto.
+5|91|15|rontgen|Retak dekat pelipis.
+5|24|87|kepala kunci|Ukiran bunga kunci servis.
+5|52|88|ujung bergigi|Ujung dari tas pas dengan patahan.
+5|77|87|kartu|Catatan akses terakhir.
+6|41|46|pin|Pin pengadilan.
+6|42|76|teh|Teh diantar setelah sidang.
+6|80|69|putusan|Dua halaman berbeda.
+6|79|89|diska|Salinan sidang.
+6|14|76|cangkir|Sisa teh di dasar.
+6|34|76|sampel|Pembanding dari teko.
+6|55|79|grafik|Racun hanya pada cangkir.
+6|83|76|kacamata|Kacamata Yunan utuh.
+7|26|25|tali|Tali dekat laci.
+7|11|65|daftar|Satu nama dicoret.
+7|67|52|kartu|Akses arsip.
+7|62|87|pin|Pengait patah bernomor 71.
+7|18|40|bekas tekanan|Tekanan melingkari leher.
+7|81|14|mikroskop|Serat gelap pada pengait.
+7|46|83|tali|Pilinan sesuai pola kulit.
+7|78|84|diagram|Arah tekanan.
+8|47|40|robekan|Kain dada tersayat.
+8|14|86|rompi|Potongan rompi hotel.
+8|31|86|kartu|Nomor pegawai terbaca.
+8|74|79|buku|Halaman tamu dicabut.
+8|25|68|batik|Serat terputus lurus.
+8|40|65|anting|Perhiasan lengkap.
+8|21|88|rompi|Serat cocok dengan rompi.
+8|46|84|diagram|Luka menembus dada.
+9|51|32|mikrofon|Mikrofon masih aktif.
+9|75|51|kemeja|Lubang pada kain.
+9|47|79|perekam|Suara penyiar sebelum letusan.
+9|80|90|selongsong|Selongsong di bawah meja.
+9|55|17|rontgen|Bayangan logam di dada.
+9|70|53|blangkon|Blangkon dekat kursi.
+9|92|61|batik|Lubang sejajar dengan luka.
+9|73|71|proyektil|Proyektil untuk balistik.
+10|40|37|buku|Pembayaran ditimpa tinta.
+10|41|52|pemberat|Sudut logam bernoda.
+10|20|78|peta|Batas reklamasi berubah.
+10|64|84|tiket|Tujuan Rangkasbitung.
+10|12|20|pemindaian|Perdarahan kepala.
+10|26|36|kacamata|Gagang bengkok.
+10|15|56|pemberat|Sudut cocok dengan memar.
+10|80|52|memar|Benturan sebelum jatuh.
+11|24|46|batik|Kain tersayat.
+11|76|61|kartu|Kartu dalam koper.
+11|89|57|tiket feri|Tujuan Merak.
+11|72|83|pisau|Pisau dari koper.
+11|16|55|kemeja|Tepi luka cocok dengan sobekan.
+11|26|52|pisau|Lebar bilah sesuai.
+11|22|81|diagram|Pembuluh darah terluka.
+11|32|77|usap|Usap gagang pisau.
+12|12|6|kamera|Kamera menghadap pagar.
+12|88|31|tali|Simpul masih utuh.
+12|53|90|karcis|Kursi terjual dua kali.
+12|12|89|jadwal|Nama petugas berulang.
+12|21|77|tali|Pola jeratan cocok.
+12|39|81|perhiasan|Perhiasan lengkap.
+12|62|76|batik|Serat di kerah.
+12|89|72|serat|Serat sejenis pada tali.
+13|63|73|jam|Rantai jam putus.
+13|44|66|kunci pas|Logam tergores.
+13|87|55|lembur|Lembur tidak dibayar.
+13|91|75|resi|Toko di Bogor.
+13|86|29|memar|Pola benturan.
+13|19|78|jam|Darah Dedi pada rantai.
+13|42|79|usap|Kulit kedua pada pengait.
+13|82|78|rompi|Salinan jadwal.
+14|79|15|kaca retak|Pecah ke arah dalam.
+14|9|69|kamera|Lensa menghadap kebun.
+14|28|88|diska|Cadangan video.
+14|39|87|kunci|Kunci vila.
+14|88|21|rontgen|Bayangan logam.
+14|76|51|ikat kepala|Kain utuh.
+14|93|70|blus|Lubang bulat di dada.
+14|70|85|proyektil|Proyektil untuk lab.
+15|28|78|minuman|Minuman tersisa.
+15|47|86|wasiat|Ahli waris disisipkan.
+15|90|50|kunci di jas|Kunci kecil di jas.
+15|89|18|lemari|Lemari tidak rusak.
+15|63|28|grafik|Hasil cocok dengan minuman.
+15|61|55|gelas|Jejak zat di dasar.
+15|74|54|sampel|Pembanding dari lemari.
+15|88|66|batik|Pakaian utuh.
+16|15|24|penyuara kuping|Siaran terputus.
+16|15|79|mikrofon|Percakapan di luar siaran.
+16|68|54|kabel|Kabel terkelupas.
+16|77|76|rekening|Nomor koperasi.
+16|38|76|jangka sorong|Lebar bekas tekanan.
+16|50|79|kabel|Kabel sesuai pola.
+16|66|78|diagram|Arah tekanan leher.
+16|86|77|kemeja|Serat kabel di kerah.
+17|14|60|buku|Nama peminjam berulang.
+17|25|73|pisau|Pisau dibungkus buku.
+17|40|78|kalkulator|Tagihan palsu.
+17|25|89|amplop|Alamat notaris.
+17|13|38|kacamata|Lensa utuh.
+17|29|35|pisau|Bilah untuk lab.
+17|46|39|diagram|Luka menembus dada.
+17|28|56|robekan|Kain tersayat.
+18|9|57|penahan buku|Ujung penyok.
+18|28|86|amplop|Segel utuh.
+18|49|85|foto bangunan|Rumah seberang.
+18|74|79|akta|Tanda tangan berbeda.
+18|84|17|rontgen|Garis retak.
+18|86|39|memar|Memar kepala.
+18|26|83|serpihan|Serpihan dari penahan.
+18|52|80|batik|Debu rak di bahu.
+19|12|33|kain|Koleksi galeri.
+19|81|25|lemari|Lemari terbuka.
+19|38|82|tapak|Arah langkah.
+19|57|92|serpihan|Karet terlepas.
+19|27|80|lubang batik|Lubang di blus.
+19|48|80|anting|Anting diamankan.
+19|63|84|proyektil|Logam dari tubuh.
+19|85|78|diagram|Jalur proyektil.
+35|18|85|gembok|Koper terkunci.
+35|47|91|segel|Segel dipotong.
+35|61|91|selongsong|Selongsong di lantai.
+35|89|62|peti|Lambang peti sama.
+35|15|82|kacamata|Bingkai utuh.
+35|49|76|robekan|Lubang di bawah bahu.
+35|68|81|proyektil|Proyektil untuk lab.
+35|86|83|selongsong|Selongsong gudang.
+45|14|81|ponsel|Rekaman tangga.
+45|48|87|jejak|Arah kapal.
+45|60|83|kartu|Akses pelabuhan.
+45|85|46|tangga|Anak tangga patah.
+45|53|42|serpihan|Cat biru pada kayu.
+45|66|37|serat|Bintik biru di batik.
+45|77|42|sepatu|Bandingkan sol.
+45|91|43|pemindaian|Cedera kepala.
+59|11|70|minuman|Teh tersisa.
+59|35|75|buku|Tunggakan pemasok.
+59|52|93|bungkus|Sudut disobek.
+59|85|78|uang|Silang biru.
+59|19|72|gelas|Minuman diisolasi.
+59|39|81|bungkus|Serbuk di lipatan.
+59|59|76|sampel|Sampel terpisah.
+59|80|80|grafik|Zat beracun.
+77|40|11|penyuara|Alat penata suara.
+77|40|91|kartu|Akses panggung.
+77|85|62|kontrak|Kontrak disobek.
+77|73|86|mikrofon|Kisi penyok.
+77|18|78|rontgen|Retak kepala.
+77|48|71|jangka sorong|Ukuran penyok.
+77|53|86|sidik jari|Sidik jari gagang.
+77|81|80|mikrofon|Pita kuning.
+81|34|92|buku|Tanda tangan biru.
+81|54|54|struk|Jam pesanan.
+81|44|50|kue|Kue tersisa.
+81|52|45|kopi|Kopi tersisa.
+81|15|60|kue|Sampel makanan.
+81|32|58|kopi|Pembanding kopi.
+81|16|79|garpu|Remah di garpu.
+81|34|74|tabung|Racun pada makanan.
+100|33|87|diska|Salinan video.
+100|48|86|pembuka surat|Gagang berukir.
+100|66|87|ponsel|Layar pecah.
+100|77|90|manset|Kancing lepas.
+100|12|78|kacamata|Lensa utuh.
+100|29|76|robekan|Robekan serong.
+100|65|79|pembuka surat|Bilah sesuai luka.
+100|88|78|manset|Ukiran cocok dengan video.

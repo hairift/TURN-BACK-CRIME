@@ -4,13 +4,13 @@ public sealed partial class Rekaman
 {
     const int ArahanTim=44, FotoLanjutan=45, MejaDokter=46, PemeriksaanSaksi=47;
     readonly string[] pangkat={"IPDA","IPTU","AKP","KOMPOL"};
-    int Jenjang(int orang) => (orang==0?1:0)+(data.nomor>=35?1:0)+(data.nomor>=79?1:0);
+    int Jenjang(int orang) => (orang==0?1:0)+(data.nomor>=20?1:0)+(data.nomor>=24?1:0);
     string NamaTim(int orang) => pangkat[Jenjang(orang)]+(orang==0?" ARGA PRATAMA":" NADIRA WICAKSANA");
 
     // Kedua lembar asli memiliki letak pundak yang berbeda. Koordinat relatif terhadap kotak ekspresi.
     void PasangPangkat(int orang,int ekspresi,Rect r)
     {
-        if(tahap<Peta || orang>1 || data.nomor<35) return;
+        if(tahap<Peta || orang>1 || data.nomor<20) return;
         int tingkat=Jenjang(orang);
         float skala=r.width/505;
         var warna=GUI.color;
@@ -80,11 +80,11 @@ public sealed partial class Rekaman
         else if(arga) kata="Kita dapat petunjuk baru dari perkara sebelumnya. Ingat "+daftar[data.nomor-4].petunjuk+"?";
         else kata="Nama "+Kini.korban+" muncul di berkas itu. Sekarang dia ditemukan tewas. Kita periksa barang yang tertinggal di lokasi.";
         if(!studio && data.nomor==4) kata=arga?"Tiket yang diselipkan Laras di manifes itu atas nama Yusuf Ranu. Dia jadi berangkat?":"Kereta masih di peron. Petugas menemukan Yusuf di gerbong terakhir. Ada dua tiket untuk kursi yang sama.";
-        if(!studio && (data.nomor==35 || data.nomor==79))
+        if(!studio && (data.nomor==20 || data.nomor==24))
             Tulis(new Rect(393,43,500,55),"PENUGASAN BARU     •     "+Kini.wilayah.ToUpperInvariant(),26,emas,true);
         DialogTim(NamaTim(arga?0:1),kata,arga,arga?"LANJUT   >":"PERIKSA TKP",()=>{
             if(arga) {baris=1;Simpan();}
-            else Pindah(studio?Studio:data.nomor<=4?FotoLanjutan:LokasiBaru);
+            else Pindah(studio?Studio:FotoLanjutan);
         });
     }
     readonly Texture2D[] potretSaksi=new Texture2D[3];

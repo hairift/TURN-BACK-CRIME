@@ -3,18 +3,23 @@ using UnityEngine;
 public sealed partial class Rekaman
 {
     const int Analisis=43;
-    // Urutan potret perempuan dan laki-laki dipisahkan per lembar.
+    // Nomor sumber tetap untuk setiap berkas seni dan migrasi versi lama.
+    static readonly int[] asal={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,35,45,59,77,81,100};
     readonly Texture2D[] identitas=new Texture2D[3];
     void PotretKorban(Rect r)
     {
-        int indeks=0;
-        bool laki=Kini.wajahKorban>=18;
-        for(int i=0;i<data.nomor-3;i++) if((daftar[i].wajahKorban>=18)==laki) indeks++;
-        // Pasangkan profil berkacamata dengan Yusuf tanpa menggandakan identitas lain.
-        if(laki && (indeks==0 || indeks==6)) indeks=6-indeks;
-        int lembar=indeks/18;
+        int sumber=asal[data.nomor-1];
+        int lembar=sumber<45?0:sumber<81?1:2;
+        int indeks=data.nomor<20?0:new[]{16,2,9,17,22,33}[data.nomor-20];
+        if(data.nomor<20)
+        {
+            bool laki=Kini.wajahKorban>=18;
+            for(int i=0;i<data.nomor-3;i++) if((daftar[i].wajahKorban>=18)==laki) indeks++;
+            if(laki && (indeks==0 || indeks==6)) indeks=6-indeks;
+            if(laki) indeks+=18;
+        }
         if(!identitas[lembar]) identitas[lembar]=Resources.Load<Texture2D>("Identitas"+lembar);
-        Sel(identitas[lembar],indeks%18+(laki?18:0),r,6);
+        Sel(identitas[lembar],indeks,r,6);
     }
     int ModeAnalisis=>(data.nomor-3)%4;
     int Tepat=>Urut(63,3);

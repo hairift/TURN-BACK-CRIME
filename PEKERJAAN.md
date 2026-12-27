@@ -13,7 +13,9 @@ Tanda centang berarti hasil sudah tersedia. Persetujuan visual, pengujian dan pu
 - [x] Siapkan enam pose Rita, reaksi tambahan Sari, Damar dan Niko serta empat studi kenaikan pangkat Arga dan Nadira.
 - [x] [Galeri 25 pasangan gambar](Bahan/Galeri.html) lengkap. Semua 50 PNG berbeda, dapat dibuka dan berukuran 1672 x 941. Bayu memiliki latar transparan.
 - [ ] Lengkapi reaksi tokoh sesuai daftar dan periksa atribut tiap kesatuan.
-- [ ] Tunggu persetujuan sebelum pengembangan. Sesuaikan penghubung cerita dan kenaikan pangkat, migrasi simpanan, peta, dialog, suara serta bukti. Uji klik, alur dan akhir permainan sebelum rilis.
+- [x] Pasang semua foto dan 168 titik baru. Sesuaikan peta, penghubung cerita, pangkat dan penilaian. Pertahankan slot lama.
+- [x] Lulus uji klik awal dari menu hingga kasus 25 di Windows.
+- [ ] Hubungkan galeri dan reaksi dengan percakapan. Periksa rute akhir dan buat paket Windows.
 
 ## Ringkasan versi 0.4.0 dengan 100 kasus
 
