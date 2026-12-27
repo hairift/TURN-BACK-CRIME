@@ -1,6 +1,6 @@
 # Bahan ilustrasi Turn Back Crime
 
-[Daftar 95 kasus](Daftar.md) · [Catatan pembuatan dengan ImageGen](Prompt.md) · [Daftar pekerjaan](../PEKERJAAN.md)
+[Daftar 25 kasus](Daftar.md) · [Catatan pembuatan dengan ImageGen](Prompt.md) · [Daftar pekerjaan](../PEKERJAAN.md)
 
 Bahan di sini belum masuk ke Unity. Folder bernomor menyimpan gambar terpisah agar adegan dan potret bisa diperiksa satu per satu. Foto korban saat hidup tetap bersumber dari lembar Identitas. Di bawah ini pusat petunjuk memakai persentase lebar dan tinggi gambar dari sudut kiri atas, sebagai acuan penempatan saat implementasi. Berkas belum menjalani uji klik.
 
@@ -9,7 +9,7 @@ Bahan di sini belum masuk ke Unity. Folder bernomor menyimpan gambar terpisah ag
 | Kasus | Foto dan pusat petunjuk | Pemeriksaan dan pusat petunjuk |
 |---|---|---|
 | Sidang Tertutup | [Yunan](006/TKP.png) · pin (41,46), teh (42,76), putusan (80,69), diska (79,89) | [Toksikologi](006/Autopsi.png) · cangkir (14,76), sampel (34,76), grafik (55,79), kacamata (83,76) |
-| Nomor di Balik Pin | [Agus Nara](007/TKP.png) · tali (26,25), daftar (11,65), kartu (67,52), pin (62,87) | [Pemeriksaan leher](007/Autopsi.png) · bekas tekanan (24,71), serat (87,23), tali (75,53), diagram (84,82) |
+| Nomor di Balik Pin | [Agus Nara](007/TKP.png) · tali (26,25), daftar (11,65), kartu (67,52), pin (62,87) | [Pemeriksaan leher](007/Autopsi.png) · bekas tekanan (18,40), mikroskop (81,14), tali (46,83), diagram (78,84) |
 | Tamu Hotel Senen | [Ajeng](008/TKP.png) · robekan (47,40), rompi (14,86), kartu (31,86), buku (74,79) | [Pemeriksaan pakaian](008/Autopsi.png) · batik (25,68), anting (40,65), rompi (21,88), diagram (46,84) |
 | Sinyal dari Muara | [Kamal](009/TKP.png) · mikrofon (51,32), kemeja (75,51), perekam (47,79), selongsong (80,90) | [Pemeriksaan radiologi](009/Autopsi.png) · rontgen sebelum pengambilan proyektil (55,17), blangkon (70,53), batik (92,61), proyektil (73,71) |
 | Arsip Pesisir | [Yanti](010/TKP.png) · buku (40,37), pemberat (41,52), peta (20,78), tiket (64,84) | [Pemeriksaan kepala](010/Autopsi.png) · pemindaian (12,20), kacamata (26,36), pemberat (15,56), memar (80,52) |
@@ -58,7 +58,7 @@ Sisakan area aman di kiri atas saat menaruh judul di atas gambar Mimi agar kamer
 
 ## Acuan baret
 
-[Studi potret Infanteri](Tim/Infanteri-Acuan.png) memakai wajah dari potret berbaret pada Warga. Ini rancangan untuk ditinjau, belum menetapkan karakter pada kasus tertentu. [TNI AD](https://tniad.mil.id/tradisi-pembaretan-dan-penyematan-brevet-yudha-wastu-pramuka-awal-sahnya-bergabung-dalam-keluarga-besar-korps-infanteri/) menjelaskan kaitan pembaretan dengan korps. Untuk ilustrasi awal, acuan [bentuk emblem](https://nasional.sindonews.com/read/806153/14/mengenal-warna-dan-posisi-baret-tni-ada-yang-terinspirasi-cahaya-jingga-saat-fajar-1655935572) dan [arah baret](https://pramukajateng.or.id/2022/03/kenapa-baret-pramuka-miring-ke-kanan/) dipakai untuk menempatkan dua senapan bersilang di kiri pemakai. Perlu verifikasi lanjutan terhadap foto seragam dan emblem kesatuan yang dipilih.
+[Bayu](Tim/Bayu.png) mengikuti foto yang dikirim pengguna. Perhatikan baret hitam, perisai merah putih, pin, atribut dada, lipatan lengan dan satu garis merah pada tiap lengan atas. Wajah tetap fiktif. Potret berbaret hijau telah dihapus. Lambang kecil merupakan interpretasi ilustrator. Nama kesatuan belum ditetapkan.
 
 ## Enam ekspresi Rita
 

@@ -4,7 +4,18 @@ Perbarui berkas ini dan Kampanye.md saat pekerjaan berubah. Jalankan `python Dok
 
 Tanda centang berarti hasil sudah tersedia. Persetujuan visual, pengujian dan publikasi dicatat terpisah.
 
-## Ringkasan produksi
+## Target ilustrasi 25 kasus
+
+[Daftar dan tautan gambar](Bahan/Daftar.md) serta [galeri titik pemeriksaan](Bahan/README.md). Urutan 1 hingga 19 tetap. Enam tujuan terakhir memakai nomor sumber 35, 45, 59, 77, 81 dan 100.
+
+- [x] Gambar TKP dan pemeriksaan untuk 19 kasus awal. Empat sudah ada di aplikasi.
+- [x] Perbaiki posisi kepala Agus dan ganti potret Bayu mengikuti seragam pada foto pengguna.
+- [x] Siapkan enam pose Rita, reaksi tambahan Sari, Damar dan Niko serta empat studi kenaikan pangkat Arga dan Nadira.
+- [ ] Lengkapi enam pasangan gambar terakhir dan periksa berkas.
+- [ ] Lengkapi reaksi tokoh sesuai daftar dan periksa atribut tiap kesatuan.
+- [ ] Tunggu persetujuan sebelum pengembangan. Sesuaikan penghubung cerita dan kenaikan pangkat, migrasi simpanan, peta, dialog, suara serta bukti. Uji klik, alur dan akhir permainan sebelum rilis.
+
+## Ringkasan versi 0.4.0 dengan 100 kasus
 
 [Buka monitor interaktif](Dokumentasi/Monitor.html) · [Monitor semua 100 kasus per wilayah](Dokumentasi/Kampanye.md) · [Hasil uji](Dokumentasi/Pengujian.md) · [Status suara](Dokumentasi/Audio.md)
 
@@ -184,20 +195,3 @@ Tujuh tokoh memiliki enam ekspresi masing-masing. Pemain dan penelepon anonim ti
 - [ ] Uji permainan luring, resolusi laptop, kinerja, penyimpanan dan semua akhir.
 - [ ] Lengkapi panduan, dokumentasi teknis, galeri asli, lisensi dan riwayat perubahan.
 - [ ] Terbitkan rilis stabil setelah revisi pemain dan pengujian lanjutan.
-
-## Persiapan ilustrasi setelah versi 0.4.0
-
-Lihat [galeri dan catatan pemeriksaan](Bahan/README.md) serta [daftar acuan kasus 6 hingga 100](Bahan/Daftar.md). Tabel kampanye mencatat versi yang terpasang. Semua bahan baru di bawah ini masih terpisah dari aplikasi.
-
-- [x] Cocokkan indeks potret 95 korban dengan naskah dan usulkan wilayah kerja personel lokal.
-- [x] Gambar terpisah untuk TKP dan autopsi kasus 6 hingga 18, dua gambar per kasus.
-- [x] Siapkan satu reaksi tambahan untuk Sari, Damar dan Niko.
-- [x] Siapkan acuan promosi Arga dan Nadira, masing-masing dua pangkat lanjutan.
-- [x] Hapus dua potret tunggal lama penyidik dan metadata yang sudah tidak dipakai.
-- [ ] Lanjutkan kasus 19 hingga 100 satu gambar setiap kali. Kasus 5 masih tercatat di bagian konsistensi visual.
-- [ ] Lengkapi reaksi tiap tokoh mulai dari studio dan pemeriksaan saksi di pelabuhan.
-- [ ] Tetapkan kesatuan karakter TNI dan cocokkan baret, pangkat, atribut, emblem dan pakaian dengan foto kesatuan.
-- [ ] Tinjau tulisan, simbol, mata, tangan, letak cedera, ukuran bukti dan pemetaan gambar pada resolusi game.
-- [ ] Setelah bahan lengkap, integrasikan, uji ulang dan hapus gambar bersama yang sudah tidak dirujuk.
-- [x] Buat enam pose Rita untuk kasus 6 dengan acuan yang sama dan ukur kestabilan bahu.
-- [x] Gambar studi baret Infanteri untuk potret berbaret di Warga. Detail satuan belum terkunci.
