@@ -70,3 +70,15 @@ Sisakan area aman di kiri atas saat menaruh judul di atas gambar Mimi agar kamer
 6. [Menunduk](006/Rita-Menunduk.png) setelah pemutaran selesai.
 
 Pada kanvas 1254 × 1254, rentang posisi tepi bahu di baris 970 adalah empat piksel di kiri dan dua piksel di kanan dengan ambang alfa 150. Pertahankan kanvas penuh selama impor. Uji pergantian ekspresi secara visual di Unity setelah integrasi. Ekspresi tidak membuktikan kesalahan seseorang.
+
+## Jawa Barat
+
+| Kasus | Foto dan pusat petunjuk | Pemeriksaan dan pusat petunjuk |
+|---|---|---|
+| Lensa di Bogor | [Tiara](014/TKP.png) · kaca retak (79,15), kamera (9,69), diska (28,88), kunci (39,87) | [Ruang radiologi](014/Autopsi.png) · rontgen (88,21), ikat kepala (76,51), blus (93,70), proyektil (70,85) |
+| Kunci Vila | [Eka](015/TKP.png) · minuman (28,78), wasiat (47,86), kunci di jas (90,50), lemari (89,18) | [Toksikologi](015/Autopsi.png) · grafik (63,28), gelas (61,55), sampel (74,54), batik (88,66) |
+| Frekuensi Bandung | [Wawan](016/TKP.png) · penyuara kuping (15,24), mikrofon (15,79), kabel (68,54), rekening (77,76) | [Pemeriksaan leher](016/Autopsi.png) · jangka sorong (38,76), kabel (50,79), diagram (66,78), kemeja (86,77) |
+| Rekening Koperasi | [Rani](017/TKP.png) · buku (14,60), pisau (25,73), kalkulator (40,78), amplop (25,89) | [Pemeriksaan pakaian](017/Autopsi.png) · kacamata (13,38), pisau (29,35), diagram (46,39), robekan (28,56) |
+| Surat dari Cirebon | [Darma](018/TKP.png) · penahan buku (9,57), amplop (28,86), foto bangunan (49,85), akta (74,79) | [Pemeriksaan kepala](018/Autopsi.png) · rontgen (84,17), memar (86,39), serpihan (26,83), batik (52,80) |
+
+Kartu memori dan diska Tiara masih perlu bukti pembesaran pantulan. Di vila, kunci lemari dan kunci pada gantungan vila merupakan dua benda berbeda. Pada kasus Rani, angka nominal harus diambil dari naskah bila kelak ditampilkan. Foto luar rumah Darma di atas meja berbeda dengan bukti serangan di dalam amplop. Ilustrasi pemeriksaan di atas adalah adegan fiktif, bukan potret rumah sakit tertentu.

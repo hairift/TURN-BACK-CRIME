@@ -14,11 +14,11 @@ Polda di sini adalah usulan untuk personel lokal. Cocokkan lagi lokasi sebelum m
 | 11 | Gerbong ke Rangkas | Banten | Darto · 0 (4,5) | Tusuk | Melati (2,1) | [TKP](011/TKP.png) · [Autopsi](011/Autopsi.png) | Belum |
 | 12 | Tiket Merak | Banten | Mimi · 0 (1,5) | Jeratan | Juna (6,2) | [TKP](012/TKP.png) · [Autopsi](012/Autopsi.png) | Belum |
 | 13 | Jaga Malam Cilegon | Banten | Dedi · 0 (4,6) | Benturan | Roni (6,6) | [TKP](013/TKP.png) · [Autopsi](013/Autopsi.png) | Belum |
-| 14 | Lensa di Bogor | Jawa Barat | Tiara · 0 (1,6) | Tembak | Saras (1,1) | Belum | Belum |
-| 15 | Kunci Vila | Jawa Barat | Eka · 0 (2,1) | Racun | Johan (4,4) | Belum | Belum |
-| 16 | Frekuensi Bandung | Jawa Barat | Wawan · 0 (4,1) | Jeratan | Elsa (3,3) | Belum | Belum |
-| 17 | Rekening Koperasi | Jawa Barat | Rani · 0 (2,2) | Tusuk | Ganda (5,4) | Belum | Belum |
-| 18 | Surat dari Cirebon | Jawa Barat | Darma · 0 (5,2) | Benturan | Tari (2,1) | Belum | Belum |
+| 14 | Lensa di Bogor | Jawa Barat | Tiara · 0 (1,6) | Tembak | Saras (1,1) | [TKP](014/TKP.png) · [Autopsi](014/Autopsi.png) | Belum |
+| 15 | Kunci Vila | Jawa Barat | Eka · 0 (2,1) | Racun | Johan (4,4) | [TKP](015/TKP.png) · [Autopsi](015/Autopsi.png) | Belum |
+| 16 | Frekuensi Bandung | Jawa Barat | Wawan · 0 (4,1) | Jeratan | Elsa (3,3) | [TKP](016/TKP.png) · [Autopsi](016/Autopsi.png) | Belum |
+| 17 | Rekening Koperasi | Jawa Barat | Rani · 0 (2,2) | Tusuk | Ganda (5,4) | [TKP](017/TKP.png) · [Autopsi](017/Autopsi.png) | Belum |
+| 18 | Surat dari Cirebon | Jawa Barat | Darma · 0 (5,2) | Benturan | Tari (2,1) | [TKP](018/TKP.png) · [Autopsi](018/Autopsi.png) | Belum |
 | 19 | Jejak di Kota Lama | Jawa Tengah | Mirah · 0 (2,3) | Tembak | Guntur (4,1) | Belum | Belum |
 | 20 | Batik yang Hilang | Jawa Tengah | Kinasih · 0 (2,4) | Tusuk | Beni (5,2) | Belum | Belum |
 | 21 | Jam Pasar Legi | Jawa Tengah | Marwan · 0 (5,3) | Benturan | Lastri (2,3) | Belum | Belum |
