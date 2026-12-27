@@ -184,3 +184,18 @@ Tujuh tokoh memiliki enam ekspresi masing-masing. Pemain dan penelepon anonim ti
 - [ ] Uji permainan luring, resolusi laptop, kinerja, penyimpanan dan semua akhir.
 - [ ] Lengkapi panduan, dokumentasi teknis, galeri asli, lisensi dan riwayat perubahan.
 - [ ] Terbitkan rilis stabil setelah revisi pemain dan pengujian lanjutan.
+
+## Persiapan ilustrasi setelah versi 0.4.0
+
+Lihat [galeri dan catatan pemeriksaan](Bahan/README.md) serta [daftar acuan kasus 6 hingga 100](Bahan/Daftar.md). Tabel kampanye mencatat versi yang terpasang. Semua bahan baru di bawah ini masih terpisah dari aplikasi.
+
+- [x] Cocokkan indeks potret 95 korban dengan naskah dan usulkan wilayah kerja personel lokal.
+- [x] Gambar terpisah untuk TKP dan autopsi kasus 6 hingga 13, dua gambar per kasus.
+- [x] Siapkan satu reaksi tambahan untuk Sari, Damar dan Niko.
+- [x] Siapkan acuan promosi Arga dan Nadira, masing-masing dua pangkat lanjutan.
+- [x] Hapus dua potret tunggal lama penyidik dan metadata yang sudah tidak dipakai.
+- [ ] Lanjutkan kasus 14 hingga 100 satu gambar setiap kali. Kasus 5 masih tercatat di bagian konsistensi visual.
+- [ ] Lengkapi reaksi tiap tokoh mulai dari studio dan pemeriksaan saksi di pelabuhan.
+- [ ] Tetapkan kesatuan karakter TNI dan cocokkan baret, pangkat, atribut, emblem dan pakaian dengan foto kesatuan.
+- [ ] Tinjau tulisan, simbol, mata, tangan, letak cedera, ukuran bukti dan pemetaan gambar pada resolusi game.
+- [ ] Setelah bahan lengkap, integrasikan, uji ulang dan hapus gambar bersama yang sudah tidak dirujuk.
