@@ -1,0 +1,36 @@
+0|Rizky tewas di kamar kosnya.
+1|Ada enam petunjuk.
+2|Saya sudah pergi.
+1|Lihat jamnya. Apa arti rekaman ini?
+1|Kita cuma tahu kapan dia pergi.
+1|Coba cek lagi.
+1|Fajar bohong soal waktu.
+1|Kenapa kamu masih di sana?
+2|Rizky telepon saya. Ada yang ngikutin dia.
+1|Kamu lihat orangnya?
+2|Saya lihat pin hitam di kerahnya.
+1|Terima kasih, Fajar. Kami akan cek rekamannya.
+0|Pin hitam? Sebentar, aku pernah lihat di foto itu.
+1|Aku butuh foto aslinya.
+0|Biar aku yang ke warung. Kamu hubungi redaksi.
+3|Rizky itu nyari saya, Bu. Dulu saya yang pegang pembukuan proyek pesisir.
+3|Pas orang berbaju batik itu balik ke sini, pinnya jatuh. Dia nyari sobekan kontrak.
+3|Coba lihat. Dia ngikutin Rizky sampai gerbang kos.
+4|Lho, saya pemilik kos ini.
+4|Saya di rumah. Sepatu itu punya kurir.
+4|Pin hitam? Saya nggak tahu.
+5|Rizky itu pacar saya. Sebelum ketemu Sinta, dia titip kartu ini ke saya.
+5|Ini foto aslinya. Lihat, Hendro pakai pin hitam di acara proyek pesisir.
+5|Kontrak palsu itu atas nama Hendro.
+6|Motor itu punya saya, Bu. Waktu lampu nyala lagi, saya lagi antar paket ke seberang.
+6|Coba cek nama di dalam sepatu itu.
+6|Di helm saya ada kamera, Bu.
+4|Saya cuma mau minta kartunya.
+4|Saya pukul dia pakai pemberat meja itu.
+1|Pak Hendro, Anda kami tangkap.
+0|Hendro sudah kita tahan.
+7|Selamat atas penangkapan pertamamu, Pak Polisi. Sekarang, berhenti mencari tahu.
+1|Arga, lihat! Semua yang di belakang pakai pin yang sama.
+0|Hei, bangun! Ada laporan dari Jakarta Selatan. Aku sudah di depan.
+1|Kamera helm merekam Hendro keluar.
+1|Ini darah Rizky. Dan ini sidik jari Hendro.
