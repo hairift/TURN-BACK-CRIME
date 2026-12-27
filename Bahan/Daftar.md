@@ -6,7 +6,7 @@ Polda di sini adalah usulan untuk personel lokal. Cocokkan lagi lokasi sebelum m
 
 | No | Perkara | Polda setempat | Korban dan acuan | Sebab | Terduga dan acuan | Ilustrasi baru | Reaksi lengkap |
 |---|---|---|---|---|---|---|---|
-| 6 | Sidang Tertutup | Metro Jaya | Yunan · 0 (4,2) | Racun | Rita (3,5) | [TKP](006/TKP.png) · [Autopsi](006/Autopsi.png) | Belum |
+| 6 | Sidang Tertutup | Metro Jaya | Yunan · 0 (4,2) | Racun | Rita (3,5) | [TKP](006/TKP.png) · [Autopsi](006/Autopsi.png) | Rita 6 pose, saksi lain belum |
 | 7 | Nomor di Balik Pin | Metro Jaya | Agus Nara · 0 (4,3) | Jeratan | Bismo (4,3) | [TKP](007/TKP.png) · [Autopsi](007/Autopsi.png) | Belum |
 | 8 | Tamu Hotel Senen | Metro Jaya | Ajeng · 0 (1,3) | Tusuk | Riko (6,5) | [TKP](008/TKP.png) · [Autopsi](008/Autopsi.png) | Belum |
 | 9 | Sinyal dari Muara | Metro Jaya | Kamal · 0 (4,4) | Tembak | Dewi (1,5) | [TKP](009/TKP.png) · [Autopsi](009/Autopsi.png) | Belum |

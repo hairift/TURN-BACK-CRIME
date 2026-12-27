@@ -55,3 +55,18 @@ Potret tunggal lama Arga dan Nadira sudah dihapus bersama berkas meta setelah pe
 | Jaga Malam Cilegon | [Dedi](013/TKP.png) · jam (63,73), kunci pas (44,66), lembur (87,55), resi (91,75) | [Pemeriksaan jejak](013/Autopsi.png) · memar (86,29), jam (19,78), usap (42,79), rompi (82,78) |
 
 Sisakan area aman di kiri atas saat menaruh judul di atas gambar Mimi agar kamera tidak tertutup. Tinjau sudut pandang dan ukuran bukti pada ukuran permainan sebelum integrasi.
+
+## Acuan baret
+
+[Studi potret Infanteri](Tim/Infanteri-Acuan.png) memakai wajah dari potret berbaret pada Warga. Ini rancangan untuk ditinjau, belum menetapkan karakter pada kasus tertentu. [TNI AD](https://tniad.mil.id/tradisi-pembaretan-dan-penyematan-brevet-yudha-wastu-pramuka-awal-sahnya-bergabung-dalam-keluarga-besar-korps-infanteri/) menjelaskan kaitan pembaretan dengan korps. Untuk ilustrasi awal, acuan [bentuk emblem](https://nasional.sindonews.com/read/806153/14/mengenal-warna-dan-posisi-baret-tni-ada-yang-terinspirasi-cahaya-jingga-saat-fajar-1655935572) dan [arah baret](https://pramukajateng.or.id/2022/03/kenapa-baret-pramuka-miring-ke-kanan/) dipakai untuk menempatkan dua senapan bersilang di kiri pemakai. Perlu verifikasi lanjutan terhadap foto seragam dan emblem kesatuan yang dipilih.
+
+## Enam ekspresi Rita
+
+1. [Tenang](006/Rita-Tenang.png) ketika baru duduk.
+2. [Menjelaskan](006/Rita-Menjelaskan.png) urutan sidang.
+3. [Ragu](006/Rita-Ragu.png) mendengar pertanyaan tentang dua salinan.
+4. [Membantah](006/Rita-Membantah.png) dugaan penukaran dokumen.
+5. [Terkejut](006/Rita-Terkejut.png) ketika rekaman cadangan diputar.
+6. [Menunduk](006/Rita-Menunduk.png) setelah pemutaran selesai.
+
+Pada kanvas 1254 × 1254, rentang posisi tepi bahu di baris 970 adalah empat piksel di kiri dan dua piksel di kanan dengan ambang alfa 150. Pertahankan kanvas penuh selama impor. Uji pergantian ekspresi secara visual di Unity setelah integrasi. Ekspresi tidak membuktikan kesalahan seseorang.

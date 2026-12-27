@@ -199,3 +199,5 @@ Lihat [galeri dan catatan pemeriksaan](Bahan/README.md) serta [daftar acuan kasu
 - [ ] Tetapkan kesatuan karakter TNI dan cocokkan baret, pangkat, atribut, emblem dan pakaian dengan foto kesatuan.
 - [ ] Tinjau tulisan, simbol, mata, tangan, letak cedera, ukuran bukti dan pemetaan gambar pada resolusi game.
 - [ ] Setelah bahan lengkap, integrasikan, uji ulang dan hapus gambar bersama yang sudah tidak dirujuk.
+- [x] Buat enam pose Rita untuk kasus 6 dengan acuan yang sama dan ukur kestabilan bahu.
+- [x] Gambar studi baret Infanteri untuk potret berbaret di Warga. Detail satuan belum terkunci.
