@@ -32,8 +32,8 @@ public sealed partial class Rekaman
     readonly string[] sebab={"Benturan","Luka tusuk","Luka tembak","Jeratan","Keracunan"};
     readonly string[] luar={"Memar luas di pelipis. Tidak ada luka tembus.","Luka sempit dengan tepi rata di dada.","Lubang kecil pada pakaian dan luka bulat di dada.","Ada bekas tekanan yang melingkari leher.","Tidak ditemukan cedera fisik yang mematikan."};
     readonly string[] dalamTubuh={"Dokter menemukan retak tulang tengkorak dan perdarahan di kepala.","Dokter menemukan saluran luka dari benda tajam dan perdarahan dalam.","Tim dokter menyerahkan proyektil kepada petugas balistik.","Dokter menyimpulkan korban kekurangan oksigen akibat tekanan tali pada leher.","Uji toksikologi mengonfirmasi zat beracun sebagai penyebab kematian."};
-    readonly string[] alibi={"Saya sudah pergi sebelum kejadian.","Saya di luar kota semalaman.","Saya tidak masuk ke sini hari ini."};
-    readonly string[] saksi={"Siaran langsung menunjukkan orang ini di kota lain.","Kamera stasiun merekamnya sedang naik kereta di tempat lain.","Dua petugas merekam pemeriksaan identitasnya di bandara."};
+    readonly string[] alibi={"Saya di luar kota saat kejadian. Ada siaran langsungnya.","Saat itu saya naik kereta di kota lain.","Saat kejadian saya sedang diperiksa di bandara."};
+    readonly string[] saksi={"Siaran langsung menunjukkan orang ini di kota lain.","Kamera stasiun merekamnya sedang naik kereta di tempat lain.","Waktu pada rekaman bandara cocok dengan jam kejadian. Dua petugas mengenalinya."};
     readonly string[] pria={"Andi","Hamdan","Paul","Bima","Hendra","Joni","Tommy","Imam","Firman","Omar","Yanto","Tono","Pandu","Arman","Sandy","Rian","Geri","Erik"};
     readonly string[] wanita={"Mega","Ade","Niken","Sinta","Salsa","Aini","Tia","Dinda","Yati","Sarah","Tari","Sari","Dewi","Nuri","Rina","Lusi","Alin","Naomi"};
     readonly string[] marga={"Pradana","Anggara","Mahesa","Santoso","Raharja","Wibawa","Utama","Sanjaya","Kurnia","Wijaya","Cahya","Saputra","Asmara","Baskara","Ananta"};
@@ -45,26 +45,28 @@ public sealed partial class Rekaman
     int Jawaban=>Urut(7,3);
     int BarangBenar=>Urut(31,3);
     int BendaBaru(int i)=>(Kini.kunci+((i-BarangBenar+3)%3)*(1+Urut(5,7)))%16;
+    // Hindari potret berseragam untuk pemeran acak yang tidak berperan sebagai aparat.
+    int Sipil(int n) => n==3?6:n==19?18:n==30?31:n==33?21:n;
     int WajahBaru(int i)
     {
-        if(i==Jawaban) return Kini.wajahPelaku;
-        if(data.nomor==3) return (i+3-Jawaban)%3==1?34:14;
+        if(i==Jawaban) return Sipil(Kini.wajahPelaku);
+        if(data.nomor==3) return (i+3-Jawaban)%3==1?18:14;
         int n=(Urut(4,36)+i*10)%36;
-        while(n==Kini.wajahPelaku || n==Kini.wajahKorban) n=(n+1)%36;
+        while(n==Sipil(Kini.wajahPelaku) || n==Kini.wajahKorban || n!=Sipil(n)) n=(n+1)%36;
         return n;
     }
     string NamaBaru(int i)
     {
         if(i==Jawaban) return Kini.pelaku;
         int n=WajahBaru(i);
-        if(data.nomor==3) return n==34?"Aji":"Ratri";
+        if(data.nomor==3) return n==18?"Aji":"Ratri";
         string nama=(n<18?wanita:pria)[n%18];
         if(nama==Kini.pelaku || nama==Kini.korban || i==2) nama+=" "+marga[(data.nomor+i*4)%marga.Length];
         return nama;
     }
     void MulaiWilayah(int nomor)
     {
-        data.nomor=nomor;data.keping=Urut(12,2)==0?27:78; data.petak=data.medis=data.wawancara=data.gagal=0;
+        data.catatanDokter=data.fotoLokasi=0;data.nomor=nomor;data.keping=Urut(12,2)==0?27:78; data.petak=data.medis=data.wawancara=data.gagal=0;
         data.orang=data.barang=-1; Pindah(Peta);
     }
     void SiapkanNusantara()
@@ -97,8 +99,18 @@ public sealed partial class Rekaman
         }
         pulau.SetPixels32(piksel);pulau.Apply(false,true);
     }
+    Texture2D rupiah;
     void Sel(Texture2D gambar,int nomor,Rect r,int sisi=4)
     {
+        if(gambar==jejakBaru)
+        {
+            int x=nomor%sisi,y=nomor/sisi,bagian=sisi/4;
+            if(x/bagian==2 && y/bagian==3)
+            {
+                if(!rupiah) rupiah=Resources.Load<Texture2D>("Rupiah");
+                gambar=rupiah;nomor=(y%bagian)*bagian+x%bagian;sisi=bagian;
+            }
+        }
         float d=1f/sisi;
         GUI.DrawTextureWithTexCoords(r,gambar,new Rect((nomor%sisi)*d+.002f,1-((nomor/sisi)+1)*d+.002f,d-.004f,d-.004f));
     }
@@ -135,7 +147,7 @@ public sealed partial class Rekaman
         Tulis(new Rect(215,532,650,52),"KORBAN     •     "+Kini.korban.ToUpperInvariant(),26,emas);
         string petunjuk=data.nomor==3?"cap gudang pada amplop Damar":daftar[data.nomor-4].petunjuk;
         Tulis(new Rect(215,580,626,105),"Jejak sebelumnya, "+petunjuk+". Periksa lokasi dan cari tiga barang bukti.",23,putih,false,true);
-        if(Tombol(new Rect(900,576,303,74),"MENUJU TKP")) Pindah(LokasiBaru);
+        if(Tombol(new Rect(900,576,303,74),"MENUJU TKP")) Pindah(ArahanTim);
     }
     Rect Letak(int i)
     {
@@ -208,21 +220,21 @@ public sealed partial class Rekaman
     {
         switch(Kini.tempat)
         {
-            case 0: return "Saya tidak ikut bongkar muatan.";
+            case 0: return "Saya tidak masuk ke area peti hari ini.";
             case 1: return "Kereta saya sudah berangkat waktu itu.";
             case 2: return "Cek daftar tamu. Nama saya tidak ada.";
-            case 3: return "Saya sudah mengembalikan kunci kantor.";
+            case 3: return "Saya tidak membuka kantor hari itu.";
             case 4: return "Saya belum pernah ke dermaga itu.";
-            case 5: return "Saya tidak keluar kabin sejak kapal berangkat.";
+            case 5: return "Saya tidak pernah ke geladak hari ini.";
             case 6: return "Saya hanya mengantar barang sampai gerbang kebun.";
             case 7: return "Saya tidak bertugas saat siaran berlangsung.";
             case 8: return "Kios tutup. Saya langsung pulang.";
             case 9: return "Saya hanya melihat koleksi dari luar.";
             case 10: return "Saya sudah di pesawat sebelum insiden itu.";
             case 11: return "Sudah sebulan saya tidak ke rumah itu.";
-            case 12: return "Saya tidak punya izin masuk bengkel.";
+            case 12: return "Saya tidak pernah masuk ke bengkel.";
             case 13: return "Saya duduk bersama penonton sampai selesai.";
-            case 14: return "Saya meninggalkan gedung setelah sidang.";
+            case 14: return "Saya langsung pulang setelah sidang dan tidak kembali.";
             default: return "Saya tidak menghadiri pertemuan itu.";
         }
     }
@@ -236,7 +248,7 @@ public sealed partial class Rekaman
             case 3: return "Petugas melihatnya membuka kantor dengan kunci cadangan.";
             case 4: case 5:return "Kamera di haluan merekamnya di geladak dekat dermaga.";
             case 6: return "Penjaga melihatnya masuk ke kebun.";
-            case 7: return "Daftar hadir dan rekaman studio menunjukkan sebaliknya.";
+            case 7: return "Rekaman studio memperlihatkan dia memimpin siaran saat itu.";
             case 8: return "Pedagang lain melihatnya membuka kios lagi.";
             case 9: return "Pemandu mengenalinya di ruang koleksi.";
             case 10:return "Maskapai mencatat ia tidak naik pesawat.";
@@ -244,7 +256,7 @@ public sealed partial class Rekaman
             case 12:return "Kamera bengkel merekamnya masuk tanpa izin.";
             case 13:return "Petugas melihatnya masuk belakang panggung.";
             case 14:return "Rekaman lorong menunjukkan ia kembali.";
-            default:return "Namanya tercantum dalam rekaman rapat.";
+            default:return "Dalam rekaman rapat, ia terlihat menandatangani risalah di hadapan peserta lain.";
         }
     }
     void UjiOrang()
@@ -258,30 +270,13 @@ public sealed partial class Rekaman
             Sel(warga,WajahBaru(i),new Rect(r.x+65,104,244,244),6);
             Tulis(new Rect(r.x,350,374,40),NamaBaru(i),24,putih,true);
             if(!akhir && (data.wawancara&(1<<i))!=0) Centang(r.xMax-20,123);
-            if(Klik(r)) {data.orang=i;pesan="";Simpan();}
+            if(Klik(r)) {data.orang=i;pesan="";if(!akhir){Pindah(PemeriksaanSaksi);return;}Simpan();}
         }
         int orang=data.orang;
         if(!akhir)
         {
             Bingkai(new Rect(49,417,1177,142),tinta,baja);
-            string kata="Pilih tiap orang dan periksa keterangannya.";
-            if(orang>=0)
-            {
-                kata="“"+alibi[(orang+Urut(22,3))%3]+"”";
-                if((data.wawancara&(1<<orang))!=0) kata+="\n"+(orang==Jawaban?
-                    "Dua saksi mengenalinya di lokasi. Ada alasan untuk "+Kini.motif+".":saksi[(orang+Urut(22,3))%3]);
-                if(data.nomor!=3 && orang==Jawaban)
-                {
-                    kata="“"+Bantahan()+"”";
-                    if((data.wawancara&(1<<orang))!=0)
-                        kata+="\n"+Konfirmasi()+" Motif yang diperiksa adalah upaya "+Kini.motif+".";
-                }
-                if(data.nomor==3) kata=orang==Jawaban?"“Saya sudah pulang sebelum jam lima.”":WajahBaru(orang)==34?"“Saya sedang memeriksa kendaraan.”":"“Saya ada di kabin derek.”";
-                if(data.nomor==3 && (data.wawancara&(1<<orang))!=0)
-                    kata+="\n"+(orang==Jawaban?"Kamera menunjukkan Gilang keluar pukul 05.07 membawa salinan manifes.":WajahBaru(orang)==34?"Aji terekam di gerbang sampai 05.08.":"Kamera kabin menguatkan keterangan Ratri.");
-            }
-            Tulis(new Rect(73,420,1120,137),kata,24,putih,false,true);
-            if(orang>=0 && Tombol(new Rect(49,593,335,67),"CEK KETERANGAN",false)) {data.wawancara|=1<<orang;Simpan();}
+            Tulis(new Rect(73,420,1120,137),data.wawancara==7?"Semua keterangan sudah dicatat. Pilih potret untuk mengulang pertanyaan.":"Pilih orang yang akan diperiksa.",24,putih,false,true);
             if(data.wawancara==7 && Tombol(new Rect(850,593,377,67),"SUSUN KESIMPULAN"))
             {data.orang=-1;Pindah(Vonis);}
             return;
@@ -326,7 +321,7 @@ public sealed partial class Rekaman
         Latar(meja,.64f);
         Kepala(tamat?judulAkhir[data.putusan]:Kini.nama);
         if(tamat) Tokoh(0,5,true,true);
-        else Sel(warga,Kini.wajahPelaku,new Rect(65,129,370,370),6);
+        else Sel(warga,WajahBaru(Jawaban),new Rect(65,129,370,370),6);
         Bingkai(new Rect(469,117,742,399),tinta,baja);
         Tulis(new Rect(496,141,689,68),tamat?"LINGKAR HITAM     •     100 KASUS":Kini.pelaku.ToUpperInvariant()+" DITANGKAP",32,emas);
         string hasil=tamat?"Presiden fiktif Pramudya beserta pengurus Lingkar Hitam menghadapi proses hukum. "+akhirCerita[data.putusan]:
@@ -358,6 +353,10 @@ public sealed partial class Rekaman
         SiapkanNusantara();
         switch(tahap)
         {
+            case ArahanTim:AdeganTim(false);break;
+            case FotoLanjutan:PeriksaKorban(FotoAktif(),LokasiBaru);break;
+            case MejaDokter:PeriksaKorban(PemeriksaanAktif(),Dokter);break;
+            case PemeriksaanSaksi:PeriksaLangsung();break;
             case Analisis:AnalisisBarang();break;
             case Peta:PetaKasus();break;
             case LokasiBaru:OlahLokasi();break;

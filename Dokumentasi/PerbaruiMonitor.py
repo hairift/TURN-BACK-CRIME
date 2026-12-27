@@ -51,31 +51,33 @@ div{overflow:auto}ul{padding:0;list-style:none}li b{display:block}tr:hover,li:ho
 <input id=cari placeholder="Cari judul atau tugas" aria-label=Pencarian>
 <select id=area aria-label=Wilayah><option value="">Semua wilayah</option>""" + ''.join(
     '<option>'+teks(x)+'</option>' for x in wilayah) + """</select>
+<select id=ilustrasi aria-label=Ilustrasi><option value="">Semua ilustrasi</option><option value="Ada">Autopsi khusus</option><option value="Ruang bersama">Perlu gambar khusus</option></select>
 <select id=status aria-label=Status><option value="">Semua status</option><option value=terbuka>Belum selesai</option><option value=selesai>Sudah selesai</option></select>
 <button id=atur>Atur ulang</button><span id=jumlah></span></nav>
 <div id=kasus><table><thead><tr><th>No.</th><th>Kasus</th><th>Wilayah</th><th>Foto korban</th><th>Autopsi</th><th>Alur</th><th>Ekspresi</th><th>Suara</th><th>Uji</th></tr></thead>
 <tbody>""" + ''.join(baris) + """</tbody></table>
-<p>Status kasus mengikuti alur yang bisa ditamatkan. Nomor 3 sampai 100 menggunakan format ringkas. Periksa kolom lain untuk melihat kekurangan produksi.</p></div>
+<p>Status kasus mengikuti alur yang bisa ditamatkan. Nomor 5 sampai 100 berbagi ruang dokter. Tim saja berarti ekspresi penyidik berubah dan potret saksi masih statis. Periksa kolom lain untuk melihat kekurangan produksi.</p></div>
 <ul id=tugas hidden>""" + ''.join(tugas) + """</ul>
 <script>
 const ambil=id=>document.getElementById(id)
 const [jenis,cari,area,statusPilihan,kasus,tugas]=['jenis','cari','area','status','kasus','tugas'].map(ambil)
+const gambar=ambil('ilustrasi')
 const daftar=Array.from(document.querySelectorAll('tbody tr'))
 for(const r of daftar) r.dataset.status=r.cells[5].textContent==='Bisa tamat'?'selesai':'terbuka'
-ambil('ringkas').textContent=daftar.filter(r=>r.dataset.status==='selesai').length+' kasus bisa ditamatkan dari '+daftar.length+'   •   '+document.querySelectorAll('li[data-status=terbuka]').length+' tugas terbuka'
+ambil('ringkas').textContent=daftar.filter(r=>r.dataset.status==='selesai').length+' kasus bisa ditamatkan dari '+daftar.length+' | '+daftar.filter(r=>r.cells[4].textContent==='Ada').length+' autopsi khusus   •   '+document.querySelectorAll('li[data-status=terbuka]').length+' tugas terbuka'
 function tampil(){
  const kerja=jenis.selectedIndex===1
- kasus.hidden=area.hidden=kerja
+ kasus.hidden=area.hidden=gambar.hidden=kerja
  tugas.hidden=!kerja
  let n=0
  for(const r of kerja?tugas.children:daftar){
- r.hidden=(!kerja && area.value && r.dataset.area!==area.value)||(statusPilihan.value && r.dataset.status!==statusPilihan.value)||!r.textContent.toLowerCase().includes(cari.value.trim().toLowerCase())
+ r.hidden=(!kerja && gambar.value && r.cells[4].textContent!==gambar.value)||(!kerja && area.value && r.dataset.area!==area.value)||(statusPilihan.value && r.dataset.status!==statusPilihan.value)||!r.textContent.toLowerCase().includes(cari.value.trim().toLowerCase())
  if(!r.hidden)n++
  }
  ambil('jumlah').textContent=n+' hasil'
 }
 document.querySelector('nav').oninput=tampil
-ambil('atur').onclick=()=>{cari.value=area.value=statusPilihan.value='';tampil()}
+ambil('atur').onclick=()=>{cari.value=gambar.value=area.value=statusPilihan.value='';tampil()}
 tampil()
 </script></html>"""
 (folder/"Monitor.html").write_bytes(halaman.encode("utf8"))

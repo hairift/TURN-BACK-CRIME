@@ -7,7 +7,7 @@ public static class Bangun
 {
     public static void Windows()
     {
-        foreach(var nama in new[]{"Rizky","AutopsiRizky","Bagas","AutopsiBagas","SaksiStudio","BuktiStudio","Warga","Lokasi","Jejak","Identitas0","Identitas1","Identitas2"})
+        foreach(var nama in new[]{"Sari","Damar","Niko","Rupiah","Yusuf","AutopsiYusuf","Laras","AutopsiLaras","RuangDokter","Rizky","AutopsiRizky","Bagas","AutopsiBagas","SaksiStudio","BuktiStudio","Warga","Lokasi","Jejak","Identitas0","Identitas1","Identitas2"})
         {
             var impor=(TextureImporter)AssetImporter.GetAtPath("Assets/Resources/"+nama+".png");
             if(impor.npotScale!=TextureImporterNPOTScale.None || impor.mipmapEnabled)
@@ -17,7 +17,7 @@ public static class Bangun
                 impor.SaveAndReimport();
             }
             var foto=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/"+nama+".png");
-            if(!foto || Mathf.Abs((float)foto.width/foto.height-(nama=="SaksiStudio" || nama=="Warga" || nama=="Lokasi" || nama=="Jejak" || nama.StartsWith("Identitas")?1:16f/9f))>.025f)
+            if(!foto || Mathf.Abs((float)foto.width/foto.height-(nama=="Sari" || nama=="Niko" || nama=="Damar" || nama=="Rupiah" || nama=="SaksiStudio" || nama=="Warga" || nama=="Lokasi" || nama=="Jejak" || nama.StartsWith("Identitas")?1:16f/9f))>.025f)
                 throw new System.Exception("Periksa ilustrasi "+nama);
         }
         Rekaman.ValidasiKampanye(System.IO.File.ReadAllLines("Assets/Resources/Nusantara.txt"));

@@ -37,14 +37,22 @@ public sealed partial class Rekaman
     void PeriksaKorban(Pemeriksaan berkas,int tujuan)
     {
         bool kedua=tahap>=PembukaStudio;
-        bool lab=tahap==RuangAutopsi || tahap==AutopsiBagas;
-        int hasil=kedua?(lab?data.bedah:data.studio):lab?data.autopsi:data.foto;
+        bool lab=tahap==RuangAutopsi || tahap==AutopsiBagas || tahap==MejaDokter;
+        int hasil=tahap>=Peta?(lab?data.catatanDokter:data.fotoLokasi):kedua?(lab?data.bedah:data.studio):lab?data.autopsi:data.foto;
         var tanda=berkas.tanda;
         bool lengkap=hasil==(1<<tanda.Length)-1;
         Latar(meja,.78f);
         Bingkai(new Rect(33,26,981,556),tinta,putih,5);
         var foto=new Rect(39,32,969,544);
         TampilkanFoto(berkas,foto);
+        if(berkas==ruangNasional)
+        {
+            // Pasang kartu dari berkas yang sama dengan foto pengarahan dan laporan.
+            Bingkai(new Rect(75,347,169,204),putih,putih,4);
+            PotretKorban(new Rect(82,354,155,155));
+            Tulis(new Rect(77,508,165,41),"ID   "+data.nomor.ToString("000"),22,tinta,true);
+            Kotak(new Rect(141,338,38,18),emas,3);
+        }
         Kotak(new Rect(0,53,361,48),tinta);
         Tulis(new Rect(40,53,325,48),berkas.judul,24,emas);
         for(int i=0;i<tanda.Length;i++)
@@ -61,7 +69,8 @@ public sealed partial class Rekaman
             if(Klik(r))
             {
                 if(!sudah) efek.PlayOneShot(ambil,.24f);
-                if(kedua) { if(lab) data.bedah|=1<<i; else data.studio|=1<<i; }
+                if(tahap>=Peta) { if(lab) data.catatanDokter|=1<<i; else data.fotoLokasi|=1<<i; }
+                else if(kedua) { if(lab) data.bedah|=1<<i; else data.studio|=1<<i; }
                 else if(lab) data.autopsi|=1<<i; else data.foto|=1<<i;
                 baris=i+1; Simpan();
             }
@@ -87,7 +96,7 @@ public sealed partial class Rekaman
         Tulis(new Rect(60,603,851,91),kata,23,putih,false,true);
         if(lengkap)
         {
-            if(Tombol(new Rect(947,617,271,63),lab?"SIMPULKAN":kedua?"AUTOPSI":"PERIKSA KAMAR")) Pindah(tujuan);
+            if(Tombol(new Rect(947,617,271,63),lab?"SIMPULKAN":tahap==FotoLanjutan?(data.nomor==3?"PERIKSA GUDANG":"PERIKSA PERON"):kedua?"AUTOPSI":"PERIKSA KAMAR")) Pindah(tujuan);
         }
         else Tulis(new Rect(932,615,297,65),baris==0?"PERIKSA FOTO":tanda[baris-1].nama.ToUpperInvariant(),23,emas,true);
     }

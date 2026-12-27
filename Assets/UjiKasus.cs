@@ -15,6 +15,12 @@ public sealed partial class Rekaman
         }
         yield return null;
     }
+    IEnumerator UjiFoto(Pemeriksaan cek)
+    {
+        foreach(var titik in cek.tanda)
+            yield return Tekan(39+titik.area.center.x*969/1280,32+titik.area.center.y*544/720);
+        yield return Tekan(1035,643);
+    }
     IEnumerator UjiKasus()
     {
         yield return new WaitForSecondsRealtime(2);
@@ -113,7 +119,7 @@ public sealed partial class Rekaman
             Debug.Log("UJI KASUS LULUS");
         else Debug.LogError($"Uji gagal pada tahap {tahap}");
         yield return Tekan(263,655);
-        yield return Tekan(994,566);
+        for(int j=0;j<2;j++) yield return Tekan(1025,628);
         foreach(var cek in new[]{fotoBagas,mejaBagas})
         {
             foreach(var titik in cek.tanda)
@@ -127,16 +133,18 @@ public sealed partial class Rekaman
         for(int i=0;i<3;i++)
         {
             yield return Tekan(186+392*i,297);
-            yield return Tekan(1013,552);
+            for(int j=0;j<3;j++) yield return Tekan(1025,628);
             yield return Tekan(1000,630);
             if(tahap!=ArsipStudio) Debug.LogError("Bukti saksi keliru diterima");
             yield return Tekan(1000,150+116*i);
             yield return Tekan(1000,630);
+            if(i<2) yield return Tekan(1025,628);
         }
         yield return Tekan(1018,60);
         Simpan(); data=new Catatan(); Muat();
         yield return Tekan(202,626);
         if(tahap!=SaksiStudio || baris!=2 || data.alibi!=7) Debug.LogError("Pemulihan saksi gagal");
+        yield return Tekan(1025,628);
         yield return Tekan(1040,660);
         yield return Tekan(1015,625);
         yield return Tekan(771,55);
@@ -150,11 +158,14 @@ public sealed partial class Rekaman
         if(tahap==AkhirStudio && data.studio==15 && data.bedah==7) Debug.Log("UJI STUDIO LULUS");
         else Debug.LogError("Studio gagal");
         yield return Tekan(1010,415);
-        Application.targetFrameRate=120;
+        QualitySettings.vSyncCount=0;
+        Application.targetFrameRate=240;
         for(int n=3;n<=100;n++)
         {
             if(tahap!=Peta || data.nomor!=n) {Debug.LogError("Peta gagal "+n);Application.Quit(2);yield break;}
             yield return Tekan(959,613);
+            for(int j=0;j<2;j++) yield return Tekan(1025,628);
+            if(n<=4) yield return UjiFoto(FotoAktif());
             for(int i=0;i<3;i++)
             {
                 var r=Letak(i);
@@ -172,6 +183,7 @@ public sealed partial class Rekaman
                 }
             }
             else for(int i=0;i<(ModeAnalisis==3?3:1);i++) yield return Tekan(709,305+96*((Tepat+i)%3));
+            yield return UjiFoto(PemeriksaanAktif());
             yield return Tekan(681,175);
             yield return Tekan(681,364);
             if(n%10==0)
@@ -183,7 +195,14 @@ public sealed partial class Rekaman
             for(int i=0;i<3;i++)
             {
                 yield return Tekan(158+396*i,230);
-                yield return Tekan(181,627);
+                yield return Tekan(1025,628);
+                if(i==0 && n%10==0)
+                {
+                    yield return Tekan(1025,i==Jawaban?587:651);
+                    if(baris!=1 || data.wawancara!=0) Debug.LogError("Alibi keliru diterima "+n);
+                }
+                yield return Tekan(1025,i==Jawaban?651:587);
+                yield return Tekan(1025,628);
             }
             yield return Tekan(997,633);
             if(n%5==0)

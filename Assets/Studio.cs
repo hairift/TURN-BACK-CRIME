@@ -82,7 +82,9 @@ public sealed partial class Rekaman
         if(tahap==Studio) { PeriksaKorban(fotoBagas,AutopsiBagas);return; }
         if(tahap==AutopsiBagas) { PeriksaKorban(mejaBagas,SebabBagas);return; }
         if(tahap==SebabBagas || tahap==LaporanBagas) { HasilAutopsi();return; }
-        if(tahap==PembukaStudio || tahap==AkhirStudio)
+        if(tahap==PembukaStudio) {AdeganTim(true);return;}
+        if(tahap==SaksiStudio && data.saksi>0 && baris>0) {PercakapanStudio(data.saksi-1);return;}
+        if(tahap==AkhirStudio)
         {
             bool akhir=tahap==AkhirStudio;
             TampilkanFoto(fotoBagas,new Rect(0,0,1280,720));
@@ -113,14 +115,14 @@ public sealed partial class Rekaman
             PotretStudio(i,i!=aktif?0:tuduh||baris==2?2:1,new Rect(r.x+23,116,294,294));
             Tulis(new Rect(r.x,412,340,44),namaStudio[i],23,putih,true);
             if(!tuduh && (data.alibi&(1<<i))!=0) Centang(r.xMax-19,132);
-            if(Klik(r)) {data.saksi=i+1;baris=1;pesan="";Simpan();}
+            if(Klik(r)) {data.saksi=i+1;baris=tuduh?1:3;pesan="";Simpan();}
         }
         if(!tuduh)
         {
             Bingkai(new Rect(57,488,1165,126),tinta,baja);
-            Tulis(new Rect(80,496,842,109),aktif<0?"Pilih orang yang ingin kamu periksa.":baris==2?sanggahStudio[aktif]:jawabStudio[aktif],23,putih,false,true);
-            if(aktif>=0 && Tombol(new Rect(937,518,264,63),baris==2?"LIHAT BUKTI":"UJI ALIBI"))
-            {BukaBukti(baris==2?aktif:(aktif+1)%3);return;}
+            Tulis(new Rect(80,496,842,109),data.alibi==7?"Semua alibi sudah diperiksa. Hasil balistik sudah masuk.":"Pilih orang yang ingin kamu periksa.",23,putih,false,true);
+            if(aktif>=0 && Tombol(new Rect(937,518,264,63),"TANYA LAGI"))
+            {baris=3;Simpan();return;}
             if(data.alibi==7 && Tombol(new Rect(876,631,346,63),"HASIL BALISTIK"))
             {data.saksi=0;Pindah(DakwaanStudio);BukaBukti(3);}
             return;

@@ -28,6 +28,7 @@ public sealed partial class Rekaman
     };
     [Serializable] sealed class Catatan
     {
+        public int fotoLokasi,catatanDokter;
         public int keping,nomor, petak, medis, wawancara, orang, barang, gagal, mandat, poin, putusan;
         public int lihat,asalBukti,barisBukti;
         public int studio,bedah,alibi,saksi,asalBagas,barisSaksi;
@@ -41,6 +42,7 @@ public sealed partial class Rekaman
     {
         pengujian=Array.IndexOf(Environment.GetCommandLineArgs(),"-ujiLayar")>=0;
         ujiKlik=Array.IndexOf(Environment.GetCommandLineArgs(),"-ujiKasus")>=0;
+        if(pengujian || ujiKlik) Application.runInBackground=true;
         if(ujiKlik) {pengujian=true; StartCoroutine(UjiKasus());}
         latar=new[]{Resources.Load<Texture2D>("Warung"),lorong,Resources.Load<Texture2D>("Redaksi"),Resources.Load<Texture2D>("Parkiran"),Resources.Load<Texture2D>("Forensik")};
         naskah=Resources.Load<TextAsset>("Naskah").text.Trim().Split('\n');
@@ -109,7 +111,7 @@ public sealed partial class Rekaman
     void Muat()
     {
         var simpan=JsonUtility.FromJson<Catatan>(ujiKlik?salinanUji:PlayerPrefs.GetString("BerkasRizky"));
-        if(simpan==null || simpan.layar<0 || simpan.layar==22 || simpan.layar>Analisis || (simpan.layar>=Peta && (simpan.nomor<3 || simpan.nomor>100))) return;
+        if(simpan==null || simpan.layar<0 || simpan.layar==22 || simpan.layar>PemeriksaanSaksi || (simpan.layar>=Peta && (simpan.nomor<3 || simpan.nomor>100))) return;
         // Simpanan lama yang sudah melewati lab tetap bisa melengkapi laporan.
         if(simpan.layar>=17 && simpan.layar<=18 && !simpan.laporan)
         { simpan.layar=RuangAutopsi; simpan.baris=0; }

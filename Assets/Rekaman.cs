@@ -87,23 +87,31 @@ public sealed partial class Rekaman : MonoBehaviour
     IEnumerator UjiLayar()
     {
         yield return new WaitForSecondsRealtime(3);
-        int[] urutan={0,1,2,3,4,4,2,4,0,5,2,6,6,6,2,2,7,7,0,8,9,10,11,12,13,14,15,16,17,18,19,19,20,21,18,6,6,6,6,23,24,25,26,27,28,29,30,31,32,33,34,35,35,36,37,38,39,40,41,36,42,43,43,43,43};
+        int[] urutan={0,1,2,3,4,4,2,4,0,5,2,6,6,6,2,2,7,7,0,8,9,10,11,12,13,14,15,16,17,18,19,19,20,21,18,6,6,6,6,23,24,25,26,27,28,29,30,31,32,33,34,35,35,36,37,38,39,40,41,36,42,43,43,43,43,32,32,32,45,46,46,44,44,47,47,43,44,45,46,44};
         for(int i=0;i<urutan.Length;i++)
         {
-            if(i>=53) {data.nomor=i==59?45:i==60?100:3;SiapkanNusantara();}
+            if(i>=65){data.nomor=i<68?2:i>=77?4:i==70?5:i==71?35:i==72 || i==74?79:i==75?93:3;data.poin=0;if(i>=68)SiapkanNusantara();}
+            if(i>=53 && i<=64) {data.nomor=i==59?45:i==60?100:3;SiapkanNusantara();}
             Pindah(urutan[i]);
             if(i==54){data.petak=1<<BarangBenar;baris=BarangBenar+1;}
             if(i==55)data.medis=3;
             if(i==56){data.orang=Jawaban;data.wawancara=7;}
             if(i==57)data.barang=BarangBenar;
-            if(i>=61){data.nomor=3+i-61;data.keping=27;}
+            if(i>=61 && i<=64){data.nomor=3+i-61;data.keping=27;}
             if(i==60){data.putusan=4;data.poin=9500;}
             if(i==30) baris=2;
             if(i==31) baris=4;
             if(i==34) tinjau=7;
             if(i==44) {data.studio=3;baris=2;}
             if(i==45) {data.bedah=7;baris=3;}
-            if(i==48) {data.saksi=2;baris=2;data.alibi=3;}
+            if(i==48) {data.saksi=2;baris=0;data.alibi=3;}
+            if(i>=65 && i<=67){data.saksi=i-64;baris=i==66?2:1;}
+            if(i==68 || i==77){data.fotoLokasi=3;baris=2;}
+            if(i==69){data.catatanDokter=5;baris=3;}
+            if(i==78){data.catatanDokter=7;baris=3;}
+            if(i==70){data.catatanDokter=3;baris=2;}
+            if(i==72) baris=1;
+            if(i==73 || i==74){data.orang=Jawaban;baris=i==73?1:2;}
             if(i==49) data.saksi=0;
             if(i==51) {data.asalBukti=SaksiStudio;data.saksi=2;data.barisBukti=1;data.lihat=1;}
             if(i==52) {data.asalBukti=DakwaanStudio;data.lihat=3;}
@@ -121,9 +129,9 @@ public sealed partial class Rekaman : MonoBehaviour
             if(i==7) { fokus=-1; petunjuk=3; }
             if(i==8) jeda=true;
             if(i==10) { baris=1; balik=true; }
-            yield return new WaitForSecondsRealtime(.65f);
+            yield return new WaitForSecondsRealtime(.43f);
             ScreenCapture.CaptureScreenshot("Tampilan"+i+".png");
-            yield return new WaitForSecondsRealtime(.5f);
+            yield return new WaitForSecondsRealtime(.25f);
         }
         Application.Quit();
     }
@@ -276,7 +284,9 @@ public sealed partial class Rekaman : MonoBehaviour
         GUI.color=aktif?Color.white:new Color(.76f,.8f,.86f);
         float sisi=aktif?505:480;
         float pusat=kiri?270-geser:1000+geser;
-        Wajah(orang,ekspresi,new Rect(pusat-sisi/2,563-sisi,sisi,sisi));
+        var bidang=new Rect(pusat-sisi/2,563-sisi,sisi,sisi);
+        Wajah(orang,ekspresi,bidang);
+        PasangPangkat(orang,ekspresi,bidang);
         GUI.color=Color.white;
     }
     readonly int[] contohSuara={12,4,10,15,20,21,24};

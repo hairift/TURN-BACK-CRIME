@@ -2,7 +2,7 @@
 
 Game detektif 2D berbahasa Indonesia untuk Windows 64-bit. Ikuti jejak Lingkar Hitam dari kamar kos di Jakarta sampai ke pusat kekuasaan dalam 100 kasus di 12 tahap wilayah.
 
-**[Unduh prarilis Windows](https://github.com/hairift/TURN-BACK-CRIME/releases/tag/v0.3.0)** · [Daftar pekerjaan](PEKERJAAN.md) · [Status 100 kasus](Dokumentasi/Kampanye.md)
+**[Unduh prarilis Windows](https://github.com/hairift/TURN-BACK-CRIME/releases/tag/v0.4.0)** · [Daftar pekerjaan](PEKERJAAN.md) · [Status 100 kasus](Dokumentasi/Kampanye.md)
 
 **Terakhir Terlihat** membuka penyelidikan. Seorang jurnalis ditemukan tewas di kamar kosnya di Jakarta Selatan. Bersama Iptu Arga Pratama dan Ipda Nadira Wicaksana, periksa siapa yang terakhir berada di sana dan mengapa sebuah kontrak proyek pesisir hilang.
 
@@ -22,7 +22,27 @@ Empat tantangan bergantian menguji ketelitian. Cocokkan nomor segel, betulkan ja
 
 Di akhir setiap wilayah, pilih perlindungan saksi, keterbukaan arsip atau penelusuran dana. Dua belas keputusan dan XP menentukan satu dari lima akhir. Progres tersimpan di satu slot. Memulai kasus baru dari menu mengganti progres setelah konfirmasi.
 
+## Dari studio ke pelabuhan
+
+Pilih saksi di studio. Simak keterangannya, lalu tunjukkan foto yang bisa menguji alibinya. Saat mengikuti jejak pembayaran ke Sunda Kelapa, cocokkan segel di lantai dengan catatan pada manifes.
+
+| Sari di ruang pemeriksaan | Damar menghadapi bukti |
+| --- | --- |
+| ![Sari](Dokumentasi/Sari.png) | ![Damar](Dokumentasi/Damar.png) |
+| ![Tim di pelabuhan](Dokumentasi/TimPelabuhan.png) | ![Pemeriksaan Gilang](Dokumentasi/Gilang.png) |
+
+Di kereta, cocokkan dua tiket yang terjatuh dengan klaim petugas tentang pintu gerbong. Saat memeriksa saksi, bandingkan pernyataannya dengan hasil pemeriksaan. Pilih **Alibi didukung** atau **Alibi terbantah**. Alibi yang keliru saja belum cukup untuk menuduh seseorang.
+
+| Yusuf di kereta | Temuan balistik |
+| --- | --- |
+| ![Kereta](Dokumentasi/TkpYusuf.png) | ![Pemeriksaan](Dokumentasi/AutopsiYusuf.png) |
+
 ## Foto korban dan autopsi
+
+| Lokasi penemuan Laras | Pemeriksaan dokter |
+| --- | --- |
+| ![Gudang](Dokumentasi/TkpLaras.png) | ![Autopsi Laras](Dokumentasi/AutopsiLaras.png) |
+
 
 Peringatan konten untuk ilustrasi fiktif korban meninggal, memar dan bekas tembakan. Pemeriksaan disederhanakan untuk cerita.
 
@@ -87,14 +107,14 @@ Klik **Galeri Tokoh** dari menu untuk melihat enam ekspresi masing-masing pemera
 
 ## Status dan pengembangan
 
-Prarilis ini mencakup dua kasus pembuka dengan adegan khusus dan 98 perkara ringkas dengan alur interaksi bersama. Tiap perkara memiliki korban, pelaku, motif, temuan dan penghubung cerita sendiri. Potret saksi, latar dan ilustrasi barang dapat berulang. Dua kasus pembuka memiliki ilustrasi jenazah dan ruang autopsi. Kasus selanjutnya memakai potret identitas dan laporan interaktif. Dialog bersuara tersedia di kasus pertama. Seluruh tokoh dan kejadian bersifat fiktif. Suara sintetis masih dalam pengujian.
+Prarilis ini mencakup dua kasus pembuka dengan adegan khusus dan 98 perkara ringkas dengan alur interaksi bersama. Tiap perkara memiliki korban, pelaku, motif, temuan dan penghubung cerita sendiri. Potret saksi, latar dan ilustrasi barang dapat berulang. Empat kasus pertama memiliki ilustrasi korban dan autopsi khusus. Kasus 5 hingga 100 memakai potret identitas, satu latar ruang dokter bersama dan laporan interaktif. Dialog bersuara tersedia di kasus pertama. Seluruh tokoh dan kejadian bersifat fiktif. Suara sintetis masih dalam pengujian.
 
 - [Daftar pekerjaan](PEKERJAAN.md)
 - [Pengujian](Dokumentasi/Pengujian.md)
 - [Kredit musik, efek dan profil suara](Dokumentasi/Audio.md)
 - [Acuan visual dan tipografi](Dokumentasi/Seni.md)
 
-Buka proyek di Unity 6000.7.1f1, buka Assets/Latihan.unity lalu tekan Play. Rekaman.cs menangani antarmuka dan pemeriksaan awal. Perkara.cs mengelola lokasi lanjutan, dialog, arsip, penyimpanan dan penutup. Autopsi.cs menangani pemeriksaan kedua korban. Studio.cs menangani alur Bagas. Nusantara.cs menangani peta, alur, tingkat pemain dan akhir. Analisis.cs menangani empat tantangan. UjiKasus.cs menguji alur antarlayar. Koordinat interaksi mengikuti acuan 1280 × 720 yang diskalakan secara proporsional.
+Buka proyek di Unity 6000.7.1f1, buka Assets/Latihan.unity lalu tekan Play. Rekaman.cs menangani antarmuka dan pemeriksaan awal. Perkara.cs mengelola lokasi lanjutan, dialog, arsip, penyimpanan dan penutup. Autopsi.cs dan PemeriksaanLanjutan.cs menangani titik pemeriksaan. Penyidik.cs menangani dialog dan tanda pangkat. Studio.cs menangani alur Bagas. Nusantara.cs menangani peta, alur, tingkat pemain dan akhir. Analisis.cs menangani empat tantangan. UjiKasus.cs menguji alur antarlayar. Koordinat interaksi mengikuti acuan 1280 × 720 yang diskalakan secara proporsional.
 
 Untuk membangun ulang aplikasi, tutup editor dan jalankan dari direktori proyek di PowerShell.
 

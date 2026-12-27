@@ -10,6 +10,8 @@ public sealed partial class Rekaman
         int indeks=0;
         bool laki=Kini.wajahKorban>=18;
         for(int i=0;i<data.nomor-3;i++) if((daftar[i].wajahKorban>=18)==laki) indeks++;
+        // Pasangkan profil berkacamata dengan Yusuf tanpa menggandakan identitas lain.
+        if(laki && (indeks==0 || indeks==6)) indeks=6-indeks;
         int lembar=indeks/18;
         if(!identitas[lembar]) identitas[lembar]=Resources.Load<Texture2D>("Identitas"+lembar);
         Sel(identitas[lembar],indeks%18+(laki?18:0),r,6);
@@ -41,7 +43,7 @@ public sealed partial class Rekaman
                 int j=baris-1;
                 int beda=bagian^((data.keping>>(2*j))&3);
                 data.keping^=(beda<<(2*i))|(beda<<(2*j));baris=0;
-                if(data.keping==228) {Pindah(Dokter);return;}
+                if(data.keping==228) {Pindah(MejaDokter);return;}
                 Simpan();
             }
             return;
@@ -63,7 +65,7 @@ public sealed partial class Rekaman
             if(ModeAnalisis==3 && urut<baris) {Centang(854,313+96*i);continue;}
             if(!Tombol(new Rect(602,277+i*96,556,75),kata,false)) continue;
             if(urut!=baris) {SalahBaru("Cek lagi catatan di atas.");return;}
-            if(ModeAnalisis!=3 || baris==2) {Pindah(Dokter);return;}
+            if(ModeAnalisis!=3 || baris==2) {Pindah(MejaDokter);return;}
             baris++;pesan="";Simpan();return;
         }
         Tulis(new Rect(594,563,592,88),pesan,22,emas,true,true);
