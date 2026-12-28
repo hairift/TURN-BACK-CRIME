@@ -1,4 +1,4 @@
-# Turn Back Crime 1.1.0
+# Turn Back Crime 1.2.0
 
 Pencipta Muhammad Arif Triyana. Target rilis ini adalah 25 kasus. [Status per kasus](Dokumentasi/Kampanye.md) dan [hasil pengujian](Dokumentasi/Pengujian.md).
 
@@ -25,6 +25,16 @@ Pencipta Muhammad Arif Triyana. Target rilis ini adalah 25 kasus. [Status per ka
 - [x] Pasang ikon baru pada aplikasi Windows.
 - [x] Tambahkan suara di semua kasus.
 - [ ] Lengkapi suara Elsa. Profil karakter ini tidak berhasil disimpan di Sound.
+
+## Revisi 1.2.0
+
+- [x] Gambar ulang kamar dengan Rizky dan enam barang bukti.
+- [x] Ubah ikon menjadi tiga baris dengan huruf BACK tercermin.
+- [x] Sesuaikan tanda pangkat dengan posisi bahu masing-masing ekspresi.
+- [x] Perluas alur ke lokasi kedua dan uji temuan disertai penyimpanan progres.
+- [x] Pisahkan layar penahanan dan tambahkan sirene sintetis.
+- [x] Validasi daftar saksi terhadap semua penangkapan terdahulu.
+- [x] Gunakan satu animasi rembesan pada objek terkait.
 
 ## Distribusi
 

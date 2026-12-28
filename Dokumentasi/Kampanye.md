@@ -1,5 +1,7 @@
 # Kampanye 25 kasus
 
+[Lokasi kedua dan temuan](Lokasi.md) memuat petunjuk cerita.
+
 Kolom uji menunjukkan hasil pemutaran otomatis versi Windows. [Daftar ilustrasi dan terduga](../Bahan/Daftar.md) memuat bocoran.
 
 ## Jakarta
@@ -14,7 +16,7 @@ Kolom uji menunjukkan hasil pemutaran otomatis versi Windows. [Daftar ilustrasi 
 | 6 | Sidang Tertutup | Ada | Ada | Bisa tamat | 6 per tokoh | Suara | Lulus |
 | 7 | Nomor di Balik Pin | Ada | Ada | Bisa tamat | 6 per tokoh | Suara | Lulus |
 | 8 | Tamu Hotel Senen | Ada | Ada | Bisa tamat | 6 per tokoh | Suara | Lulus |
-| 9 | Sinyal dari Muara | Ada | Ada | Bisa tamat | 6 per tokoh | Suara kecuali Elsa | Lulus |
+| 9 | Sinyal dari Muara | Ada | Ada | Bisa tamat | 6 per tokoh | Suara | Lulus |
 | 10 | Arsip Pesisir | Ada | Ada | Bisa tamat | 6 per tokoh | Suara | Lulus |
 
 ## Banten

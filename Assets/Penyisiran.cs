@@ -110,6 +110,8 @@ public sealed partial class Rekaman
                 }
                 continue;
             }
+            // Batasi bidang klik foto agar tombol pada catatan selalu menerima masukan.
+            if(baris>0)r.yMax=Mathf.Min(r.yMax,603);
             if(sudah)Centang(r.center.x,r.y+8);
             else if(Sorot(r) || Waktu>14)
             {
