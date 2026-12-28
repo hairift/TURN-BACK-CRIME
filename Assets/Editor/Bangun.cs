@@ -25,8 +25,8 @@ public static class Bangun
             System.IO.Directory.CreateDirectory("Hasil/Windows");
             System.IO.File.Copy(berkas,"Hasil/Windows/"+System.IO.Path.GetFileName(berkas),true);
         }
-        PlayerSettings.bundleVersion="1.0.0";
-        foreach(var nama in new[]{"Rupiah","Yusuf","AutopsiYusuf","Laras","AutopsiLaras","Rizky","AutopsiRizky","Bagas","AutopsiBagas","BuktiStudio","Lokasi","Jejak","Identitas0","Identitas1","Identitas2"})
+        PlayerSettings.bundleVersion="1.1.0";
+        foreach(var nama in new[]{"Rupiah","Yusuf","AutopsiYusuf","Laras","AutopsiLaras","Rizky","AutopsiRizky","Bagas","AutopsiBagas","BuktiStudio","Jejak","Identitas0","Identitas1","Identitas2"})
         {
             var impor=(TextureImporter)AssetImporter.GetAtPath("Assets/Resources/"+nama+".png");
             if(impor.npotScale!=TextureImporterNPOTScale.None || impor.mipmapEnabled)
@@ -36,7 +36,7 @@ public static class Bangun
                 impor.SaveAndReimport();
             }
             var foto=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/"+nama+".png");
-            if(!foto || Mathf.Abs((float)foto.width/foto.height-(nama=="Rupiah" || nama=="Lokasi" || nama=="Jejak" || nama.StartsWith("Identitas")?1:16f/9f))>.025f)
+            if(!foto || Mathf.Abs((float)foto.width/foto.height-(nama=="Rupiah" || nama=="Jejak" || nama.StartsWith("Identitas")?1:16f/9f))>.025f)
                 throw new System.Exception("Periksa ilustrasi "+nama);
         }
         Rekaman.ValidasiKampanye(System.IO.File.ReadAllLines("Assets/Resources/Nusantara.txt"));
@@ -88,6 +88,9 @@ public static class Bangun
         PlayerSettings.defaultScreenWidth=1280;
         PlayerSettings.defaultScreenHeight=720;
         PlayerSettings.resizableWindow=true;
+        var ikon=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Lencana.png");
+        if(!ikon) throw new System.Exception("Ikon aplikasi tidak tersedia");
+        PlayerSettings.SetIcons(UnityEditor.Build.NamedBuildTarget.Unknown,new[]{ikon},IconKind.Application);
         AssetDatabase.SaveAssets();
         var hasil=BuildPipeline.BuildPlayer(new[]{jalur},"Hasil/Windows/TurnBackCrime.exe",BuildTarget.StandaloneWindows64,BuildOptions.None);
         if(hasil.summary.result!=BuildResult.Succeeded) throw new System.Exception("Pembuatan aplikasi gagal");

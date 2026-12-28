@@ -27,7 +27,7 @@ public sealed partial class Rekaman
     }
     Peristiwa[] daftar;
     Peristiwa Kini=>daftar[data.nomor-3];
-    Texture2D lokasiBaru,jejakBaru,pulau;
+    Texture2D jejakBaru,pulau;
     readonly string[] objek={"Amplop","Tiket","Kunci","Ponsel","Segel","Buku","Kamera","Diska","Kartu","Sepatu","Pin","Jam","Koper","Mikrofon","Uang","Peta"};
     readonly string[] sebab={"Benturan","Luka tusuk","Luka tembak","Jeratan","Keracunan"};
     readonly string[] luar={"Ditemukan memar di bagian kepala. Tidak ada luka tembus.","Luka sempit dengan tepi rata di dada.","Lubang kecil pada pakaian dan luka bulat di dada.","Ada bekas tekanan yang melingkari leher.","Tidak ditemukan cedera fisik yang mematikan."};
@@ -63,7 +63,6 @@ public sealed partial class Rekaman
         if(daftar!=null)return;
         var teks=Resources.Load<TextAsset>("Nusantara").text.Trim().Split('\n');
         ValidasiKampanye(teks);daftar=Array.ConvertAll(teks,t=>new Peristiwa(t));
-        lokasiBaru=Resources.Load<Texture2D>("Lokasi");
         jejakBaru=Resources.Load<Texture2D>("Jejak");
         // Isi poligon pulau dari koordinat Natural Earth menggunakan garis pindai.
         pulau=new Texture2D(1080,420,TextureFormat.RGBA32,false);
@@ -119,10 +118,18 @@ public sealed partial class Rekaman
         {
             var t=titikWilayah[i];
             float x=94+22*(t.x-94),y=517-22*(t.y+12);
-            if(i>0)
+            if(i==w && i>0)
             {
                 var a=titikWilayah[i-1];
-                Garis(94+22*(a.x-94),517-22*(a.y+12),x,y,2,redup);
+                var awal=new Vector2(94+22*(a.x-94),517-22*(a.y+12));
+                var akhir=new Vector2(x,y);
+                float jarak=Vector2.Distance(awal,akhir);
+                for(float p=14;p<jarak-20;p+=12)
+                {
+                    var titik=Vector2.Lerp(awal,akhir,p/jarak);
+                    titik.y-=Mathf.Min(42,jarak*.13f)*Mathf.Sin(Mathf.PI*p/jarak);
+                    Kotak(new Rect(titik.x-2,titik.y-2,4,4),emas,2);
+                }
             }
             Kotak(new Rect(x-6,y-6,12,12),putih,6);
             if(i==w)
@@ -135,42 +142,8 @@ public sealed partial class Rekaman
         PotretKorban(new Rect(51,536,137,137));
         Tulis(new Rect(215,532,650,52),"KORBAN     •     "+Kini.korban.ToUpperInvariant(),26,emas);
         string petunjuk=data.nomor==3?"cap gudang pada amplop Damar":daftar[data.nomor-4].petunjuk;
-        Tulis(new Rect(215,580,626,105),"Jejak sebelumnya, "+petunjuk+". Periksa lokasi dan cari tiga barang bukti.",23,putih,false,true);
+        Tulis(new Rect(215,580,626,105),"Jejak sebelumnya, "+petunjuk+". Periksa lokasi dan cari jejak di foto.",23,putih,false,true);
         if(Tombol(new Rect(900,576,303,74),"MENUJU TKP")) Pindah(ArahanTim);
-    }
-    Rect Letak(int i)
-    {
-        int kolom=(i+Urut(9,3))%3;
-        return new Rect(64+kolom*225+Urut(i+3,100),154+Urut(i+10,381),88,88);
-    }
-    void OlahLokasi()
-    {
-        Latar(meja,.76f);Kepala(Kini.nama);
-        Bingkai(new Rect(44,92,725,587),tinta,putih);
-        Sel(lokasiBaru,Kini.tempat,new Rect(50,98,713,575));
-        for(int i=0;i<3;i++)
-        {
-            var r=Letak(i);
-            bool ada=(data.petak&(1<<i))!=0;
-            if(!ada)
-            {
-                if(Sorot(r)) Bingkai(Dalam(r,-4),emas,putih);
-                GUI.color=new Color(1,1,1,.84f);Sel(jejakBaru,BendaBaru(i),r);GUI.color=Color.white;
-                if(Klik(r)) {data.petak|=1<<i;baris=i+1;efek.PlayOneShot(ambil,.24f);Simpan();}
-            }
-            var kartu=new Rect(800+144*i,121,132,166);
-            Bingkai(kartu,tinta,baris==i+1?emas:baja);
-            if(ada)
-            {
-                Sel(jejakBaru,BendaBaru(i),new Rect(kartu.x+7,128,118,118));
-                Tulis(new Rect(kartu.x,248,132,35),objek[BendaBaru(i)],22,putih,true);
-                if(Klik(kartu)) {baris=i+1;Simpan();}
-            }
-            else Tulis(kartu,"?",46,redup,true);
-        }
-        Bingkai(new Rect(798,310,425,240),tinta,baja);
-        Tulis(new Rect(818,321,387,214),baris==0?"Cari tiga benda di lokasi. Klik foto untuk meninjau hasil pemeriksaan.":CatatanBenda(baris-1),23,putih,false,true);
-        if(data.petak==7 && Tombol(new Rect(799,588,425,72),"ANALISIS BUKTI")) Pindah(Analisis);
     }
     string CatatanBenda(int i)
     {
@@ -344,12 +317,11 @@ public sealed partial class Rekaman
         switch(tahap)
         {
             case ArahanTim:AdeganTim(false);break;
-            case FotoLanjutan:PeriksaKorban(FotoAktif(),LokasiBaru);break;
             case MejaDokter:PeriksaKorban(PemeriksaanAktif(),Dokter);break;
             case PemeriksaanSaksi:PeriksaLangsung();break;
             case Analisis:AnalisisBarang();break;
             case Peta:PetaKasus();break;
-            case LokasiBaru:OlahLokasi();break;
+            case FotoLanjutan:case LokasiBaru:CariDiFoto(FotoAktif(),false);break;
             case Dokter:PemeriksaanMedis();break;
             case Alibi:case Vonis:UjiOrang();break;
             case PenutupWilayah:case Tamat:TutupNasional();break;

@@ -88,7 +88,7 @@ public sealed partial class Rekaman : MonoBehaviour
     {
         yield return new WaitForSecondsRealtime(3);
         int[] urutan={0,1,2,3,4,4,2,4,0,5,2,6,6,6,2,2,7,7,0,8,9,10,11,12,13,14,15,16,17,18,19,19,20,21,18,6,6,6,6,23,24,25,26,27,28,29,30,31,32,33,34,35,35,36,37,38,39,40,41,36,42,43,43,43,43,32,32,32,45,46,46,44,44,47,47,43,44,45,46,44};
-        for(int i=0;i<urutan.Length+6;i++)
+        for(int i=0;i<urutan.Length+34;i++)
         {
             if(i>=65){data.nomor=i<68?2:i>=77?4:i==70?5:i==71?20:i==72 || i==74?24:i==75?25:3;data.poin=0;if(i>=68)SiapkanNusantara();}
             if(i>=53 && i<=64) {data.nomor=i==59?21:i==60?25:3;SiapkanNusantara();}
@@ -96,10 +96,20 @@ public sealed partial class Rekaman : MonoBehaviour
             else
             {
                 int j=i-urutan.Length;
-                data.nomor=j==0?20:j==1?21:j==2?23:j==3?24:25;
-                Pindah(new[]{6,FotoLanjutan,MejaDokter,ArahanTim,PemeriksaanSaksi,Tamat}[j]);
+                if(j>=10)
+                {
+                    data.nomor=j-8;
+                    data.studio=data.fotoLokasi=0;
+                    Pindah(j==10?Studio:FotoLanjutan);
+                }
+                else
+                {
+                data.nomor=j==0?20:j==1?21:j==2?23:j==3?24:j==6?11:j==9?20:25;
+                Pindah(new[]{6,FotoLanjutan,MejaDokter,ArahanTim,PemeriksaanSaksi,Tamat,FotoLanjutan,Peta,ArahanTim,ArahanTim}[j]);
                 if(j==0){halaman=19;profil=(Jawaban+1)%3;pose=1;}
+                if(j==9) baris=1;
                 if(j==4){data.orang=Jawaban;baris=1;}
+                }
             }
             if(i==54){data.petak=1<<BarangBenar;baris=BarangBenar+1;}
             if(i==55)data.medis=3;
@@ -153,10 +163,14 @@ public sealed partial class Rekaman : MonoBehaviour
         GUI.DrawTextureWithTexCoords(r,bintik,new Rect(0,0,r.width/8,r.height/8));
         GUI.color=Color.white;
     }
+    void PutarLokal(float sudut,Vector2 titik)
+    {
+        GUI.matrix=GUI.matrix*Matrix4x4.Translate(titik)*Matrix4x4.Rotate(Quaternion.Euler(0,0,sudut))*Matrix4x4.Translate(-titik);
+    }
     void Garis(float x,float y,float a,float b,float tebal,Color warna)
     {
         var asal=GUI.matrix;
-        GUIUtility.RotateAroundPivot(Mathf.Atan2(b-y,a-x)*Mathf.Rad2Deg,new Vector2(x,y));
+        PutarLokal(Mathf.Atan2(b-y,a-x)*Mathf.Rad2Deg,new Vector2(x,y));
         Kotak(new Rect(x,y-tebal/2,Vector2.Distance(new Vector2(x,y),new Vector2(a,b)),tebal),warna,tebal/2);
         GUI.matrix=asal;
     }
@@ -266,7 +280,7 @@ public sealed partial class Rekaman : MonoBehaviour
         if(fokus<0) return;
         Kotak(new Rect(0,0,1280,720),new Color(.01f,.03f,.08f,.78f));
         var awal=GUI.matrix;
-        GUIUtility.RotateAroundPivot(-5,new Vector2(364,350));
+        PutarLokal(-5,new Vector2(364,350));
         float tinggi=405*sasaran[fokus].height/sasaran[fokus].width;
         Bingkai(new Rect(144,323-tinggi/2,435,tinggi+78),putih,putih,3);
         Foto(new Rect(159,338-tinggi/2,405,tinggi),fokus);
@@ -355,7 +369,7 @@ public sealed partial class Rekaman : MonoBehaviour
         if(jawab || tahap==3)
         {
             var lama=GUI.matrix;
-            GUIUtility.RotateAroundPivot(-4,new Vector2(625,308));
+            PutarLokal(-4,new Vector2(625,308));
             Bingkai(new Rect(514,165,222,272),putih,putih,3);
             Kotak(new Rect(522,173,206,190),baja);
             if(balik) GUI.DrawTexture(new Rect(522,173,206,190),lorong,ScaleMode.ScaleAndCrop);
@@ -457,7 +471,7 @@ public sealed partial class Rekaman : MonoBehaviour
     {
         GUI.DrawTexture(new Rect(0,0,1280,720),meja);
         var awal=GUI.matrix;
-        GUIUtility.RotateAroundPivot(-4,new Vector2(280,330));
+        PutarLokal(-4,new Vector2(280,330));
         Kotak(new Rect(82,212,230,37),emas);
         Tulis(new Rect(82,211,230,37),"JAKARTA SELATAN",24,tinta,true);
         Tulis(new Rect(75,246,520,104),"TERAKHIR",103,putih);

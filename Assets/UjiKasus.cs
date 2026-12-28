@@ -140,12 +140,8 @@ public sealed partial class Rekaman
         else Debug.LogError($"Uji gagal pada tahap {tahap}");
         yield return Tekan(263,655);
         for(int j=0;j<2;j++) yield return Tekan(1025,628);
-        foreach(var cek in new[]{fotoBagas,mejaBagas})
-        {
-            foreach(var titik in cek.tanda)
-                yield return Tekan(39+titik.area.center.x*969/1280,32+titik.area.center.y*544/720);
-            yield return Tekan(1035,643);
-        }
+        yield return UjiPencarian(fotoBagas);
+        yield return UjiFoto(mejaBagas);
         yield return Tekan(170,615);
         if(tahap!=SebabBagas) Debug.LogError("Autopsi Bagas gagal");
         yield return Tekan(585,620);
@@ -185,13 +181,7 @@ public sealed partial class Rekaman
             if(tahap!=Peta || data.nomor!=n) {Debug.LogError("Peta gagal "+n);Application.Quit(2);yield break;}
             yield return Tekan(959,613);
             for(int j=0;j<2;j++) yield return Tekan(1025,628);
-            yield return UjiFoto(FotoAktif());
-            for(int i=0;i<3;i++)
-            {
-                var r=Letak(i);
-                yield return Tekan(r.center.x,r.center.y);
-            }
-            yield return Tekan(973,615);
+            yield return UjiPencarian(FotoAktif());
             if(ModeAnalisis==2)
             {
                 for(int i=0;i<4;i++)

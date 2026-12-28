@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<linearGradient id="kuning" x2=".3" y2="1"><stop stop-color="#fff2b2"/><stop offset=".43" stop-color="#ffc335"/><stop offset="1" stop-color="#eb7908"/></linearGradient>
+<linearGradient id="biru" x2=".2" y2="1"><stop stop-color="#204468"/><stop offset="1" stop-color="#050b1c"/></linearGradient>
+</defs>
+<path fill="url(#kuning)" stroke="#060f23" stroke-width="15" stroke-linejoin="round" d="M256 11 Q365 66 478 66 L465 242 Q454 394 256 501 Q58 394 47 242 L34 66 Q147 66 256 11Z"/>
+<path fill="url(#biru)" d="M256 53 Q370 103 436 102 L427 238 Q415 372 256 453 Q97 372 85 238 L76 102 Q145 103 256 53Z"/>
+<path fill="#e34136" d="M118 129h276v18H118z"/>
+<path fill="#fff" d="M118 147h276v17H118z"/>
+<path stroke="#050d1d" stroke-width="69" stroke-linecap="round" d="m298 300 101 103"/>
+<path stroke="url(#kuning)" stroke-width="45" stroke-linecap="round" d="m298 300 101 103"/>
+<circle cx="226" cy="252" r="112" fill="#0a182e" stroke="#061022" stroke-width="18"/>
+<path fill="none" stroke="url(#kuning)" stroke-width="35" d="M320 240a95 95 0 1 0-27 79"/>
+<path fill="url(#kuning)" d="M250 254l113-50-29 97z"/>
+<path fill="white" d="M171 207h101v31h-34v72h-33v-72h-34z"/>
+</svg>

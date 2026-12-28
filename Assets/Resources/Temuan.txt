@@ -38,7 +38,7 @@
 9|70|53|blangkon|Blangkon dekat kursi.
 9|92|61|batik|Lubang sejajar dengan luka.
 9|73|71|proyektil|Proyektil untuk balistik.
-10|40|37|buku|Pembayaran ditimpa tinta.
+10|26|37|buku|Pembayaran ditimpa tinta.
 10|41|52|pemberat|Sudut logam bernoda.
 10|20|78|peta|Batas reklamasi berubah.
 10|64|84|tiket|Tujuan Rangkasbitung.
@@ -54,7 +54,7 @@
 11|26|52|pisau|Lebar bilah sesuai.
 11|22|81|diagram|Pembuluh darah terluka.
 11|32|77|usap|Usap gagang pisau.
-12|12|6|kamera|Kamera menghadap pagar.
+12|12|7|kamera|Kamera menghadap pagar.
 12|88|31|tali|Simpul masih utuh.
 12|53|90|karcis|Kursi terjual dua kali.
 12|12|89|jadwal|Nama petugas berulang.

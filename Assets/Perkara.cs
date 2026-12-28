@@ -47,6 +47,11 @@ public sealed partial class Rekaman
         latar=new[]{Resources.Load<Texture2D>("Warung"),lorong,Resources.Load<Texture2D>("Redaksi"),Resources.Load<Texture2D>("Parkiran"),Resources.Load<Texture2D>("Forensik")};
         naskah=Resources.Load<TextAsset>("Naskah").text.Trim().Split('\n');
         for(int i=0;i<naskah.Length;i++) naskah[i]=naskah[i].Trim().Split('|')[1];
+        foreach(var entri in Resources.Load<TextAsset>("Percakapan").text.Trim().Split('\n'))
+        {
+            var pasangan=entri.Trim().Split('|');
+            naskahLanjutan.Add(pasangan[0],pasangan[1]);
+        }
         gameObject.AddComponent<AudioListener>();
         musik=gameObject.AddComponent<AudioSource>();
         ucapan=gameObject.AddComponent<AudioSource>();
@@ -79,9 +84,25 @@ public sealed partial class Rekaman
     void HentikanSuara()
     {
         if(!ucapan) return;
-        ucapan.Stop(); terakhir=-1;
+        ucapan.Stop(); terakhir=-1; kunciDialog=null;
         detail=arah=tinjau=-1;
         if(ketuk && !pengujian) efek.PlayOneShot(ketuk,.06f);
+    }
+    readonly System.Collections.Generic.Dictionary<string,string> naskahLanjutan=new System.Collections.Generic.Dictionary<string,string>();
+    string kunciDialog;
+    void Bicara(string nama,bool ulang=true)
+    {
+        if(jeda || ucapan.mute)return;
+        if(kunciDialog!=nama || terakhir<0)
+        {
+            ucapan.Stop();
+            kunciDialog=nama;
+            terakhir=1000;
+            ucapan.clip=Resources.Load<AudioClip>("Dialog/"+nama);
+            if(ucapan.clip)ucapan.Play();
+            else Debug.LogError("Dialog hilang "+nama);
+        }
+        tampilUlang=ulang && ucapan.clip;
     }
     void Ucapkan(int i)
     {

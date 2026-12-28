@@ -28,4 +28,6 @@ Semua 36 klip dialog kasus pertama merupakan suara sintetis dari Sound. Seluruh 
 
 Nomor berkas Ucapan dimulai dari nol dan mengikuti urutan Naskah.txt. Tiap berkas berupa MP3 mono 24 kHz. Jeda, tingkat suara dan efek telepon disunting sebelum impor. Pilih Dengar di galeri atau Dengar Lagi saat berdialog. Musik mereda otomatis. Profil privat dan berkas sesi pembuatan suara tidak termasuk dalam distribusi.
 
-Kasus 2 sampai 25 menggunakan teks, gambar, musik dan efek tanpa sulih suara dialog. Lisensi musik dan efek di atas berlaku untuk berkas yang disebutkan.
+## Dialog lanjutan 1.1.0
+
+Kasus 2 sampai 25 memakai 144 klip Sound tambahan untuk pengarahan, dialog studio, kesaksian dan simpulan. Naskah dan kunci klip ada di Assets/Resources/Percakapan.txt. Rekaman disunting untuk durasi, volume dan tinggi suara. Beberapa kalimat dapat terdengar sintetis. Pemeriksaan tertulis dan keterangan Elsa tetap berupa teks. Musik dan efek mengikuti lisensi di atas.

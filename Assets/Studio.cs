@@ -22,16 +22,6 @@ public sealed partial class Rekaman
         }
     };
     readonly string[] namaStudio={"SARI    •    PRODUSER","DAMAR    •    KEAMANAN","NIKO    •    ASISTEN"};
-    readonly string[] jawabStudio={
-        "Kartu saya hilang kemarin. Cek kamera lobi. Saya sedang siaran dari sana saat terdengar letusan.",
-        "Saya di pos sepanjang malam. Senjata saya juga terkunci di sana. Saya tidak kenal Hendro.",
-        "Saya turun mengambil bahan cetak. Waktu balik, saya lihat Damar keluar dari studio sambil membawa pistol."
-    };
-    readonly string[] sanggahStudio={
-        "Rekaman siaran terus berjalan. Sari terlihat di lobi saat suara tembakan terekam.",
-        "Foto itu memang saya. Hendro membayar saya untuk mengambil negatifnya. Tapi saya tidak menembak Bagas!",
-        "Di gudang ada kamera. Coba lihat rekamannya. Saya masih di bawah saat tembakan itu terdengar."
-    };
     void PotretStudio(int orang,int sikap,Rect r)
     {
         Reaksi(namaPotret[orang],sikap,r);
@@ -77,7 +67,7 @@ public sealed partial class Rekaman
     void PerkaraStudio()
     {
         if(tahap==ArsipStudio) { DetailStudio();return; }
-        if(tahap==Studio) { PeriksaKorban(fotoBagas,AutopsiBagas);return; }
+        if(tahap==Studio) { CariDiFoto(fotoBagas,true);return; }
         if(tahap==AutopsiBagas) { PeriksaKorban(mejaBagas,SebabBagas);return; }
         if(tahap==SebabBagas || tahap==LaporanBagas) { HasilAutopsi();return; }
         if(tahap==PembukaStudio) {AdeganTim(true);return;}

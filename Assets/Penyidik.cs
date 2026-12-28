@@ -12,17 +12,19 @@ public sealed partial class Rekaman
     {
         if(tahap<Peta || orang>1 || data.nomor<20) return;
         int tingkat=Jenjang(orang);
-        float skala=r.width/505;
-        var warna=GUI.color;
         var awal=GUI.matrix;
         for(int sisi=0;sisi<2;sisi++)
         {
-            float pusat=orang==0?(sisi==0?112:393):(sisi==0?147:397);
-            float tinggi=(orang==0?313:325)-(ekspresi>=3?4:0);
-            float x=r.x+skala*pusat, y=r.y+skala*tinggi;
-            GUIUtility.RotateAroundPivot(sisi==0?-24:24,new Vector2(x,y));
-            GUIUtility.ScaleAroundPivot(new Vector2(skala,skala),new Vector2(x,y));
-            Kotak(new Rect(x-18,y-13,36,26),new Color32(24,23,29,255));
+            // Posisi pada lembar asli, dihitung dari sudut masing-masing bingkai.
+            float x=orang==0?(sisi==0?113:398):(sisi==0?151:399);
+            if(orang==1 && ekspresi%3==1)x-=5;
+            float y=orang==0?315:328;
+            x-=2;
+            y-=ekspresi<3?2:4;
+            var pusat=new Vector3(r.x+x*r.width/508,r.y+y*r.height/502,0);
+            GUI.matrix=awal*Matrix4x4.TRS(pusat,Quaternion.Euler(0,0,sisi==0?-23:23),Vector3.one*r.width/505);
+            x=y=0;
+            Kotak(new Rect(x-17,y-13,34,26),new Color32(24,23,29,255));
             Color terang=new Color32(255,239,163,255),gelap=new Color32(155,88,22,255);
             if(tingkat==3)
             {
@@ -47,7 +49,7 @@ public sealed partial class Rekaman
             }
             GUI.matrix=awal;
         }
-        GUI.color=warna;
+
     }
 
     void DialogTim(string nama,string kata,bool kiri,string aksi,System.Action lanjut)
@@ -72,16 +74,11 @@ public sealed partial class Rekaman
         else PotretKorban(new Rect(535,164,210,210));
         Tulis(new Rect(530,376,219,57),studio?"BAGAS UTOMO":Kini.korban.ToUpperInvariant(),22,tinta,true);
         Kotak(new Rect(621,144,42,23),emas,3);
-        string kata;
-        if(studio) kata=arga?"Dua hari lalu kita menemukan pin itu di foto Hendro. Siapa yang memotret mereka?":
-            "Bagas. Dia meneleponku soal satu negatif yang belum dicetak. Tadi asistennya menemukan dia tewas di studio.";
-        else if(data.nomor==3) kata=arga?"Ada cap gudang empat belas di amplop Damar. Siapa yang mencatat barang masuk pagi tadi?":
-            "Laras Arini. Sopir truk menemukannya di ruang timbang. Ada dua nomor segel berbeda untuk peti yang sama.";
-        else if(arga) kata="Kita dapat petunjuk baru dari perkara sebelumnya. Ingat "+daftar[data.nomor-4].petunjuk+"?";
-        else kata="Nama "+Kini.korban+" muncul di berkas itu. Sekarang dia ditemukan tewas. Kita periksa barang yang tertinggal di lokasi.";
-        if(!studio && data.nomor==4) kata=arga?"Tiket yang diselipkan Laras di manifes itu atas nama Yusuf Ranu. Dia jadi berangkat?":"Kereta masih di peron. Petugas menemukan Yusuf di gerbong terakhir. Ada dua tiket untuk kursi yang sama.";
+        string kunci=(arga?"Arga":"Nadira")+(studio?2:data.nomor);
+        string kata=naskahLanjutan[kunci];
         if(!studio && (data.nomor==20 || data.nomor==24))
             Tulis(new Rect(393,43,500,55),"PENUGASAN BARU     •     "+Kini.wilayah.ToUpperInvariant(),26,emas,true);
+        Bicara(kunci);
         DialogTim(NamaTim(arga?0:1),kata,arga,arga?"LANJUT   >":"PERIKSA TKP",()=>{
             if(arga) {baris=1;Simpan();}
             else Pindah(studio?Studio:FotoLanjutan);
@@ -89,16 +86,6 @@ public sealed partial class Rekaman
     }
 
     readonly string[] namaPotret={"Sari","Damar","Niko"};
-    readonly string[] tanyaStudio={
-        "Sari, kartu aksesmu ditemukan di dekat kamera Bagas. Kapan terakhir kamu memakainya?",
-        "Damar, di mana kamu saat letusan terdengar? Kapan terakhir kamu bertemu Hendro?",
-        "Niko, kamu yang menelepon kami. Apa yang kamu lihat sebelum menemukan Bagas?"
-    };
-    readonly string[] ujiStudio={
-        "Kartu itu bisa dipakai siapa saja. Kita perlu memastikan Sari muncul di tempat lain saat tembakan terdengar.",
-        "Damar bilang tak kenal Hendro. Bagas meninggalkan sesuatu yang bisa membantahnya.",
-        "Niko bilang dia turun sebelum tembakan. Kita perlu memastikan jam di rekaman gudang sudah cocok."
-    };
     void PercakapanStudio(int i)
     {
         Latar(kantor,.24f);
@@ -119,7 +106,9 @@ public sealed partial class Rekaman
             GUI.DrawTextureWithTexCoords(new Rect(520,177,238,132),buktiStudio,new Rect((i%2)*.5f+.002f,(1-i/2)*.5f+.002f,.496f,.496f));
             Tulis(new Rect(515,309,248,41),judulStudio[i],22,tinta,true);
         }
-        string kalimat=baris==3?tanyaStudio[i]:baris==4?ujiStudio[i]:baris==2?sanggahStudio[i]:jawabStudio[i];
+        string kunci="studio"+i+(baris==3?0:baris==4?2:baris==2?3:1);
+        string kalimat=naskahLanjutan[kunci];
+        Bicara(kunci,false);
         DialogTim(polisi?NamaTim(1):namaStudio[i],kalimat,!polisi,baris==2?"DAFTAR SAKSI":baris==4?"AJUKAN BUKTI":"LANJUT   >",()=>{
             if(baris==4) {baris=1;BukaBukti((i+1)%3);return;}
             baris=baris==3?1:baris==1?4:0;Simpan();
@@ -154,6 +143,9 @@ public sealed partial class Rekaman
             isi="Saya mengawal pengiriman bantuan. Saat segel itu dipotong, saya sudah di pos penerimaan seberang sungai.";
             hasil="Buku jaga dan rekaman pos memperlihatkan Bayu ikut menghitung peti di seberang saat tembakan terdengar.";
         }
+        string nama=NamaBaru(i);
+        string rekaman=bertentangan?"kasus"+data.nomor:nama=="Bayu"?nama:nama+(data.nomor==3?3:(i+Urut(22,3))%3);
+        if(nama!="Elsa")isi=naskahLanjutan[rekaman];
         if(!saksiBicara)
         {
             Bingkai(new Rect(52,402,698,137),tinta,putih,9);
@@ -175,9 +167,10 @@ public sealed partial class Rekaman
             }
             baris=2;pesan="";Simpan();return;
         }
-        string simpulan=bertentangan?"Ada yang tidak cocok. Kita masih perlu bukti yang menghubungkannya dengan kematian "+Kini.korban+".":"Keterangan "+NamaBaru(i)+" sesuai dengan hasil pemeriksaan. Catat sebagai alibi yang didukung bukti.";
+        string simpulan=naskahLanjutan[bertentangan?"bantah":"dukung"];
+        if(!saksiBicara || nama!="Elsa")Bicara(saksiBicara?rekaman:bertentangan?"bantah":"dukung");
         DialogTim(saksiBicara?NamaBaru(i).ToUpperInvariant():NamaTim(1),saksiBicara?isi:simpulan,saksiBicara,saksiBicara?"CEK KETERANGAN":"DAFTAR SAKSI",()=>{
-            if(saksiBicara) {baris=1;Simpan();}
+            if(saksiBicara) {HentikanSuara();baris=1;Simpan();}
             else {data.wawancara|=1<<i;Pindah(Alibi);}
         });
     }

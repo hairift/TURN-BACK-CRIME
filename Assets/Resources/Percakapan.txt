@@ -1,0 +1,144 @@
+Aditya0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Aditya1|Saat itu saya naik kereta di kota lain.
+Aditya2|Saat kejadian saya sedang diperiksa di bandara.
+Aji0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Aji1|Saat itu saya naik kereta di kota lain.
+Aji2|Saat kejadian saya sedang diperiksa di bandara.
+Aji3|Saya masih di gerbang waktu itu. Kendaraan saya sedang diperiksa.
+Anton0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Anton1|Saat itu saya naik kereta di kota lain.
+Anton2|Saat kejadian saya sedang diperiksa di bandara.
+Arga10|Di mana letak brankasnya?
+Arga11|Kereta ini menuju Rangkas?
+Arga12|Karcis ini untuk siapa?
+Arga13|Siapa yang jaga malam itu?
+Arga14|Cek alamat toko kamera.
+Arga15|Ada yang mengenali vila ini?
+Arga16|Kapan siarannya dimulai?
+Arga17|Periksa nomor rekeningnya.
+Arga18|Surat ini untuk siapa?
+Arga19|Kita ke Kota Lama.
+Arga2|Siapa yang memotret Hendro?
+Arga20|Peti ini dikirim ke mana?
+Arga21|Kapalnya berangkat tanpa manifes?
+Arga22|Ke mana uangnya mengalir?
+Arga23|Kenapa kontrak ini disimpan?
+Arga24|Siapa yang memesan kamar ini?
+Arga25|Buka amplop untuk Raditya.
+Arga3|Siapa yang mencatat barang masuk?
+Arga4|Yusuf jadi berangkat?
+Arga5|Ada apa di lantai sebelas?
+Arga6|Sidang itu sudah selesai?
+Arga7|Coba lihat nomor di balik pin.
+Arga8|Siapa yang memesan kamar?
+Arga9|Putar pesan suaranya.
+Bagus0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Bagus1|Saat itu saya naik kereta di kota lain.
+Bagus2|Saat kejadian saya sedang diperiksa di bandara.
+Bayu|Saya mengawal pengiriman bantuan. Saat segel itu dipotong, saya sudah di pos penerimaan seberang sungai.
+Berto0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Berto1|Saat itu saya naik kereta di kota lain.
+Berto2|Saat kejadian saya sedang diperiksa di bandara.
+Bismo0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Bismo1|Saat itu saya naik kereta di kota lain.
+Bismo2|Saat kejadian saya sedang diperiksa di bandara.
+Ganda0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Ganda1|Saat itu saya naik kereta di kota lain.
+Ganda2|Saat kejadian saya sedang diperiksa di bandara.
+Guntur0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Guntur1|Saat itu saya naik kereta di kota lain.
+Guntur2|Saat kejadian saya sedang diperiksa di bandara.
+Harto0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Harto1|Saat itu saya naik kereta di kota lain.
+Harto2|Saat kejadian saya sedang diperiksa di bandara.
+Idris0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Idris1|Saat itu saya naik kereta di kota lain.
+Idris2|Saat kejadian saya sedang diperiksa di bandara.
+Johan0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Johan1|Saat itu saya naik kereta di kota lain.
+Johan2|Saat kejadian saya sedang diperiksa di bandara.
+Juna0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Juna1|Saat itu saya naik kereta di kota lain.
+Juna2|Saat kejadian saya sedang diperiksa di bandara.
+Melati0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Melati1|Saat itu saya naik kereta di kota lain.
+Melati2|Saat kejadian saya sedang diperiksa di bandara.
+Nadira10|Di kantor Yanti.
+Nadira11|Benar. Darto ada di kereta itu.
+Nadira12|Mimi. Cek geladak kapal.
+Nadira13|Dedi. Periksa jam tangannya.
+Nadira14|Tiara ditemukan di kebun.
+Nadira15|Eka tewas di sana.
+Nadira16|Wawan belum selesai siaran.
+Nadira17|Itu rekening Rani.
+Nadira18|Untuk Darma di Cirebon.
+Nadira19|Mirah ditemukan di galeri.
+Nadira2|Bagas. Dia ditemukan tewas di studio.
+Nadira20|Ke Pontianak. Cari Maya Sari.
+Nadira21|Iya. Marta ditemukan di dermaga.
+Nadira22|Ke Makassar. Safira penerimanya.
+Nadira23|Selina yang menyimpannya.
+Nadira24|Daniel. Dia pakai nama lama.
+Nadira25|Ada rekaman di dalamnya.
+Nadira3|Laras Arini. Ada dua segel berbeda.
+Nadira4|Yusuf ditemukan di gerbong terakhir.
+Nadira5|Anisa ditemukan di lorong.
+Nadira6|Yunan tewas setelah sidang.
+Nadira7|Agus ditemukan di ruang arsip.
+Nadira8|Ajeng ada di lobi hotel.
+Nadira9|Itu suara Kamal.
+Niko0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Niko1|Saat itu saya naik kereta di kota lain.
+Niko2|Saat kejadian saya sedang diperiksa di bandara.
+Ratri0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Ratri1|Saat itu saya naik kereta di kota lain.
+Ratri2|Saat kejadian saya sedang diperiksa di bandara.
+Ratri3|Saya di kabin derek. Laras menelepon soal berat peti yang berubah.
+Riko0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Riko1|Saat itu saya naik kereta di kota lain.
+Riko2|Saat kejadian saya sedang diperiksa di bandara.
+Sari0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Sari1|Saat itu saya naik kereta di kota lain.
+Sari2|Saat kejadian saya sedang diperiksa di bandara.
+Tari0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Tari1|Saat itu saya naik kereta di kota lain.
+Tari2|Saat kejadian saya sedang diperiksa di bandara.
+Vina0|Saya di luar kota saat kejadian. Ada siaran langsungnya.
+Vina1|Saat itu saya naik kereta di kota lain.
+Vina2|Saat kejadian saya sedang diperiksa di bandara.
+bantah|Ada yang tidak cocok.
+dukung|Alibinya cocok.
+kasus10|Saya tidak membuka kantor hari itu.
+kasus11|Kereta saya sudah berangkat waktu itu.
+kasus12|Saya tidak pernah ke geladak hari ini.
+kasus13|Saya tidak masuk bengkel.
+kasus14|Saya hanya mengantar barang sampai gerbang kebun.
+kasus15|Sudah sebulan saya tidak ke rumah itu.
+kasus17|Kantor tutup. Saya di rumah.
+kasus18|Sudah sebulan saya tidak ke rumah itu.
+kasus19|Saya hanya melihat koleksi dari luar.
+kasus20|Saya tidak masuk ke area peti hari ini.
+kasus21|Saya belum pernah ke dermaga itu.
+kasus22|Kios tutup. Saya langsung pulang.
+kasus23|Saya duduk bersama penonton sampai selesai.
+kasus24|Cek daftar tamu. Nama saya tidak ada.
+kasus25|Saya tidak hadir di rapat itu.
+kasus3|Saya pulang sebelum jam lima.
+kasus4|Begitu peluit berbunyi, saya langsung turun. Saya tidak menyentuh pintu gerbong Yusuf.
+kasus5|Cek daftar tamu. Nama saya tidak ada.
+kasus6|Saya langsung pulang setelah sidang dan tidak kembali.
+kasus7|Saya tidak membuka kantor hari itu.
+kasus8|Cek daftar tamu. Nama saya tidak ada.
+kasus9|Saya tidak bertugas saat siaran berlangsung.
+studio00|Sari, kapan kartumu hilang?
+studio01|Kartu saya hilang. Cek kamera lobi.
+studio02|Kita perlu rekaman lobi.
+studio03|Saya masih siaran saat itu.
+studio10|Damar, Anda kenal Hendro?
+studio11|Saya di pos sepanjang malam. Senjata saya juga terkunci di sana. Saya tidak kenal Hendro.
+studio12|Coba periksa foto Bagas.
+studio13|Foto itu memang saya. Hendro membayar saya untuk mengambil negatifnya. Tapi saya tidak menembak Bagas!
+studio20|Niko, apa yang kamu lihat?
+studio21|Saya turun mengambil bahan cetak. Waktu balik, saya lihat Damar keluar dari studio sambil membawa pistol.
+studio22|Periksa kamera gudang.
+studio23|Di gudang ada kamera. Coba lihat rekamannya. Saya masih di bawah saat tembakan itu terdengar.
