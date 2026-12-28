@@ -1,4 +1,4 @@
-# Turn Back Crime 1.0.0
+# Turn Back Crime 1.1.0
 
 Pencipta Muhammad Arif Triyana. Target rilis ini adalah 25 kasus. [Status per kasus](Dokumentasi/Kampanye.md) dan [hasil pengujian](Dokumentasi/Pengujian.md).
 
@@ -17,6 +17,15 @@ Pencipta Muhammad Arif Triyana. Target rilis ini adalah 25 kasus. [Status per ka
 - [x] Pasang Bayu di Pontianak dan pisahkan identitasnya dari Bagus.
 - [x] Perbarui tanda pangkat Arga dan Nadira di Pontianak dan Medan.
 
+## Revisi 1.1.0
+
+- [x] Tempatkan pangkat pada bahu dalam koordinat gambar dan batasi garis peta ke perjalanan aktif.
+- [x] Ganti gambar lokasi berulang dengan pencarian enam benda per TKP pada kasus 2 sampai 25.
+- [x] Buat kartu dari potongan foto, tanda centang, catatan, sorotan dan perubahan tingkat kesulitan.
+- [x] Pasang ikon baru pada aplikasi Windows.
+- [x] Tambahkan suara di semua kasus.
+- [ ] Lengkapi suara Elsa. Profil karakter ini tidak berhasil disimpan di Sound.
+
 ## Distribusi
 
 - [x] Sertakan lisensi proprietari, kredit pihak ketiga dan petunjuk bermain.
@@ -24,4 +33,4 @@ Pencipta Muhammad Arif Triyana. Target rilis ini adalah 25 kasus. [Status per ka
 - [x] Uji kampanye dan galeri pada build dan salinan hasil ekstraksi ZIP.
 - [x] Dokumentasikan tampilan permainan dan status 25 kasus.
 
-Versi ini memakai dialog suara di kasus pertama dan dialog tertulis pada kasus 2 sampai 25. Beberapa saksi muncul kembali. [Rencana sebelum perubahan cakupan](https://github.com/hairift/TURN-BACK-CRIME/blob/66f2cb1/PEKERJAAN.md) disimpan dalam riwayat Git.
+Semua kasus memuat dialog suara. Beberapa bagian tetap berupa teks, termasuk keterangan Elsa. Beberapa saksi muncul kembali. [Rencana sebelum perubahan cakupan](https://github.com/hairift/TURN-BACK-CRIME/blob/66f2cb1/PEKERJAAN.md) disimpan dalam riwayat Git.

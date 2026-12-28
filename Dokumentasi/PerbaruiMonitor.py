@@ -56,7 +56,7 @@ div{overflow:auto}ul{padding:0;list-style:none}li b{display:block}tr:hover,li:ho
 <button id=atur>Atur ulang</button><span id=jumlah></span></nav>
 <div id=kasus><table><thead><tr><th>No.</th><th>Kasus</th><th>Wilayah</th><th>Foto korban</th><th>Autopsi</th><th>Alur</th><th>Ekspresi</th><th>Suara</th><th>Uji</th></tr></thead>
 <tbody>""" + ''.join(baris) + """</tbody></table>
-<p>Uji alur otomatis versi Windows 1.0.0. Suara dialog tersedia di kasus pertama.</p></div>
+<p>Uji alur otomatis versi Windows 1.1.0. Semua kasus memuat suara. Keterangan Elsa tetap berupa teks.</p></div>
 <ul id=tugas hidden>""" + ''.join(tugas) + """</ul>
 <script>
 const ambil=id=>document.getElementById(id)

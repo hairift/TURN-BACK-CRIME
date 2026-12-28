@@ -104,11 +104,11 @@ public sealed partial class Rekaman : MonoBehaviour
                 }
                 else
                 {
-                data.nomor=j==0?20:j==1?21:j==2?23:j==3?24:j==6?11:j==9?20:25;
-                Pindah(new[]{6,FotoLanjutan,MejaDokter,ArahanTim,PemeriksaanSaksi,Tamat,FotoLanjutan,Peta,ArahanTim,ArahanTim}[j]);
-                if(j==0){halaman=19;profil=(Jawaban+1)%3;pose=1;}
-                if(j==9) baris=1;
-                if(j==4){data.orang=Jawaban;baris=1;}
+                    data.nomor=j==0?20:j==1?21:j==2?23:j==3?24:j==6?11:j==9?20:25;
+                    Pindah(new[]{6,FotoLanjutan,MejaDokter,ArahanTim,PemeriksaanSaksi,Tamat,FotoLanjutan,Peta,ArahanTim,ArahanTim}[j]);
+                    if(j==0){halaman=19;profil=(Jawaban+1)%3;pose=1;}
+                    if(j==9) baris=1;
+                    if(j==4){data.orang=Jawaban;baris=1;}
                 }
             }
             if(i==54){data.petak=1<<BarangBenar;baris=BarangBenar+1;}

@@ -39,7 +39,7 @@ BuktiStudio.png berisi empat ilustrasi ImageGen dengan acuan potret Sari, Damar,
 
 ## Kampanye nasional
 
-Tiga lembar Identitas menjadi sumber potret semasa hidup. Kasus 3 sampai 25 menggunakan 23 identitas. Lembar Warga di Bahan/Tim merupakan acuan produksi. Semua pemeran dialog menggunakan enam ekspresi. Lokasi dan Jejak tetap dipakai untuk ilustrasi bersama.
+Tiga lembar Identitas menjadi sumber potret semasa hidup. Kasus 3 sampai 25 menggunakan 23 identitas. Lembar Warga di Bahan/Tim merupakan acuan produksi. Semua pemeran dialog menggunakan enam ekspresi. Pencarian memakai foto TKP setiap perkara. Jejak dipakai untuk analisis dan pilihan barang saat mengajukan bukti.
 
 Peta menggunakan garis pantai [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) skala 1 banding 50 juta dari [Admin 0 Countries](https://naturalearth.s3.amazonaws.com/50m_cultural/ne_50m_admin_0_countries.zip). Pulau.txt menyimpan koordinat Indonesia yang dibulatkan untuk kanvas permainan. Penanda menunjukkan wilayah cerita secara perkiraan. Peta tidak digunakan untuk navigasi.
 
@@ -50,3 +50,9 @@ Lembar Arga dan Nadira pada pembuka tetap menjadi sumber wajah, pakaian dan eksp
 Sari, Damar, Niko, Laras di gudang, autopsi Laras, Yusuf di kereta, autopsi Yusuf, dan uang dibuat secara terpisah memakai ImageGen. [Uang bukti](Rupiah.png) memakai warna dan nominal dari [rujukan Bank Indonesia](https://www.bi.go.id/id/rupiah/gambar-uang/Detail-Uang.aspx?Bahan=Kertas&ID=1). Detail kecil merupakan interpretasi ilustrator game. Setiap perkara memakai ilustrasi autopsi khusus.
 
 Untuk Yusuf, gambar TKP menjadi acuan gambar kedua. Profil berkacamata pada lembar pertama dipasangkan dengan pria berkumis dan berjanggut tipis di kereta. Profil awalnya ditukar agar tidak ada dua korban yang memakai kotak potret sama.
+
+## Revisi 1.1.0
+
+[Lencana](Lencana.svg) merupakan gambar vektor asli untuk ikon Windows. Perisai, kaca pembesar dan huruf T disatukan di atas bidang biru gelap. Sumber impor Unity tersedia di [Assets/Lencana.png](../Assets/Lencana.png).
+
+Pangkat pada seragam memakai koordinat lokal masing-masing ilustrasi. Peta membatasi lintasan ke dua wilayah terakhir. Kartu pencarian memotong bagian yang terlihat pada foto TKP tanpa menempelkan gambar barang dari tempat lain. Koordinat empat objek utama berada di data pemeriksaan. Dua rincian lingkungan ditetapkan per lokasi dalam Pencarian.cs.

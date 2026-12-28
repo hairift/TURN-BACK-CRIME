@@ -2,7 +2,7 @@
 
 Game detektif 2D berbahasa Indonesia untuk Windows 64-bit. Ikuti jejak Lingkar Hitam dari kamar kos di Jakarta sampai ke pusat kekuasaan dalam 25 kasus di 10 tahap wilayah.
 
-**[Unduh game untuk Windows](https://github.com/hairift/TURN-BACK-CRIME/releases/tag/v1.0.0)** · [Daftar pekerjaan](PEKERJAAN.md) · [Status 25 kasus](Dokumentasi/Kampanye.md)
+**[Unduh game untuk Windows](https://github.com/hairift/TURN-BACK-CRIME/releases/tag/v1.1.0)** · [Daftar pekerjaan](PEKERJAAN.md) · [Status 25 kasus](Dokumentasi/Kampanye.md)
 
 Pencipta dan pemegang hak atas karya asli **Muhammad Arif Triyana**. [Lisensi proprietari](LICENSE) mengizinkan permainan pribadi nonkomersial. Untuk bermain, ekstrak seluruh ZIP lalu buka TurnBackCrime.exe.
 
@@ -10,9 +10,19 @@ Pencipta dan pemegang hak atas karya asli **Muhammad Arif Triyana**. [Lisensi pr
 
 ![Menu utama](Dokumentasi/Menu.png)
 
+## Pencarian barang
+
+Cocokkan enam gambar kecil dengan benda di TKP. Klik langsung pada benda untuk mencatatnya. Klik kartu yang sudah dicentang untuk membaca ulang catatan. Di kasus lanjutan, petunjuk menyorot lokasi sesaat. Potongan gambar, toleransi klik dan durasi sorotan berkurang saat penyelidikan berlanjut.
+
+![Pencarian di gerbong menuju Rangkas](Dokumentasi/Rangkas.png)
+
+| Pengarahan terakhir | Gedung arsip |
+|---|---|
+| ![Pangkat penyidik](Dokumentasi/PangkatJakarta.png) | ![Arsip Jakarta](Dokumentasi/ArsipJakarta.png) |
+
 ## Kampanye Nusantara
 
-Tamatkan dua kasus pembuka lalu pilih **Ke Sunda Kelapa**. Setiap perkara lanjutan dimulai dengan peta dan potret korban semasa hidup. Cari tiga benda di lokasi, buka hasil pemeriksaan luar dan laporan dokter, lalu tentukan penyebab kematian. Uji alibi ketiga orang dan pasangkan tersangka dengan benda yang mendukung tuduhan.
+Tamatkan dua kasus pembuka lalu pilih **Ke Sunda Kelapa**. Setiap perkara lanjutan dimulai dengan peta dan potret korban semasa hidup. Cari enam benda di lokasi, buka hasil pemeriksaan luar dan laporan dokter, lalu tentukan penyebab kematian. Uji alibi ketiga orang dan pasangkan tersangka dengan benda yang mendukung tuduhan.
 
 | Perjalanan | Penyelidikan |
 |---|---|
@@ -48,7 +58,7 @@ Di kereta, cocokkan dua tiket yang terjatuh dengan klaim petugas tentang pintu g
 
 Peringatan konten untuk ilustrasi fiktif korban meninggal, memar dan bekas tembakan. Pemeriksaan disederhanakan untuk cerita.
 
-Klik penanda bernomor di foto. Pilih gambar kecil di kanan untuk membaca ulang catatan. Sesudah semua titik diperiksa, cocokkan pemeriksaan luar dan laporan dokter. Jika salah, kamu bisa melihat kembali temuan. Buka **Autopsi** saat menyusun tuduhan untuk membaca laporan lagi.
+Saat autopsi, klik penanda bernomor di foto. Pilih gambar kecil di kanan untuk membaca ulang catatan. Sesudah semua titik diperiksa, cocokkan pemeriksaan luar dan laporan dokter. Jika salah, kamu bisa melihat kembali temuan. Buka **Autopsi** saat menyusun tuduhan untuk membaca laporan lagi.
 
 | Terakhir Terlihat | Negatif Terakhir |
 |---|---|
@@ -56,7 +66,7 @@ Klik penanda bernomor di foto. Pilih gambar kecil di kanan untuk membaca ulang c
 | ![Autopsi Rizky](Dokumentasi/AutopsiRizky.png) | ![Autopsi Bagas](Dokumentasi/AutopsiBagas.png) |
 | ![Laporan Rizky](Dokumentasi/LaporanRizky.png) | ![Pemeriksaan studio](Dokumentasi/AlibiStudio.png) |
 
-Di akhir Terakhir Terlihat, pilih **Kasus Berikutnya**. Ikuti petunjuk pin hitam sampai ke studio Bagas. Tanyakan alibi ketiga saksi, bandingkan keterangan mereka dengan bukti dan pilih tersangka beserta bukti pendukung. Kasus kedua masih memakai dialog tertulis. Satu slot mengikuti progres terbaru sepanjang kedua kasus.
+Di akhir Terakhir Terlihat, pilih **Kasus Berikutnya**. Ikuti petunjuk pin hitam sampai ke studio Bagas. Tanyakan alibi ketiga saksi, bandingkan keterangan mereka dengan bukti dan pilih tersangka beserta bukti pendukung. Kasus kedua memuat pengarahan dan pemeriksaan bersuara. Satu slot mengikuti progres terbaru sepanjang kedua kasus.
 
 | ![Foto pertemuan](Dokumentasi/Negatif.png) | ![Uji balistik](Dokumentasi/Balistik.png) |
 |---|---|
@@ -116,7 +126,7 @@ Pilih **Saksi Lain** untuk membuka halaman pemeran berdasarkan kasus. Ada 36 tok
 
 ## Status dan pengembangan
 
-Dua kasus pembuka memiliki alur khusus. Kasus 3 sampai 25 memakai mekanik penyelidikan bersama dengan bukti, tersangka dan motif masing-masing. Semua kasus memiliki ilustrasi lokasi penemuan korban dan autopsi tersendiri. Beberapa pemeran pendamping muncul kembali. Kasus pertama memuat 36 klip dialog sintetis. Kasus berikutnya memakai dialog tertulis, musik dan efek. Tokoh dan peristiwa dalam game ini fiktif.
+Dua kasus pembuka memiliki alur khusus. Kasus 3 sampai 25 memakai mekanik penyelidikan bersama dengan bukti, tersangka dan motif masing-masing. Semua kasus memiliki ilustrasi lokasi penemuan korban dan autopsi tersendiri. Beberapa pemeran pendamping muncul kembali. Kasus pertama memuat 36 klip dialog sintetis. Ada 144 klip tambahan untuk kasus berikutnya. Keterangan Elsa dan sebagian teks pemeriksaan tidak disuarakan. Intonasi dan pelafalan rekaman sintetis dapat bervariasi. Tokoh dan peristiwa dalam game ini fiktif.
 
 Progres lama sejak kasus kelima dilanjutkan dari peta kasus terdekat berikutnya yang dipertahankan, termasuk kasus yang sama jika masih tersedia. Simpanan versi baru terpisah.
 
@@ -125,7 +135,7 @@ Progres lama sejak kasus kelima dilanjutkan dari peta kasus terdekat berikutnya 
 - [Kredit musik, efek dan profil suara](Dokumentasi/Audio.md)
 - [Acuan visual dan tipografi](Dokumentasi/Seni.md)
 
-Buka proyek di Unity 6000.7.1f1, buka Assets/Latihan.unity lalu tekan Play. Rekaman.cs menangani antarmuka dan pemeriksaan awal. Perkara.cs mengelola lokasi lanjutan, dialog, arsip, penyimpanan dan penutup. Autopsi.cs dan PemeriksaanLanjutan.cs menangani titik pemeriksaan. Penyidik.cs menangani dialog dan tanda pangkat. Studio.cs menangani alur Bagas. Nusantara.cs menangani peta, alur, tingkat pemain dan akhir. Analisis.cs menangani empat tantangan. UjiKasus.cs menguji alur antarlayar. Koordinat interaksi mengikuti acuan 1280 × 720 yang diskalakan secara proporsional.
+Buka proyek di Unity 6000.7.1f1, buka Assets/Latihan.unity lalu tekan Play. Rekaman.cs menangani antarmuka dan pemeriksaan awal. Perkara.cs mengelola lokasi lanjutan, dialog, arsip, penyimpanan dan penutup. Autopsi.cs dan PemeriksaanLanjutan.cs menangani titik pemeriksaan. Pencarian.cs menangani pencarian enam benda dari studio hingga kasus terakhir. Penyidik.cs menangani dialog dan tanda pangkat. Studio.cs menangani alur Bagas. Nusantara.cs menangani peta, alur, tingkat pemain dan akhir. Analisis.cs menangani empat tantangan. UjiKasus.cs menguji alur antarlayar. Koordinat interaksi mengikuti acuan 1280 × 720 yang diskalakan secara proporsional.
 
 Untuk membangun ulang aplikasi, tutup editor dan jalankan dari direktori proyek di PowerShell.
 
