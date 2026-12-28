@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
 <defs>
-<linearGradient id="kuning" x2=".3" y2="1"><stop stop-color="#fff2b2"/><stop offset=".43" stop-color="#ffc335"/><stop offset="1" stop-color="#eb7908"/></linearGradient>
-<linearGradient id="biru" x2=".2" y2="1"><stop stop-color="#204468"/><stop offset="1" stop-color="#050b1c"/></linearGradient>
+<linearGradient id="malam" x2=".18" y2="1"><stop stop-color="#1d458b"/><stop offset=".5" stop-color="#142c60"/><stop offset="1" stop-color="#08152f"/></linearGradient>
+<linearGradient id="emas" x2="0" y2="1"><stop stop-color="#fff78a"/><stop offset=".37" stop-color="#ffdc32"/><stop offset="1" stop-color="#ffac14"/></linearGradient>
+<linearGradient id="putih" x2="0" y2="1"><stop stop-color="white"/><stop offset=".6" stop-color="#f5fcff"/><stop offset="1" stop-color="#adceff"/></linearGradient>
+<pattern id="titik" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.8" fill="#66a6ff" opacity=".28"/></pattern>
+<path id="atas" d="M0 0H98L95 31H65L61 118H26L30 31H0Z M107 0H141L139 74Q139 93 157 92Q173 91 174 73L177 0H210L207 76Q206 121 155 121Q103 121 105 76Z M222 0H274Q322 0 318 42Q317 66 295 75L321 115L282 119L261 80H254L252 118H218Z M256 27L255 54H268Q284 54 284 40Q284 26 269 27Z M334 0H369L410 64L412 0H445L441 118H407L364 55L362 118H330Z"/>
+<path id="balik" d="M5 1H64Q107 0 105 32Q104 52 85 58Q110 62 108 87Q107 119 63 119H0Z M40 26L39 47H56Q70 47 70 36Q70 26 56 26Z M38 70L37 94H57Q73 94 73 82Q73 70 56 70Z M111 117L155 0H199L237 117L201 120L195 98H152L145 120Z M162 72H188L176 33Z M337 13L320 40Q283 15 271 46Q265 61 271 76Q282 105 321 79L337 104Q313 125 282 120Q232 114 234 59Q236 11 281 1Q313 -6 337 13Z M348 0H384L382 47L413 0H454L409 55L452 116L410 120L380 73L378 119H343Z"/>
+<path id="bawah" d="M86 10L72 35Q37 15 32 50Q27 88 72 69L85 91Q63 107 37 102Q-2 94 1 50Q3 12 38 2Q65 -5 86 10Z M99 1H144Q183 1 181 37Q180 58 162 65L184 100L151 103L132 69H126L125 102H95Z M128 24L127 48H139Q152 48 152 35Q152 23 139 24Z M197 1H227L223 102H193Z M247 1H280L303 55L329 1H360L364 102H334L333 54L310 101H292L272 54L267 102H238Z M380 0H451L449 25H408L407 39H445L444 62H406L405 77H449L448 102H376Z"/>
 </defs>
-<path fill="url(#kuning)" stroke="#060f23" stroke-width="15" stroke-linejoin="round" d="M256 11 Q365 66 478 66 L465 242 Q454 394 256 501 Q58 394 47 242 L34 66 Q147 66 256 11Z"/>
-<path fill="url(#biru)" d="M256 53 Q370 103 436 102 L427 238 Q415 372 256 453 Q97 372 85 238 L76 102 Q145 103 256 53Z"/>
-<path fill="#e34136" d="M118 129h276v18H118z"/>
-<path fill="#fff" d="M118 147h276v17H118z"/>
-<path stroke="#050d1d" stroke-width="69" stroke-linecap="round" d="m298 300 101 103"/>
-<path stroke="url(#kuning)" stroke-width="45" stroke-linecap="round" d="m298 300 101 103"/>
-<circle cx="226" cy="252" r="112" fill="#0a182e" stroke="#061022" stroke-width="18"/>
-<path fill="none" stroke="url(#kuning)" stroke-width="35" d="M320 240a95 95 0 1 0-27 79"/>
-<path fill="url(#kuning)" d="M250 254l113-50-29 97z"/>
-<path fill="white" d="M171 207h101v31h-34v72h-33v-72h-34z"/>
-</svg>
+<rect x="4" y="4" width="504" height="504" rx="96" fill="url(#malam)" stroke="#081329" stroke-width="8"/>
+<rect x="14" y="14" width="484" height="484" rx="88" fill="url(#titik)" stroke="#4586d4" stroke-width="6"/>
+<path fill="#4786e8" opacity=".35" d="M22 146L260 278L24 221ZM491 226L246 292L491 146ZM148 36L242 195L66 46ZM365 34L270 214L442 50Z"/>
+<g transform="rotate(-3 256 256)" fill-rule="evenodd" stroke-linejoin="round"><g transform="translate(34 60) scale(1 1)"><use href="#atas" y="9" fill="#050e23" stroke="#050e23" stroke-width="16"/><use href="#atas" y="5" fill="#9c4a04" stroke="#071633" stroke-width="10"/><use href="#atas" y="0" fill="url(#emas)" stroke="#071633" stroke-width="3"/></g><g transform="translate(482 194) scale(-1 1)"><use href="#balik" y="9" fill="#050e23" stroke="#050e23" stroke-width="16"/><use href="#balik" y="5" fill="#9c4a04" stroke="#071633" stroke-width="10"/><use href="#balik" y="0" fill="url(#emas)" stroke="#071633" stroke-width="3"/></g><g transform="translate(30 331) scale(1 1)"><use href="#bawah" y="9" fill="#050e23" stroke="#050e23" stroke-width="16"/><use href="#bawah" y="5" fill="#4070b7" stroke="#071633" stroke-width="10"/><use href="#bawah" y="0" fill="url(#putih)" stroke="#071633" stroke-width="3"/></g></g><path d="M42 36Q116 13 228 30Q78 28 42 60Z" fill="#b6dfff"/>
+<path fill="white" d="M409 17L414 33L430 38L414 43L409 59L404 43L388 38L404 33Z M88 432L93 449L111 454L93 459L88 476L83 459L66 454L83 449Z"/>
+<path fill="#ffbd20" d="M148 467L364 454L349 465L132 475Z"/></svg>

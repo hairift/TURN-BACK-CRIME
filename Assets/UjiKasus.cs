@@ -134,7 +134,7 @@ public sealed partial class Rekaman
         if(tahap!=18) Debug.LogError("Tuduhan keliru diterima");
         yield return Tekan(598,170);
         yield return Tekan(953,636);
-        for(int i=0;i<6;i++) yield return Tekan(1025,628);
+        for(int i=0;i<7;i++) yield return Tekan(1025,628);
         if(tahap==20 && data.laporan && data.autopsi==15 && data.tanya==255 && data.temuan==4095 && jumlah==6)
             Debug.Log("UJI KASUS LULUS");
         else Debug.LogError($"Uji gagal pada tahap {tahap}");
@@ -146,6 +146,7 @@ public sealed partial class Rekaman
         if(tahap!=SebabBagas) Debug.LogError("Autopsi Bagas gagal");
         yield return Tekan(585,620);
         yield return Tekan(177,620);
+        yield return UjiLokasiTambahan();
         for(int i=0;i<3;i++)
         {
             yield return Tekan(186+392*i,297);
@@ -171,6 +172,8 @@ public sealed partial class Rekaman
         yield return Tekan(738,611);
         if(tahap!=DakwaanStudio) Debug.LogError("Bukti keliru diterima");
         yield return Tekan(1030,610);
+        if(tahap!=Tertangkap)Debug.LogError("Penahanan Damar terlewat");
+        yield return Tekan(1025,628);
         if(tahap==AkhirStudio && data.studio==15 && data.bedah==7) Debug.Log("UJI STUDIO LULUS");
         else Debug.LogError("Studio gagal");
         yield return Tekan(1010,415);
@@ -202,6 +205,7 @@ public sealed partial class Rekaman
                 if(tahap!=Dokter) Debug.LogError("Autopsi salah diterima "+n);
             }
             yield return Tekan(134+239*Kini.sebab,615);
+            yield return UjiLokasiTambahan();
             for(int i=0;i<3;i++)
             {
                 yield return Tekan(158+396*i,230);
@@ -228,6 +232,8 @@ public sealed partial class Rekaman
             yield return Tekan(158+396*Jawaban,234);
             yield return Tekan(158+396*BarangBenar,451);
             yield return Tekan(1018,640);
+            if(tahap!=Tertangkap || !sirene)Debug.LogError("Penahanan terlewat "+n);
+            yield return Tekan(1025,628);
             if(tahap!=PenutupWilayah || BendaBaru(BarangBenar)!=Kini.kunci) Debug.LogError("Penutup gagal "+n);
             Debug.Log("KASUS LULUS "+n+" "+Kini.nama);
             if(n==batas[Wilayah]) yield return Tekan(177+394*(Wilayah%3),625);

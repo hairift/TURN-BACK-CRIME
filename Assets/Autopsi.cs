@@ -112,8 +112,9 @@ public sealed partial class Rekaman
                 pesan==""?"Ada lubang pada kemeja dan proyektil di rongga dada. Apa yang sesuai dengan temuan dokter?":pesan,25,putih,false,true);
             if(laporan)
             {
-                if(Tombol(new Rect(65,591,362,67),data.asalBagas==0?"PERIKSA ALIBI":"KEMBALI"))
+                if(Tombol(new Rect(65,591,362,67),data.asalBagas==0?"KAMAR GELAP":"KEMBALI"))
                 {
+                    if(data.asalBagas==0 && data.lacak!=15){KeLokasi(2);return;}
                     Pindah(data.asalBagas==0?SaksiStudio:data.asalBagas);
                     baris=data.barisSaksi; Simpan();
                 }

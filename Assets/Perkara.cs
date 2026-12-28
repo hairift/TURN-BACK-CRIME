@@ -28,6 +28,7 @@ public sealed partial class Rekaman
     };
     [Serializable] sealed class Catatan
     {
+        public int lacak;
         public int fotoLokasi,catatanDokter;
         public int keping,nomor, petak, medis, wawancara, orang, barang, gagal, mandat, poin, putusan;
         public int lihat,asalBukti,barisBukti;
@@ -68,6 +69,7 @@ public sealed partial class Rekaman
     void Update()
     {
         AudioListener.pause=jeda;
+        if(patroli && musik)patroli.mute=musik.mute;
         if(jeda || !musik || !ucapan) return;
         // Redam musik dengan cepat, lalu pulihkan perlahan setelah kalimat selesai.
         bool bicara=ucapan.isPlaying && !ucapan.mute;
@@ -150,10 +152,18 @@ public sealed partial class Rekaman
         bool lama=!ujiKlik && !PlayerPrefs.HasKey(kunciBaru);
         var simpan=JsonUtility.FromJson<Catatan>(ujiKlik?salinanUji:PlayerPrefs.GetString(lama?kunciLama:kunciBaru));
         if(lama && simpan!=null) Migrasi(simpan);
-        if(simpan==null || simpan.layar<0 || simpan.layar==22 || simpan.layar>PemeriksaanSaksi || (simpan.layar>=Peta && (simpan.nomor<3 || simpan.nomor>25))) return;
+        if(simpan==null || simpan.layar<0 || simpan.layar==22 || simpan.layar>Tertangkap || (simpan.layar>=Peta && (simpan.nomor<(simpan.layar==Tertangkap?1:simpan.layar==Telusuri?2:3) || simpan.nomor>25))) return;
         // Simpanan lama yang sudah melewati lab tetap bisa melengkapi laporan.
         if(simpan.layar>=17 && simpan.layar<=18 && !simpan.laporan)
         { simpan.layar=RuangAutopsi; simpan.baris=0; }
+        // Daftar saksi berubah di versi 1.2. Ulangi pemeriksaan aktif yang belum memiliki catatan baru.
+        if(simpan.nomor>=3 && simpan.lacak==0 &&
+            (simpan.layar==PemeriksaanSaksi || simpan.layar==Alibi || simpan.layar==Vonis))
+        {
+            simpan.layar=Telusuri;
+            simpan.baris=simpan.wawancara=0;
+            simpan.orang=simpan.barang=-1;
+        }
         tahap=simpan.layar; baris=simpan.baris; koreksi=simpan.jam; data=simpan;
         jumlah=0; fokus=petunjuk=pilihan=-1; balik=false; pesan=""; mulai=Time.unscaledTime;
         for(int i=0;i<6;i++)
@@ -390,6 +400,7 @@ public sealed partial class Rekaman
         }
         KotakBicara(nomor==31?"TANPA IDENTITAS":nomor==33||nomor==30?"IPTU ARGA":nomor<=28?"HENDRO":"IPDA NADIRA",nomor,nomor==33?"MENUJU KOS":nomor==32?"TUTUP KASUS":"LANJUT",()=>{
             if(nomor==33) Pindah(0);
+            else if(nomor==29) Tangkap(1);
             else if(nomor==32) Pindah(20);
             else {baris++; Simpan();}
         });

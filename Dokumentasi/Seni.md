@@ -56,3 +56,11 @@ Untuk Yusuf, gambar TKP menjadi acuan gambar kedua. Profil berkacamata pada lemb
 [Lencana](Lencana.svg) merupakan gambar vektor asli untuk ikon Windows. Perisai, kaca pembesar dan huruf T disatukan di atas bidang biru gelap. Sumber impor Unity tersedia di [Assets/Lencana.png](../Assets/Lencana.png).
 
 Pangkat pada seragam memakai koordinat lokal masing-masing ilustrasi. Peta membatasi lintasan ke dua wilayah terakhir. Kartu pencarian memotong bagian yang terlihat pada foto TKP tanpa menempelkan gambar barang dari tempat lain. Koordinat empat objek utama berada di data pemeriksaan. Dua rincian lingkungan ditetapkan per lokasi dalam Pencarian.cs.
+
+## Revisi 1.2.0
+
+Ikon mengikuti susunan tiga baris contoh pengguna, dengan BACK tercermin pada sumbu vertikal. Bentuk huruf dibuat sebagai kurva vektor, memakai bayangan dan tekstur titik. Sumber ikon berada di Lencana.svg.
+
+Kamar Rizky dan seluruh gambar di Assets/Resources/JejakLanjut dibuat satu per satu dengan ImageGen. Setiap lokasi kedua memuat tiga objek interaktif. Noda.cs membangkitkan satu tekstur dengan variasi tepian untuk animasi rembesan pada pakaian atau benda di TKP tertentu.
+
+Penyidik.cs menyimpan letak kedua bahu untuk enam pose Arga dan Nadira. Bordir.shader memproses lembar ekspresi sebelum ditampilkan. Seragam pembuka dipakai sampai Semarang. Di Pontianak Arga menjadi AKP dan Nadira menjadi Iptu. Di Medan Arga menjadi Kompol dan Nadira menjadi AKP. Waktu kenaikan pangkat mengikuti cerita fiktif.

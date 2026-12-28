@@ -121,7 +121,7 @@ public sealed partial class Rekaman
         {
             if(!Tombol(new Rect(367+288*j,588,275,64),j==0?"KARTU AKSES":j==1?"NEGATIF":"UJI BALISTIK",false)) continue;
             if(aktif<0) pesan="Pilih salah satu potret sebelum mengajukan bukti.";
-            else if(aktif==1 && j==2) {Pindah(AkhirStudio);return;}
+            else if(aktif==1 && j==2) {Tangkap(2);return;}
             else pesan=aktif!=1?"Periksa lagi alibi dan kesaksian Niko.":j==1?"Negatif menjelaskan motifnya. Bukti apa yang mengaitkan senjatanya dengan tembakan?":"Kartu akses bisa berpindah tangan. Periksa hasil uji lab.";
         }
     }

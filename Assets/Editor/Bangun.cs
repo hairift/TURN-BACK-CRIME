@@ -7,7 +7,7 @@ public static class Bangun
 {
     public static void Windows()
     {
-        foreach(var folder in new[]{"Perkara","Reaksi"})
+        foreach(var folder in new[]{"Perkara","Reaksi","JejakLanjut"})
         foreach(var id in AssetDatabase.FindAssets("t:Texture2D",new[]{"Assets/Resources/"+folder}))
         {
             var jalurFoto=AssetDatabase.GUIDToAssetPath(id);
@@ -25,8 +25,8 @@ public static class Bangun
             System.IO.Directory.CreateDirectory("Hasil/Windows");
             System.IO.File.Copy(berkas,"Hasil/Windows/"+System.IO.Path.GetFileName(berkas),true);
         }
-        PlayerSettings.bundleVersion="1.1.0";
-        foreach(var nama in new[]{"Rupiah","Yusuf","AutopsiYusuf","Laras","AutopsiLaras","Rizky","AutopsiRizky","Bagas","AutopsiBagas","BuktiStudio","Jejak","Identitas0","Identitas1","Identitas2"})
+        PlayerSettings.bundleVersion="1.2.0";
+        foreach(var nama in new[]{"Kamar","Rupiah","Yusuf","AutopsiYusuf","Laras","AutopsiLaras","Rizky","AutopsiRizky","Bagas","AutopsiBagas","BuktiStudio","Jejak","Identitas0","Identitas1","Identitas2"})
         {
             var impor=(TextureImporter)AssetImporter.GetAtPath("Assets/Resources/"+nama+".png");
             if(impor.npotScale!=TextureImporterNPOTScale.None || impor.mipmapEnabled)
@@ -38,6 +38,12 @@ public static class Bangun
             var foto=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/"+nama+".png");
             if(!foto || Mathf.Abs((float)foto.width/foto.height-(nama=="Rupiah" || nama=="Jejak" || nama.StartsWith("Identitas")?1:16f/9f))>.025f)
                 throw new System.Exception("Periksa ilustrasi "+nama);
+        }
+        for(int i=2;i<=25;i++)
+        {
+            var gambar=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/JejakLanjut/"+i+".png");
+            if(!gambar || gambar.width<1200 || gambar.height<680)
+                throw new System.Exception("Periksa ilustrasi lokasi kedua "+i);
         }
         Rekaman.ValidasiKampanye(System.IO.File.ReadAllLines("Assets/Resources/Nusantara.txt"));
         var dialog=System.IO.File.ReadAllLines("Assets/Resources/Naskah.txt");

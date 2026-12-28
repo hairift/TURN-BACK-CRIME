@@ -31,3 +31,7 @@ Nomor berkas Ucapan dimulai dari nol dan mengikuti urutan Naskah.txt. Tiap berka
 ## Dialog lanjutan 1.1.0
 
 Kasus 2 sampai 25 memakai 144 klip Sound tambahan untuk pengarahan, dialog studio, kesaksian dan simpulan. Naskah dan kunci klip ada di Assets/Resources/Percakapan.txt. Rekaman disunting untuk durasi, volume dan tinggi suara. Beberapa kalimat dapat terdengar sintetis. Pemeriksaan tertulis dan keterangan Elsa tetap berupa teks. Musik dan efek mengikuti lisensi di atas.
+
+## Sirene penangkapan 1.2.0
+
+Penyisiran.cs membangkitkan bunyi sirene sintetis tiga detik. Frekuensi suara berayun lalu menurun, dengan pantulan singkat. Bunyi berhenti ketika layar berganti. Sakelar musik juga mengendalikan sirene. Dialog baru pada lokasi lanjutan disampaikan lewat catatan dan pertanyaan tertulis.

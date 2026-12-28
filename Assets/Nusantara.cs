@@ -23,7 +23,14 @@ public sealed partial class Rekaman
     {
         var judulUnik=new HashSet<string>();
         if(baris.Length!=23) throw new Exception("Periksa jumlah kasus");
-        foreach(var s in baris) if(!judulUnik.Add(new Peristiwa(s).nama)) throw new Exception("Judul berulang");
+        var ditahan=new HashSet<string>{"Hendro","Damar"};
+        for(int i=0;i<baris.Length;i++)
+        {
+            var perkara=new Peristiwa(baris[i]);
+            if(!judulUnik.Add(perkara.nama)) throw new Exception("Judul berulang");
+            if(!ditahan.Add(perkara.pelaku) || ditahan.Contains(pendamping[i,0]) || ditahan.Contains(pendamping[i,1]) || pendamping[i,0]==pendamping[i,1])
+                throw new Exception("Pemeran berulang atau sudah ditahan di "+perkara.nama);
+        }
     }
     Peristiwa[] daftar;
     Peristiwa Kini=>daftar[data.nomor-3];
@@ -32,7 +39,6 @@ public sealed partial class Rekaman
     readonly string[] sebab={"Benturan","Luka tusuk","Luka tembak","Jeratan","Keracunan"};
     readonly string[] luar={"Ditemukan memar di bagian kepala. Tidak ada luka tembus.","Luka sempit dengan tepi rata di dada.","Lubang kecil pada pakaian dan luka bulat di dada.","Ada bekas tekanan yang melingkari leher.","Tidak ditemukan cedera fisik yang mematikan."};
     readonly string[] dalamTubuh={"Dokter menemukan retak tulang tengkorak dan perdarahan di kepala.","Dokter menemukan saluran luka dari benda tajam dan perdarahan dalam.","Tim dokter menyerahkan proyektil kepada petugas balistik.","Dokter menyimpulkan korban kekurangan oksigen akibat tekanan tali pada leher.","Uji toksikologi mengonfirmasi zat beracun sebagai penyebab kematian."};
-    readonly string[] alibi={"Saya di luar kota saat kejadian. Ada siaran langsungnya.","Saat itu saya naik kereta di kota lain.","Saat kejadian saya sedang diperiksa di bandara."};
     readonly string[] saksi={"Siaran langsung menunjukkan orang ini di kota lain.","Kamera stasiun merekamnya sedang naik kereta di tempat lain.","Waktu pada rekaman bandara cocok dengan jam kejadian. Dua petugas mengenalinya."};
     readonly int[] batas={10,13,18,19,20,21,22,23,24,25};
     readonly Vector2[] titikWilayah={new Vector2(106.8f,-6.2f),new Vector2(106.1f,-6.1f),new Vector2(107.6f,-6.9f),new Vector2(110.4f,-7),new Vector2(109.34f,-.02f),new Vector2(131.25f,-.88f),new Vector2(119.41f,-5.14f),new Vector2(128.18f,-3.69f),new Vector2(98.67f,3.59f),new Vector2(106.8f,-6.2f)};
@@ -44,18 +50,18 @@ public sealed partial class Rekaman
     int BarangBenar=>Urut(31,3);
     int BendaBaru(int i)=>(Kini.kunci+((i-BarangBenar+3)%3)*(1+Urut(5,7)))%16;
     // Dua nama berikut adalah saksi yang bisa dikonfirmasi, berurutan dari kasus 3.
-    readonly string[,] pendamping={
+    static readonly string[,] pendamping={
         {"Aji","Ratri"},{"Melati","Harto"},{"Riko","Vina"},{"Bismo","Bagus"},
-        {"Riko","Johan"},{"Vina","Aji"},{"Elsa","Niko"},{"Tari","Ganda"},
-        {"Aji","Juna"},{"Anton","Ratri"},{"Aditya","Aji"},{"Niko","Johan"},
-        {"Vina","Guntur"},{"Berto","Sari"},{"Tari","Ratri"},{"Guntur","Sari"},
-        {"Anton","Niko"},{"Bayu","Idris"},{"Ratri","Aditya"},{"Berto","Vina"},
-        {"Sari","Niko"},{"Aji","Ratri"},{"Sari","Niko"}
+        {"Riko","Johan"},{"Juna","Anton"},{"Ganda","Berto"},{"Tari","Guntur"},
+        {"Aji","Juna"},{"Anton","Idris"},{"Aditya","Ganda"},{"Johan","Tari"},
+        {"Vina","Guntur"},{"Berto","Idris"},{"Aditya","Ratri"},{"Guntur","Anton"},
+        {"Idris","Niko"},{"Bayu","Aditya"},{"Berto","Vina"},{"Aji","Sari"},
+        {"Vina","Niko"},{"Sari","Ratri"},{"Aji","Niko"}
     };
     string NamaBaru(int i)=>i==Jawaban?Kini.pelaku:pendamping[data.nomor-3,(i+3-Jawaban)%3-1];
     void MulaiWilayah(int nomor)
     {
-        data.catatanDokter=data.fotoLokasi=0;data.nomor=nomor;data.keping=Urut(12,2)==0?27:78; data.petak=data.medis=data.wawancara=data.gagal=0;
+        data.lacak=data.catatanDokter=data.fotoLokasi=0;data.nomor=nomor;data.keping=Urut(12,2)==0?27:78; data.petak=data.medis=data.wawancara=data.gagal=0;
         data.orang=data.barang=-1; Pindah(Peta);
     }
     void SiapkanNusantara()
@@ -170,7 +176,7 @@ public sealed partial class Rekaman
         for(int i=0;i<5;i++)
             if(Tombol(new Rect(47+239*i,591,226,71),sebab[i].ToUpperInvariant(),false))
             {
-                if(i==Kini.sebab){Pindah(Alibi);return;}
+                if(i==Kini.sebab){if(data.lacak==15 || data.wawancara!=0)Pindah(Alibi);else KeLokasi(data.nomor);return;}
                 SalahBaru("Baca ulang laporan dokter. Apa yang menjelaskan cedera utama?");
             }
     }
@@ -178,49 +184,32 @@ public sealed partial class Rekaman
     {
         pesan=alasan; data.gagal++; Simpan();
     }
-    string Bantahan()
-    {
-        switch(Kini.tempat)
-        {
-            case 0: return "Saya tidak masuk ke area peti hari ini.";
-            case 1: return "Kereta saya sudah berangkat waktu itu.";
-            case 2: return "Cek daftar tamu. Nama saya tidak ada.";
-            case 3: return "Saya tidak membuka kantor hari itu.";
-            case 4: return "Saya belum pernah ke dermaga itu.";
-            case 5: return "Saya tidak pernah ke geladak hari ini.";
-            case 6: return "Saya hanya mengantar barang sampai gerbang kebun.";
-            case 7: return "Saya tidak bertugas saat siaran berlangsung.";
-            case 8: return "Kios tutup. Saya langsung pulang.";
-            case 9: return "Saya hanya melihat koleksi dari luar.";
-            case 10: return "Saya sudah di pesawat sebelum insiden itu.";
-            case 11: return "Sudah sebulan saya tidak ke rumah itu.";
-            case 12: return "Saya tidak pernah masuk ke bengkel.";
-            case 13: return "Saya duduk bersama penonton sampai selesai.";
-            case 14: return "Saya langsung pulang setelah sidang dan tidak kembali.";
-            default: return "Saya tidak menghadiri pertemuan itu.";
-        }
-    }
-    string Konfirmasi()
-    {
-        switch(Kini.tempat)
-        {
-            case 0: return "Mandor mengenalinya di antara peti.";
-            case 1: return "Ia masih terlihat di peron setelah kereta pergi.";
-            case 2: return "Resepsionis mengenalinya sebagai tamu dengan nama samaran.";
-            case 3: return "Petugas melihatnya membuka kantor dengan kunci cadangan.";
-            case 4: case 5:return "Kamera di haluan merekamnya di geladak dekat dermaga.";
-            case 6: return "Penjaga melihatnya masuk ke kebun.";
-            case 7: return "Rekaman studio memperlihatkan dia memimpin siaran saat itu.";
-            case 8: return "Pedagang lain melihatnya membuka kios lagi.";
-            case 9: return "Pemandu mengenalinya di ruang koleksi.";
-            case 10:return "Maskapai mencatat ia tidak naik pesawat.";
-            case 11:return "Tetangga merekamnya datang hari ini.";
-            case 12:return "Kamera bengkel merekamnya masuk tanpa izin.";
-            case 13:return "Petugas melihatnya masuk belakang panggung.";
-            case 14:return "Rekaman lorong menunjukkan ia kembali.";
-            default:return "Dalam rekaman rapat, ia terlihat menandatangani risalah di hadapan peserta lain.";
-        }
-    }
+    // Bandingkan pernyataan dengan rekaman atau catatan independen, bukan sekadar motif.
+    readonly string[] pembanding={
+        "Pukul 05.07 kamera truk merekam Gilang keluar membawa salinan manifes. Laras diserang tujuh menit setelah pukul lima.",
+        "Kamera peron memperlihatkan Lini menutup gerendel sesudah peluit. Sidik jarinya tertinggal pada tiket kedua.",
+        "Harto terdaftar sebagai teknisi, bukan tamu. Rekaman lift justru memperlihatkan ia keluar di lantai sebelas membawa tas alat.",
+        "Pelayan mengenali Rita saat ia kembali lewat pintu pegawai. Kamera merekam tangannya menggeser baki Yunan.",
+        "Kunci kantor dicatat atas nama Bismo. Kamera pintu memperlihatkan jas dengan pengait rusak pukul delapan pagi.",
+        "Petugas mengenali Riko di lobi. Nomor kartu yang membuka pintu servis sama dengan kartu yang dijahit di rompinya.",
+        "Saluran kedua tetap aktif saat siaran putus. Suara Dewi terdengar memberi perintah langsung di ruang pemancar.",
+        "Kamera brankas menunjukkan Bagus membuka kantor dengan kunci cadangan. Ia keluar membawa buku induk yang lebih tipis.",
+        "Kereta sudah melewati halte lama saat kamera peron merekam Melati kembali membawa koper bersekat kuning.",
+        "Kamera di haluan merekam Juna mengejar Mimi sampai ke pagar. Jamnya cocok dengan cap karcis terakhir.",
+        "Cermin di pintu loker memantulkan Roni di dalam bengkel. Ia juga menandatangani kartu lembur terakhir.",
+        "Pantulan di kaca vila memperlihatkan Saras di dalam kebun saat Tiara menekan tombol kamera.",
+        "Johan mengambil kunci rumah kaca pagi ini. Bel pintu vila merekam wajahnya saat kunci dikembalikan.",
+        "Suara Elsa masuk tepat setelah Wawan menyebut angka audit. Jadwal penyunting yang tersimpan belum pernah diubah.",
+        "Mesin fotokopi kantor mencatat kode Ganda saat mencetak surat. Kamera memperlihatkan dia menempelkan tanda tangan.",
+        "Foto dari balkon diambil hari ini. Di jendela rumah Darma terlihat Tari membawa map berisi dua akta.",
+        "Kamera ruang koleksi merekam Guntur tersandung saat meninggalkan peti. Solnya robek di ambang pintu bagian dalam.",
+        "Kamera pos menyorot Anton memotong segel di antara peti. Pengiriman bantuan sudah menyeberang saat itu.",
+        "Ponsel Marta menangkap wajah Idris di tangga dermaga. Koordinat kapal menempatkannya tepat di lokasi jatuh.",
+        "Kasir merekam Aditya membuka kios lagi untuk mengambil dompet. Ia belum pulang saat Safira memesan minum.",
+        "Kartu akses Berto terbaca dua kali di ruang rias. Kamera memperlihatkan dia baru kembali saat penonton bertepuk tangan.",
+        "Vina memakai nama tamu lama. Koki mengenalinya dan tulisan di bon cocok dengan contoh dari buku tamu.",
+        "Rekaman di ruang proyeksi memperlihatkan Pramudya menandatangani risalah di depan Raditya sebelum rak arsip dibuka."
+    };
     void UjiOrang()
     {
         bool akhir=tahap==Vonis;
@@ -258,7 +247,7 @@ public sealed partial class Rekaman
         if(!Tombol(new Rect(885,612,337,65),"AJUKAN BUKTI"))return;
         if(orang<0 || data.barang<0) {pesan="Lengkapi kedua pilihan.";return;}
         if(orang!=Jawaban || data.barang!=BarangBenar) {SalahBaru("Alibi atau barang yang dipilih tidak mendukung tuduhan. Periksa lagi.");return;}
-        data.poin+=Math.Max(20,100-data.gagal*10); Pindah(PenutupWilayah);
+        data.poin+=Math.Max(20,100-data.gagal*10); Tangkap(data.nomor);
     }
     readonly string[] keputusan={"LINDUNGI SAKSI","BUKA ARSIP","TELUSURI DANA"};
     readonly string[] judulAkhir={"Para saksi pulang","Milik publik","Dana kembali","Sidang terbuka","Tiga jalur keadilan"};
@@ -278,17 +267,49 @@ public sealed partial class Rekaman
         if(c>Math.Max(a,b)) return 2;
         return 3;
     }
+    readonly string[] penghubung={
+        "Tiket di balik manifes itu masih berlaku. Kereta Yusuf Ranu berangkat dalam dua puluh menit. Arga menghubungi kepala stasiun.",
+        "Kartu tamu atas nama Yusuf membuka lantai sebelas. Pengelola gedung bersikeras lift mereka hanya sampai lantai sepuluh.",
+        "Pada surat panggilan Anisa, satu nama diberi garis bawah. Yunan akan membawa daftar penyewa ke pengadilan besok pagi.",
+        "Panitera mengembalikan barang Yunan. Di balik pin tertulis nomor 71. Agus, penjaga daftar anggota, meminta bertemu malam ini.",
+        "Bismo sudah memesan kamar di Senen. Ketika Nadira menelepon hotel, resepsionis menyebut nama Ajeng lalu sambungan terputus.",
+        "Pesan terakhir Ajeng masuk ke kotak suara radio di muara. Kamal berjanji memutarnya saat siaran tengah malam.",
+        "Di belakang denah Kamal tertulis enam angka. Yanti mengenalinya sebagai kombinasi brankas tempat ia menyimpan buku asli.",
+        "Di lembar terakhir buku Yanti ada tiket ke Rangkas. Darto, pemilik lahan terakhir, sudah menunggu di gerbong belakang.",
+        "Tiket feri di koper itu sudah dipakai dua kali. Mimi di Merak menawarkan salinan daftar penumpang sebelum kapal berikutnya berangkat.",
+        "Pada jadwal jaga ada paraf Dedi dari Cilegon. Ia mengirim satu pesan singkat. Sebelas orang bekerja malam itu, tapi hanya satu yang dibayar.",
+        "Resi kamera Dedi belum ditebus. Teknisi di Bogor memberi tahu bahwa Tiara sudah meminta salinan isi kartu memori.",
+        "Nadira memperbesar foto vila sampai nomor pagarnya terbaca. Eka tinggal di sana. Kemarin ia baru mengubah wasiat.",
+        "Tepat pukul delapan radio Eka menyala sendiri. Wawan sedang membacakan laporan audit ketika suaranya mendadak diganti musik.",
+        "Buku bank dari studio mencatat pembayaran atas nama Rani. Ia membantah pernah meminjam uang dan menyimpan bukti cetaknya.",
+        "Surat untuk Rani ditandatangani Darma. Ia meminta tim datang ke Cirebon tanpa membawa berkas asli. Ada dua akta dengan nomor sama.",
+        "Nama pembeli tercetak di belakang foto galeri. Mirah sedang memeriksa koleksinya sebelum barang dikirim dari Semarang.",
+        "Surat jalan menunjukkan dua peti menuju Pontianak. Hanya satu yang tercatat tiba. Maya Sari mengirim foto peti kedua.",
+        "Saat foto Maya diperbesar, ada kapal lain di luar garis tambat. Marta di Sorong mengenali tangga birunya.",
+        "Uang dari kapal itu mengalir ke kios kecil di Makassar. Kasirnya, Safira, mencatat nomor seri setiap lembar yang ia terima.",
+        "Satu pembayaran dikirim ke penyelenggara konser di Ambon. Selina menolak menandatangani kontrak baru sebelum bertemu penyidik.",
+        "Gantungan kunci dari ruang rias membawa tim ke Medan. Daniel menginap di sana, tetapi nama yang tercatat sudah lama tidak dipakai.",
+        "Di dalam amplop Daniel ada pesan untuk Raditya. Buka ruang di balik rak terakhir. Bawa kontrak pertama Rizky.",
+        "Kontrak P-17 kembali ke meja penyidik. Kali ini berkasnya lengkap, dari rekaman helm di kos Rizky sampai video di ruang proyeksi."
+    };
     void TutupNasional()
     {
         bool tamat=tahap==Tamat;
         Latar(meja,.64f);
         Kepala(tamat?judulAkhir[data.putusan]:Kini.nama);
         if(tamat) Tokoh(0,5,true,true);
-        else Reaksi(Kini.pelaku,4,new Rect(65,129,370,370));
+        else
+        {
+            MuatLokasiKedua();
+            Bingkai(new Rect(52,151,395,306),putih,putih,6);
+            GUI.DrawTexture(new Rect(61,160,377,213),lokasiKedua);
+            Tulis(new Rect(63,375,373,77),Narasi[0].ToUpperInvariant(),25,tinta,true);
+            Kotak(new Rect(204,140,92,24),emas,2);
+        }
         Bingkai(new Rect(469,117,742,399),tinta,baja);
-        Tulis(new Rect(496,141,689,68),tamat?"LINGKAR HITAM     •     25 KASUS":Kini.pelaku.ToUpperInvariant()+" DITANGKAP",32,emas);
+        Tulis(new Rect(496,141,689,68),tamat?"LINGKAR HITAM     •     25 KASUS":(data.nomor==25?"BERKAS LENGKAP":"JEJAK BERIKUTNYA"),32,emas);
         string hasil=tamat?"Presiden fiktif Pramudya beserta pengurus Lingkar Hitam menghadapi proses hukum. "+akhirCerita[data.putusan]:
-            "Motifnya, "+Kini.motif+". "+Kini.korban+" meninggal akibat "+sebab[Kini.sebab].ToLowerInvariant()+".\n\nPetunjuk baru ditemukan, "+Kini.petunjuk+".";
+            penghubung[data.nomor-3];
         Tulis(new Rect(496,215,675,266),hasil,26,putih,false,true);
         if(tamat)
         {
@@ -316,6 +337,8 @@ public sealed partial class Rekaman
         SiapkanNusantara();
         switch(tahap)
         {
+            case Telusuri:Jelajah();break;
+            case Tertangkap:Penahanan();break;
             case ArahanTim:AdeganTim(false);break;
             case MejaDokter:PeriksaKorban(PemeriksaanAktif(),Dokter);break;
             case PemeriksaanSaksi:PeriksaLangsung();break;

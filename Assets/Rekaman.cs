@@ -21,7 +21,7 @@ public sealed partial class Rekaman : MonoBehaviour
     int profil, pose;
     readonly Rect[] sasaran = {
         new Rect(126,353,98,82), new Rect(1116,365,80,76), new Rect(114,542,110,63),
-        new Rect(1014,404,104,70), new Rect(581,579,158,110), new Rect(483,456,186,110)
+        new Rect(1014,404,104,70), new Rect(581,579,158,110), new Rect(508,535,113,92)
     };
     readonly string[] benda={"Ponsel","Cangkir","Jam tangan","Foto","Kunci motor","Jejak sepatu"};
     readonly string[] catatan={
@@ -55,6 +55,7 @@ public sealed partial class Rekaman : MonoBehaviour
     float Waktu => Time.unscaledTime-mulai;
     void Start()
     {
+        SiapkanCerita();
         Application.targetFrameRate=60;
         for(int i=0;i<pemeran.Length;i++)
             mimik[i]=Resources.Load<Texture2D>("Mimik"+pemeran[i]);
@@ -75,6 +76,7 @@ public sealed partial class Rekaman : MonoBehaviour
     }
     void Pindah(int tujuan)
     {
+        if(patroli)patroli.Stop();
         tahap=tujuan; mulai=Time.unscaledTime; baris=0; pesan=""; pilihan=-1; jeda=balik=false;
         HentikanSuara();
         if(tujuan!=5 && tujuan!=6) Simpan();
@@ -88,7 +90,7 @@ public sealed partial class Rekaman : MonoBehaviour
     {
         yield return new WaitForSecondsRealtime(3);
         int[] urutan={0,1,2,3,4,4,2,4,0,5,2,6,6,6,2,2,7,7,0,8,9,10,11,12,13,14,15,16,17,18,19,19,20,21,18,6,6,6,6,23,24,25,26,27,28,29,30,31,32,33,34,35,35,36,37,38,39,40,41,36,42,43,43,43,43,32,32,32,45,46,46,44,44,47,47,43,44,45,46,44};
-        for(int i=0;i<urutan.Length+34;i++)
+        for(int i=0;i<urutan.Length+62;i++)
         {
             if(i>=65){data.nomor=i<68?2:i>=77?4:i==70?5:i==71?20:i==72 || i==74?24:i==75?25:3;data.poin=0;if(i>=68)SiapkanNusantara();}
             if(i>=53 && i<=64) {data.nomor=i==59?21:i==60?25:3;SiapkanNusantara();}
@@ -96,7 +98,13 @@ public sealed partial class Rekaman : MonoBehaviour
             else
             {
                 int j=i-urutan.Length;
-                if(j>=10)
+                if(j>=34)
+                {
+                    data.nomor=j<58?j-32:j==58?1:j==59?2:j==60?20:25;
+                    data.lacak=0;
+                    if(j<58) Pindah(Telusuri); else Tangkap(data.nomor);
+                }
+                else if(j>=10)
                 {
                     data.nomor=j-8;
                     data.studio=data.fotoLokasi=0;
@@ -297,7 +305,7 @@ public sealed partial class Rekaman : MonoBehaviour
         int x=orang==2?(kolom==0?29:kolom==1?523:1015):kolom*512+2;
         int lebar=orang==2?488:508;
         int y=ekspresi<3?2:516;
-        GUI.DrawTextureWithTexCoords(tujuan,mimik[orang],
+        GUI.DrawTextureWithTexCoords(tujuan,PotretDinas(orang),
             new Rect(x/1536f,1-(y+502)/1024f,lebar/1536f,502/1024f));
     }
     void Tokoh(int orang,int ekspresi,bool kiri,bool aktif)
@@ -308,7 +316,6 @@ public sealed partial class Rekaman : MonoBehaviour
         float pusat=kiri?270-geser:1000+geser;
         var bidang=new Rect(pusat-sisi/2,563-sisi,sisi,sisi);
         Wajah(orang,ekspresi,bidang);
-        PasangPangkat(orang,ekspresi,bidang);
         GUI.color=Color.white;
     }
     readonly int[] contohSuara={12,4,10,15,20,21,24};

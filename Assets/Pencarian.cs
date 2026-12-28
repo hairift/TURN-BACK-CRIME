@@ -69,6 +69,7 @@ public sealed partial class Rekaman
         float sulit=(nomor-2)/23f;
         float kini=Time.unscaledTime;
         TampilkanFoto(foto,new Rect(0,114,1280,606));
+        Rembesan(nomor);
         Kotak(new Rect(0,0,1280,114),tinta);
         Titik(new Rect(0,0,1280,112));
         Kotak(new Rect(0,111,1280,3),emas);

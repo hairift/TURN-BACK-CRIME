@@ -7,49 +7,38 @@ public sealed partial class Rekaman
     int Jenjang(int orang) => (orang==0?1:0)+(data.nomor>=20?1:0)+(data.nomor>=24?1:0);
     string NamaTim(int orang) => pangkat[Jenjang(orang)]+(orang==0?" ARGA PRATAMA":" NADIRA WICAKSANA");
 
-    // Kedua lembar asli memiliki letak pundak yang berbeda. Koordinat relatif terhadap kotak ekspresi.
-    void PasangPangkat(int orang,int ekspresi,Rect r)
+    // Pusat pangkat pada bahu kiri dan kanan per pose dalam atlas 1536 x 1024.
+    static readonly Vector4[,] bahu={
+        {new Vector4(113,313,398,315),new Vector4(113,313,397,315),new Vector4(113,313,397,315),
+         new Vector4(113,313,398,315),new Vector4(113,313,398,315),new Vector4(113,313,397,315)},
+        {new Vector4(150,327,399,327),new Vector4(145,326,396,328),new Vector4(144,325,396,329),
+         new Vector4(151,326,401,327),new Vector4(147,325,398,327),new Vector4(147,325,399,328)}
+    };
+    readonly RenderTexture[] seragam=new RenderTexture[2];
+    readonly int[] jenjangAktif={-1,-1};
+    Material bordir;
+    Texture PotretDinas(int orang)
     {
-        if(tahap<Peta || orang>1 || data.nomor<20) return;
+        if(orang>1 || tahap<Peta || data.nomor<20)return mimik[orang];
         int tingkat=Jenjang(orang);
-        var awal=GUI.matrix;
-        for(int sisi=0;sisi<2;sisi++)
-        {
-            // Posisi pada lembar asli, dihitung dari sudut masing-masing bingkai.
-            float x=orang==0?(sisi==0?113:398):(sisi==0?151:399);
-            if(orang==1 && ekspresi%3==1)x-=5;
-            float y=orang==0?315:328;
-            x-=2;
-            y-=ekspresi<3?2:4;
-            var pusat=new Vector3(r.x+x*r.width/508,r.y+y*r.height/502,0);
-            GUI.matrix=awal*Matrix4x4.TRS(pusat,Quaternion.Euler(0,0,sisi==0?-23:23),Vector3.one*r.width/505);
-            x=y=0;
-            Kotak(new Rect(x-17,y-13,34,26),new Color32(24,23,29,255));
-            Color terang=new Color32(255,239,163,255),gelap=new Color32(155,88,22,255);
-            if(tingkat==3)
-            {
-                for(int j=0;j<5;j++)
-                {
-                    float sudut=j*2*Mathf.PI/5;
-                    float a=x+7*Mathf.Sin(sudut),b=y-7*Mathf.Cos(sudut);
-                    Kotak(new Rect(a-6,b-6,12,12),gelap,6);
-                    Kotak(new Rect(a-5,b-5,10,10),emas,5);
-                    Kotak(new Rect(a-3,b-4,6,5),terang,2);
-                }
-                Kotak(new Rect(x-5,y-5,10,10),gelap,5);
-                Kotak(new Rect(x-3,y-3,6,6),terang,3);
-            }
-            else for(int j=0;j<=tingkat;j++)
-            {
-                float a=x+(j-tingkat*.5f)*11;
-                Kotak(new Rect(a-4,y-12,8,24),gelap);
-                Kotak(new Rect(a-3,y-12,6,22),emas);
-                Kotak(new Rect(a-3,y-12,2,21),terang);
-                Kotak(new Rect(a-3,y-5,6,6),terang);
-            }
-            GUI.matrix=awal;
-        }
-
+        var hasil=seragam[orang];
+        if(hasil && hasil.IsCreated() && jenjangAktif[orang]==tingkat)return hasil;
+        if(!hasil)seragam[orang]=hasil=new RenderTexture(1536,1024,0,RenderTextureFormat.ARGB32);
+        if(!bordir)bordir=new Material(Resources.Load<Shader>("Bordir"));
+        for(int i=0;i<6;i++)bordir.SetVector("_Bahu"+i,bahu[orang,i]);
+        bordir.SetFloat("_Tingkat",tingkat);
+        var kembali=RenderTexture.active;
+        Graphics.Blit(mimik[orang],hasil,bordir);
+        RenderTexture.active=kembali;
+        jenjangAktif[orang]=tingkat;
+        return hasil;
+    }
+    void OnDestroy()
+    {
+        foreach(var atlas in seragam)if(atlas){atlas.Release();Destroy(atlas);}
+        if(bordir)Destroy(bordir);
+        if(sirene)Destroy(sirene);
+        if(noda)Destroy(noda);
     }
 
     void DialogTim(string nama,string kata,bool kiri,string aksi,System.Action lanjut)
@@ -125,27 +114,13 @@ public sealed partial class Rekaman
         float sisi=saksiBicara?505:469;
         Reaksi(NamaBaru(i),sikap,new Rect(272-sisi/2,560-sisi,sisi,sisi));
         Lokasi("RUANG PEMERIKSAAN");
-        string isi=bertentangan?Bantahan():alibi[(i+Urut(22,3))%3];
-        string hasil=bertentangan?Konfirmasi():saksi[(i+Urut(22,3))%3];
-        if(data.nomor==3)
-        {
-            bool sopir=NamaBaru(i)=="Aji";
-            isi=bertentangan?"Saya pulang sebelum jam lima. Coba tanya sopir truk itu.":sopir?"Saya masih di gerbang waktu itu. Kendaraan saya sedang diperiksa.":"Saya di kabin derek. Laras menelepon soal berat peti yang berubah.";
-            hasil=bertentangan?"Pukul 05.07 Gilang terlihat keluar membawa salinan manifes. Jadi dia masih di sini saat Laras diserang.":sopir?"Aji terekam di gerbang sampai pukul 05.08.":"Kamera kabin membenarkan keterangan Ratri.";
-        }
-        if(data.nomor==4 && bertentangan)
-        {
-            isi="Begitu peluit berbunyi, saya langsung turun. Saya tidak menyentuh pintu gerbong Yusuf.";
-            hasil="Kamera peron menunjukkan Lini menutup gerendel setelah peluit. Sidik jarinya juga ada pada tiket ganda.";
-        }
-        if(NamaBaru(i)=="Bayu")
-        {
-            isi="Saya mengawal pengiriman bantuan. Saat segel itu dipotong, saya sudah di pos penerimaan seberang sungai.";
-            hasil="Buku jaga dan rekaman pos memperlihatkan Bayu ikut menghitung peti di seberang saat tembakan terdengar.";
-        }
         string nama=NamaBaru(i);
-        string rekaman=bertentangan?"kasus"+data.nomor:nama=="Bayu"?nama:nama+(data.nomor==3?3:(i+Urut(22,3))%3);
-        if(nama!="Elsa")isi=naskahLanjutan[rekaman];
+        int jenis=(i+Urut(22,3))%3;
+        string rekaman=bertentangan?"kasus"+data.nomor:nama=="Bayu"?nama:nama+(data.nomor==3?3:jenis);
+        string isi=nama=="Elsa"?"Saya tidak bertugas saat siaran berlangsung.":naskahLanjutan[rekaman];
+        string hasil=bertentangan?pembanding[data.nomor-3]:saksi[jenis];
+        if(data.nomor==3 && !bertentangan)hasil=nama=="Aji"?"Aji terekam di gerbang sampai pukul 05.08.":"Kamera kabin membenarkan keterangan Ratri.";
+        if(nama=="Bayu") hasil="Buku jaga dan rekaman pos memperlihatkan Bayu ikut menghitung peti di seberang saat tembakan terdengar.";
         if(!saksiBicara)
         {
             Bingkai(new Rect(52,402,698,137),tinta,putih,9);
